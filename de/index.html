@@ -207,6 +207,7 @@
       </div>
     </section>
 
+    
     <section id="visor-3d" style="background: rgba(30, 41, 59, 0.2);">
       <div class="container">
         <h2>Hardware in 3D ansehen</h2>
@@ -215,26 +216,43 @@
           Erkunden Sie den LionCode v3 im Detail: Platine, Gehäuse, OBD-Stecker und USB-Kappe. Drehen, zoomen und zerlegen Sie die interaktive Baugruppe.
         </p>
 
-        <div style="max-width: 900px; margin: 0 auto;">
-          <a href="/3d/" style="display: block; position: relative; border-radius: 12px; overflow: hidden; border: 2px solid var(--blue); transition: all 0.3s; text-decoration: none;">
-            <div style="position: relative; padding-bottom: 56.25%; background: linear-gradient(135deg, #0f1115 0%, #1a1f2e 100%); display: flex; align-items: center; justify-content: center;">
-              <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;">
-                <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="40" cy="40" r="38" stroke="#3b82f6" stroke-width="2" fill="rgba(59,130,246,0.1)"/>
-                  <path d="M40 20L60 35L60 55L40 70L20 55L20 35L40 20Z" stroke="#93c5fd" stroke-width="2" fill="none"/>
-                  <circle cx="40" cy="40" r="6" fill="#3b82f6"/>
-                  <line x1="40" y1="20" x2="40" y2="34" stroke="#93c5fd" stroke-width="1.5"/>
-                  <line x1="40" y1="46" x2="40" y2="70" stroke="#93c5fd" stroke-width="1.5"/>
-                  <line x1="20" y1="35" x2="34" y2="40" stroke="#93c5fd" stroke-width="1.5"/>
-                  <line x1="46" y1="40" x2="60" y2="35" stroke="#93c5fd" stroke-width="1.5"/>
-                </svg>
-                <div style="text-align: center;">
-                  <div style="color: var(--blue-light); font-size: 1.3rem; font-weight: 600; margin-bottom: 8px;">3D-Viewer öffnen</div>
-                  <div style="color: var(--gray-light); font-size: 0.9rem;">Click para explorar →</div>
-                </div>
+        <div style="max-width: 1000px; margin: 0 auto;">
+          <div id="viewer-3d-container" style="position: relative; border-radius: 12px; overflow: hidden; border: 2px solid var(--blue); background: linear-gradient(135deg, #0f1115 0%, #1a1f2e 100%); height: 70vh; min-height: 500px; max-height: 600px;">
+            
+            <!-- Poster (shown until iframe loads) -->
+            <div id="viewer-poster" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; cursor: pointer;">
+              <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="40" cy="40" r="38" stroke="#3b82f6" stroke-width="2" fill="rgba(59,130,246,0.1)"/>
+                <path d="M40 20L60 35L60 55L40 70L20 55L20 35L40 20Z" stroke="#93c5fd" stroke-width="2" fill="none"/>
+                <circle cx="40" cy="40" r="6" fill="#3b82f6"/>
+                <line x1="40" y1="20" x2="40" y2="34" stroke="#93c5fd" stroke-width="1.5"/>
+                <line x1="40" y1="46" x2="40" y2="70" stroke="#93c5fd" stroke-width="1.5"/>
+                <line x1="20" y1="35" x2="34" y2="40" stroke="#93c5fd" stroke-width="1.5"/>
+                <line x1="46" y1="40" x2="60" y2="35" stroke="#93c5fd" stroke-width="1.5"/>
+              </svg>
+              <div style="text-align: center;">
+                <div style="color: var(--blue-light); font-size: 1.1rem; font-weight: 600;">Cargando visor 3D...</div>
               </div>
             </div>
-          </a>
+
+            <!-- Iframe (loaded on intersection) -->
+            <iframe id="viewer-iframe" data-src="/3d/viewer.html" style="display: none; width: 100%; height: 100%; border: none;" allow="accelerometer; gyroscope" title="Visor 3D LionCode"></iframe>
+
+            <!-- Tap to interact overlay (mobile touch) -->
+            <div id="viewer-overlay" style="display: none; position: absolute; inset: 0; background: rgba(0,0,0,0.7); align-items: center; justify-content: center; cursor: pointer; backdrop-filter: blur(2px);">
+              <div style="text-align: center; color: white; padding: 20px;">
+                <div style="font-size: 2rem; margin-bottom: 12px;">👆</div>
+                <div style="font-size: 1.1rem; font-weight: 600;">Tippen Sie, um zu interagieren</div>
+                <div style="font-size: 0.9rem; margin-top: 8px; opacity: 0.8;">(para evitar scroll accidental)</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 20px;">
+            <a href="/3d/" style="color: var(--blue-light); text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border: 1px solid var(--blue); border-radius: 8px; transition: all 0.3s;" target="_blank" rel="noopener">
+              Vollbild ansehen →
+            </a>
+          </div>
         </div>
 
         <div class="section-cta">
@@ -242,6 +260,83 @@
         </div>
       </div>
     </section>
+
+    <script>
+    (function() {
+      const container = document.getElementById('viewer-3d-container');
+      const poster = document.getElementById('viewer-poster');
+      const iframe = document.getElementById('viewer-iframe');
+      const overlay = document.getElementById('viewer-overlay');
+      let iframeLoaded = false;
+      let isInteracting = false;
+
+      // IntersectionObserver para lazy load
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !iframeLoaded) {
+            // Cargar iframe
+            iframe.src = iframe.dataset.src;
+            iframe.style.display = 'block';
+            poster.style.display = 'none';
+            
+            iframe.onload = () => {
+              iframeLoaded = true;
+              // En móvil, mostrar overlay de "tap to interact"
+              if (window.innerWidth <= 1024) {
+                overlay.style.display = 'flex';
+              }
+            };
+            
+            observer.unobserve(container);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      observer.observe(container);
+
+      // Gestión de touch para evitar scroll trap
+      overlay.addEventListener('click', () => {
+        overlay.style.display = 'none';
+        isInteracting = true;
+        // Reactivar overlay si el usuario hace scroll fuera
+        setTimeout(() => {
+          if (isInteracting) {
+            const checkScroll = () => {
+              const rect = container.getBoundingClientRect();
+              if (rect.bottom < 0 || rect.top > window.innerHeight) {
+                isInteracting = false;
+                if (window.innerWidth <= 1024) {
+                  overlay.style.display = 'flex';
+                }
+              }
+            };
+            window.addEventListener('scroll', checkScroll, { once: true });
+          }
+        }, 1000);
+      });
+
+      // Prevenir scroll de página cuando se interactúa con el visor (solo en móvil)
+      let touchStartY = 0;
+      container.addEventListener('touchstart', (e) => {
+        if (!isInteracting && window.innerWidth <= 1024) {
+          e.preventDefault();
+        } else {
+          touchStartY = e.touches[0].clientY;
+        }
+      }, { passive: false });
+
+      container.addEventListener('touchmove', (e) => {
+        if (isInteracting) {
+          // Permitir interacción con el visor
+          const touch = e.touches[0];
+          const deltaY = Math.abs(touch.clientY - touchStartY);
+          // Si es un movimiento principalmente vertical, podría ser scroll
+          // Pero dentro del visor, dejamos que Three.js lo maneje
+        }
+      }, { passive: true });
+    })();
+    </script>
+
 
 
     <section id="faq">
