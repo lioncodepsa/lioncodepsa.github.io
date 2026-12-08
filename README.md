@@ -21,3 +21,5 @@ Cada idioma tiene contenido natural adaptado (no traducciones literales).
 ## 🚀 Deploy
 
 Configurado para GitHub Pages en https://lioncodepsa.github.io
+
+**Nota:** El dominio personalizado lioncodepsa.com se puede configurar más adelante una vez que esté registrado y configurado el DNS.
