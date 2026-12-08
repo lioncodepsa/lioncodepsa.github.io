@@ -470,3 +470,127 @@ code {
   font-family: 'Courier New', monospace;
   font-size: 0.95em;
 }
+
+/* How to Order Strip */
+.how-to-order {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.15) 0%, rgba(59, 130, 246, 0.05) 100%);
+  border: 1px solid var(--blue);
+  border-radius: 12px;
+  padding: 30px 20px;
+  margin: 40px 0;
+}
+
+.how-to-order h3 {
+  color: var(--blue-light);
+  font-size: 1.5rem;
+  margin: 0 0 25px 0;
+  text-align: center;
+}
+
+.order-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 0;
+}
+
+.order-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 15px;
+  background: rgba(15, 23, 42, 0.5);
+  border-radius: 8px;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.order-step-number {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  background: var(--blue);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.order-step-text {
+  color: var(--gray-light);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Section CTA */
+.section-cta {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.section-cta .cta-button {
+  font-size: 1.05rem;
+  padding: 14px 36px;
+}
+
+/* Sticky Telegram Button (Mobile) */
+.telegram-sticky {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  display: none;
+}
+
+.telegram-sticky-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  background: var(--blue);
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 6px 24px rgba(59, 130, 246, 0.4);
+  transition: all 0.3s ease;
+}
+
+.telegram-sticky-button:hover {
+  background: #2563eb;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(59, 130, 246, 0.6);
+  color: var(--white);
+}
+
+.telegram-icon {
+  font-size: 1.3rem;
+}
+
+/* Show sticky button on mobile and tablet */
+@media (max-width: 1024px) {
+  .telegram-sticky {
+    display: block;
+  }
+  
+  /* Add padding to main to prevent content being covered by sticky button */
+  main {
+    padding-bottom: 80px;
+  }
+}
+
+/* Adjust button for very small screens */
+@media (max-width: 480px) {
+  .telegram-sticky {
+    bottom: 15px;
+    right: 15px;
+  }
+  
+  .telegram-sticky-button {
+    padding: 12px 20px;
+    font-size: 0.95rem;
+  }
+}
