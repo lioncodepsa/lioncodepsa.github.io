@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Source / Créditos - LionCode</title>
+  <meta name="description" content="LionCode es software libre bajo licencia GNU GPLv3. Créditos, código fuente y atribuciones.">
+  <link rel="icon" type="image/png" href="../images/logo_leon.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="/"><img src="../images/logo_lockup.png" alt="LionCode" class="logo"></a>
+        <nav class="lang-switcher">
+          <a href="/" class="active">ES</a>
+          <a href="/fr/">FR</a>
+          <a href="/en/">EN</a>
+          <a href="/de/">DE</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h1 style="text-align: center; margin-bottom: 20px;">Open Source / Créditos</h1>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto 60px; color: var(--gray-light);">
+          LionCode es software libre. Firmware versión <strong style="color: var(--blue-light);">[VERSION]</strong> <!-- TODO: sustituir con la versión real -->
+        </p>
+
+        <h2>¿Qué es el software libre?</h2>
+        <p>El firmware de LionCode es <strong>software libre</strong>: tienes derecho a usarlo, estudiarlo, modificarlo y compartirlo, también con tus cambios, siempre que respetes la misma licencia.</p>
+        <p>Eso no significa que el aparato sea gratuito. Puedes vender el hardware montado, el soporte y las actualizaciones. Lo que no se puede hacer es entregar el programa "cerrado": quien lo recibe debe poder acceder al código fuente y redistribuirlo bajo la misma licencia.</p>
+        <p>La licencia que rige el firmware es la <strong>GNU General Public License, versión 3</strong> (GPLv3). El texto completo acompaña al código fuente y está también en <a href="https://github.com/hualde/esp32-lioncode" target="_blank" rel="noopener">https://github.com/hualde/esp32-lioncode</a>.</p>
+
+        <h2>Código fuente</h2>
+        <p>El código fuente completo del firmware está publicado en:</p>
+        <div class="info-box">
+          <p><strong><a href="https://github.com/hualde/esp32-lioncode" target="_blank" rel="noopener">https://github.com/hualde/esp32-lioncode</a></strong></p>
+        </div>
+        <p>Ahí encontrarás el código del firmware, el catálogo empaquetado, los scripts de construcción y el texto completo de la GPLv3 (<code>LICENSE</code>).</p>
+
+        <h3>Oferta escrita de código fuente</h3>
+        <p>(Válida en los términos de la sección 6.b de la GPLv3.)</p>
+        <p>Si has adquirido un ejemplar de <strong>LionCode</strong>, puedes obtener el <strong>código fuente completo</strong> correspondiente al firmware instalado en tu aparato:</p>
+        <ul>
+          <li>de forma gratuita, descargándolo en <a href="https://github.com/hualde/esp32-lioncode" target="_blank" rel="noopener">https://github.com/hualde/esp32-lioncode</a>, o</li>
+          <li>solicitándolo por escrito a <a href="mailto:lioncodepsa@proton.me">lioncodepsa@proton.me</a>. En ese caso te lo enviaremos por vía electrónica sin cargo, o en un soporte físico habitual cobrando como máximo el coste razonable de la copia y el envío.</li>
+        </ul>
+        <p>Esta oferta es válida durante <strong>al menos tres años</strong> a partir de la fecha de tu compra y, en cualquier caso, <strong>mientras ofrezcamos recambios o soporte</strong> para este modelo de producto. Cualquier persona que posea el firmware de este aparato puede acogerse a ella.</p>
+
+        <h2>Créditos y copyright</h2>
+        <p>Este firmware no existiría sin el trabajo previo de otras personas, a las que corresponde el crédito y parte de los derechos de autor:</p>
+
+        <div class="feature-card" style="margin-top: 30px;">
+          <h4>Catálogo de unidades (JSON) y datos asociados</h4>
+          <p>Procedente del proyecto <strong>PyPSADiag</strong>, de Marc Postema (Barracuda09).</p>
+          <ul>
+            <li>Copyright © 2024–2025 Marc Postema (mpostema09 at gmail.com)</li>
+            <li>Licencia de los fuentes consultados: GPLv2 o, a tu opción, cualquier versión posterior</li>
+            <li>Repositorio: <a href="https://github.com/Barracuda09/PyPSADiag" target="_blank" rel="noopener">https://github.com/Barracuda09/PyPSADiag</a></li>
+          </ul>
+          <p style="margin-top: 15px;">Los archivos JSON del catálogo no llevan cabecera de copyright propia; se tratan como parte de ese proyecto y se redistribuyen aquí bajo la GPLv3, opción que permite la cláusula "o posterior" de PyPSADiag.</p>
+        </div>
+
+        <div class="feature-card">
+          <h4>Algoritmo Seed-Key (desbloqueo de unidades)</h4>
+          <p>Portado a C en este firmware (<code>psa_seedkey.c</code> / <code>psa_seedkey.h</code>) a partir de PyPSADiag y del trabajo original de Ludwig V.</p>
+          <ul>
+            <li>Copyright © 2020 Ludwig V. &lt;<a href="https://github.com/ludwig-v" target="_blank" rel="noopener">https://github.com/ludwig-v</a>&gt;</li>
+            <li>Algoritmo original atribuido, en los fuentes de Ludwig, a <strong>Wouter Bokslag</strong> y <strong>Jason F.</strong></li>
+            <li>Copyright © 2024–2025 Marc Postema (adaptación a Python en PyPSADiag)</li>
+            <li>Copyright © 2026 <strong style="color: var(--blue-light);">[TITULAR_COPYRIGHT]</strong> (adaptación a C de este firmware) <!-- TODO: sustituir con el titular real --></li>
+            <li>Licencia del algoritmo de Ludwig: <strong>GPLv3 o, a tu opción, cualquier versión posterior</strong></li>
+            <li>Repositorio: <a href="https://github.com/ludwig-v/psa-seedkey-algorithm" target="_blank" rel="noopener">https://github.com/ludwig-v/psa-seedkey-algorithm</a></li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <h4>Firmware e interfaz de LionCode</h4>
+          <ul>
+            <li>Copyright © 2026 <strong style="color: var(--blue-light);">[TITULAR_COPYRIGHT]</strong> <!-- TODO: sustituir con el titular real --></li>
+            <li>Licencia: GNU GPLv3 (o, a tu opción, cualquier versión posterior, para el código propio)</li>
+          </ul>
+        </div>
+
+        <h2>Garantía del software y garantía del aparato</h2>
+        <p>Son dos cosas distintas:</p>
+        
+        <h3>Software (el firmware y el catálogo)</h3>
+        <p>La GPLv3 lo entrega <strong>sin garantía</strong> ("SIN GARANTÍA", <em>without warranty</em>). En la medida en que lo permita la ley, no se garantiza que el programa esté libre de errores, ni que sirva para un fin concreto, ni que su uso no cause pérdida de datos o un mal funcionamiento del vehículo. Quien modifica o instala el programa, incluso el fabricante al preinstalarlo, no asume por la licencia una garantía comercial sobre el software.</p>
+
+        <h3>Aparato (el hardware que has comprado)</h3>
+        <p>Si lo has adquirido como consumidor en la Unión Europea, gozas de la <strong>garantía legal de conformidad</strong> que te reconoce la normativa de consumo (en España, de forma orientativa, el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios). Esa garantía legal del bien cubre el aparato que se te ha vendido (que encienda, que se comunique y que se corresponda con lo ofrecido). <strong>No cubre</strong> el resultado de una configuración incorrecta del vehículo, ni el uso del aparato para activar funciones que el coche no lleva montadas, ni los daños derivados de una modificación del firmware hecha por ti o por un tercero.</p>
+        <p>Este texto no sustituye el asesoramiento legal ni el documento de garantía que acompañe a la venta.</p>
+
+        <h2>Uso responsable</h2>
+        <ul>
+          <li>El aparato no crea hardware que el coche no lleve. Activar una función (cámara, radar, sensores, etc.) sin la pieza y el cableado correspondientes puede generar averías o testigos encendidos.</li>
+          <li>Quien modifica sistemas relacionados con la seguridad (frenado de emergencia, mantenimiento de carril, avisos de atención, etc.) es responsable de esos cambios. Esos sistemas no sustituyen la atención del conductor.</li>
+          <li>En coches recientes, sobre todo a partir de 2021, una pasarela de seguridad (Secure Gateway) puede impedir escribir cambios. El aparato no anula esa protección.</li>
+          <li>Un ajuste incorrecto puede dejar mal configurada una función del vehículo. Si no estás seguro, no lo grabes.</li>
+          <li>El uso del aparato puede afectar a la garantía del vehículo; consulta las condiciones de tu concesionario o taller.</li>
+        </ul>
+
+        <h2>Marcas</h2>
+        <p>Peugeot, Citroën, DS, Opel, Vauxhall, Toyota, Fiat, Stellantis, Apple CarPlay, Android Auto y demás nombres de productos o servicios mencionados son marcas o nombres comerciales de sus respectivos titulares.</p>
+        <p><strong>LionCode es un producto independiente. No está afiliado, ni asociado, ni autorizado por Stellantis N.V. ni por Peugeot, Citroën, DS Automobiles, Opel, Vauxhall, Toyota o Fiat.</strong></p>
+        <p>No es un maletín oficial de diagnosis ni un recambio del fabricante.</p>
+
+        <div class="info-box" style="margin-top: 50px;">
+          <p style="text-align: center;"><strong>¿Tienes preguntas sobre el código fuente o la licencia?</strong><br>
+          Escríbenos a <a href="mailto:lioncodepsa@proton.me">lioncodepsa@proton.me</a></p>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+          <a href="/" class="cta-button">Volver a la página principal</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>LionCode</h4>
+          <p>Diagnóstico y codificación OBD para Peugeot, Citroën, DS, Opel y más. Software libre GPLv3.</p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contacto</h4>
+          <div class="contact-links">
+            <a href="https://t.me/lioncodepsa" target="_blank" rel="noopener">Telegram: @lioncodepsa</a>
+            <a href="https://www.tiktok.com/@lioncodepsa" target="_blank" rel="noopener">TikTok: @lioncodepsa</a>
+            <a href="mailto:lioncodepsa@proton.me">Email: lioncodepsa@proton.me</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Más información</h4>
+          <div class="contact-links">
+            <a href="/credits/">Open Source / Créditos</a>
+            <a href="https://github.com/hualde/esp32-lioncode" target="_blank" rel="noopener">Código fuente (GitHub)</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>Peugeot, Citroën, DS, Opel, Vauxhall, Toyota, Fiat, Stellantis, Apple CarPlay y Android Auto son marcas registradas de sus respectivos titulares. LionCode no está afiliado a Stellantis ni a ninguna de estas marcas.</p>
+        <p style="margin-top: 10px;">© 2026 LionCode. Firmware bajo licencia GNU GPLv3.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
