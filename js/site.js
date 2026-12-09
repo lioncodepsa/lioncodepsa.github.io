@@ -116,8 +116,8 @@
 
   /* Etiquetas del catálogo traducidas (los datos están en inglés técnico) */
   const CHIP_WORDS = {
-    es: { "Camera": "Cámara", "Battery": "Batería", "Tailgate": "Portón", "Steering": "Dirección", "Sensors": "Sensores", "Facelift": "Restyling", "Pre": "Antes del restyling", "S&S": "Stop&Start", "10 ECUs": "10 centralitas" },
-    fr: { "Camera": "Caméra", "Battery": "Batterie", "Tailgate": "Hayon", "Steering": "Direction", "Sensors": "Capteurs", "Facelift": "Restylage", "Pre": "Avant restylage", "S&S": "Stop&Start", "10 ECUs": "10 calculateurs" },
+    es: { "Camera": "Cámara", "Battery": "Batería", "Tailgate": "Portón", "Steering": "Dirección", "Sensors": "Sensores", "Facelift": "Restyling", "Pre": "Antes del restyling", "S&S": "Start&Stop", "10 ECUs": "10 centralitas" },
+    fr: { "Camera": "Caméra", "Battery": "Batterie", "Tailgate": "Hayon", "Steering": "Direction", "Sensors": "Capteurs", "Facelift": "Restylage", "Pre": "Avant restylage", "S&S": "Start&Stop", "10 ECUs": "10 calculateurs" },
     de: { "Camera": "Kamera", "Battery": "Batterie", "Tailgate": "Heckklappe", "Steering": "Lenkung", "Sensors": "Sensoren", "Facelift": "Facelift", "Pre": "Vor Facelift", "S&S": "Start-Stopp", "10 ECUs": "10 Steuergeräte" }
   };
   const chipLabel = (c) => {
