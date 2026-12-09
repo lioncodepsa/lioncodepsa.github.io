@@ -19,6 +19,13 @@
   <link rel="alternate" hreflang="en" href="https://lioncodepsa.github.io/en/" />
   <link rel="alternate" hreflang="de" href="https://lioncodepsa.github.io/de/" />
   <link rel="alternate" hreflang="x-default" href="https://lioncodepsa.github.io/" />
+  <link rel="canonical" href="https://lioncodepsa.github.io/en/" />
+  <meta property="og:url" content="https://lioncodepsa.github.io/en/" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:site_name" content="LionCode" />
 </head>
 <body data-base="../">
   <header>
@@ -71,11 +78,11 @@
         <div>
           <div class="eyebrow"><span class="eyebrow-dot"></span> Hardware v3 · Firmware 3.1 · One-time purchase, zero subscriptions</div>
           <h1>Standalone <span>PSA / Stellantis</span> OBD coding from your phone</h1>
-          <p class="hero-sub">Activate CarPlay &amp; Android Auto, VIN-pair salvage NAC/RCC screens, remove RD4/RD45 radio beeps, disable Stop&amp;Start and clear AdBlue or inspection faults straight from your browser. Everything the forum Arduino does — pre-assembled and wireless over Wi-Fi.</p>
+          <p class="hero-sub">Activate CarPlay &amp; Android Auto, VIN-pair salvage NAC/RCC screens, remove RD4/RD45 radio beeps, disable Stop&amp;Start, and read and clear faults after repair, straight from your browser. Everything the forum Arduino does — pre-assembled and wireless over Wi-Fi.</p>
           <div class="hero-pills">
             <span class="hero-pill">✓ CarPlay, Android Auto &amp; NAC/RCC VIN pair</span>
           <span class="hero-pill">✓ Remove RD4/RD45 beep &amp; reversible Stop&amp;Start</span>
-          <span class="hero-pill">✓ Folding mirrors, lights, AdBlue &amp; MOT scan</span>
+          <span class="hero-pill">✓ Folding mirrors, lights &amp; fault reading</span>
           <span class="hero-pill">✓ No PC, no fees · Backup before every write</span>
           </div>
           <div class="hero-cta">
@@ -282,19 +289,19 @@
           <div class="phone-frame">
             <div class="phone-notch" aria-hidden="true"></div>
             <div class="phone-screen" id="phoneScreenWrap">
-              <img id="phoneScreenImg" src="../images/app/app_home.webp" alt="LionCode mobile web app" loading="lazy" />
+              <img id="phoneScreenImg" src="../images/app/app_home_en.webp" alt="LionCode mobile web app" loading="lazy" />
             </div>
           </div>
           <div class="app-tabs" id="appTabs">
-            <button class="app-tab active" type="button" data-img="../images/app/app_home.webp" data-cap="Automatic vehicle detection & 12 V battery check">
+            <button class="app-tab active" type="button" data-img="../images/app/app_home_en.webp" data-cap="Automatic vehicle detection & 12 V battery check">
             <span class="app-tab-num">1</span>
             <div><b>Automatic vehicle detection & 12 V battery check</b><span>One tap reads your VIN, identifies architecture and OBD pins (3/8 or 6/14), probes NAC/RCC/IVI head units and checks 12 V battery voltage before coding.</span></div>
           </button>
-          <button class="app-tab" type="button" data-img="../images/app/app_maint.webp" data-cap="Step-by-step guided wizards (CarPlay, Camera, AdBlue)">
+          <button class="app-tab" type="button" data-img="../images/app/app_maint_en.webp" data-cap="Step-by-step guided wizards (CarPlay, Camera, AdBlue)">
             <span class="app-tab-num">2</span>
             <div><b>Step-by-step guided wizards (CarPlay, Camera, AdBlue)</b><span>Clean 4-step wizards to enable CarPlay / Android Auto, reversing camera, head-unit or RD4/RD45 VIN pairing, new 12 V battery registration, SCR/AdBlue reset and Stop & Start.</span></div>
           </button>
-          <button class="app-tab" type="button" data-img="../images/app/app_ecus.webp" data-cap="53 organized ECUs + PyPSADiag JSON & CSV backups">
+          <button class="app-tab" type="button" data-img="../images/app/app_ecus_en.webp" data-cap="53 organized ECUs + PyPSADiag JSON & CSV backups">
             <span class="app-tab-num">3</span>
             <div><b>53 organized ECUs + PyPSADiag JSON & CSV backups</b><span>Browse by plain-English categories (BSI, Multimedia, CIROCCO cluster, Steering, ADAS, ESP & [LIN] modules) with full JSON/CSV backup & restore before writing.</span></div>
           </button>
@@ -457,7 +464,7 @@
           </div>
           <div class="radio-body">
             <h3>IVI (next-gen i-Connect)</h3>
-            <p><b>What you can do:</b> enable CarPlay / Android Auto (USB & wireless), camera and VIN pairing if Secure Gateway (SGW) permits writes.</p>
+            <p><b>What you can do:</b> enable CarPlay / Android Auto (USB & wireless), camera and VIN pairing, only if the car does not have an active Secure Gateway (SGW).</p>
             <small>From ~2021 (308 III, 408, C5 X, DS 4 II, Astra L & 2023/2024+ facelifts).</small>
           </div>
         </article>
@@ -547,7 +554,7 @@
           <details class="faq-acc"><summary>My car isn't listed — will it work?</summary><p>Test your 17-character VIN in the checker above or send it to us on Telegram for instant confirmation.</p></details>
         <details class="faq-acc"><summary>Can I enable CarPlay on an SMEG or SMEG+ screen?</summary><p>No. SMEG/SMEG+ units are not supported. CarPlay and screen pairing require an NAC, RCC or IVI head unit.</p></details>
         <details class="faq-acc"><summary>Can I undo changes if I make a mistake?</summary><p>Yes. Download a JSON or CSV backup (PyPSADiag compatible) before writing—you can reload, inspect the exact diff and restore anytime.</p></details>
-        <details class="faq-acc"><summary>What about 2023–2024 cars with Secure Gateway (SGW)?</summary><p>Reading faults and data works normally, while some coding writes may be locked by Stellantis SGW. LionCode does not bypass SGW.</p></details>
+        <details class="faq-acc"><summary>What about recent cars with Secure Gateway (SGW)?</summary><p>If your car has an active Secure Gateway (SGW), LionCode can read faults and data but <b>cannot write changes</b>: CarPlay, camera, screen pairing and any other coding are blocked. LionCode does not bypass that protection. It is common from 2021 (NEA2020) and on 2023–2024 facelifts: if your car is from those years, contact us before buying.</p></details>
         <details class="faq-acc"><summary>Do I need a Windows PC or mobile app?</summary><p>No. LionCode hosts its own Wi-Fi (<code>LionCode-XXXX</code>) and runs directly in any mobile (iOS/Android), tablet, Mac, Windows or Linux browser.</p></details>
         <details class="faq-acc"><summary>Can I plug in USB-C while connected to the car's OBD port?</summary><p><b>Never.</b> USB-C is strictly for bench programming outside the vehicle. Always unplug LionCode from the car before connecting USB-C.</p></details>
         <details class="faq-acc"><summary>Is the firmware open source?</summary><p>Yes, GNU GPLv3. View full license details, credits and source links on <a href='/credits/'>Open Source / Credits</a> and GitHub.</p></details>

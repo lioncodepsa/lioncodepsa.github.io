@@ -19,6 +19,13 @@
   <link rel="alternate" hreflang="en" href="https://lioncodepsa.github.io/en/" />
   <link rel="alternate" hreflang="de" href="https://lioncodepsa.github.io/de/" />
   <link rel="alternate" hreflang="x-default" href="https://lioncodepsa.github.io/" />
+  <link rel="canonical" href="https://lioncodepsa.github.io/" />
+  <meta property="og:url" content="https://lioncodepsa.github.io/" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:site_name" content="LionCode" />
 </head>
 <body data-base="">
   <header>
@@ -71,11 +78,11 @@
         <div>
           <div class="eyebrow"><span class="eyebrow-dot"></span> Hardware v3 · Firmware 3.1 · Pago único sin suscripción</div>
           <h1>Diagnóstico y codificación <span>PSA / Stellantis</span> desde tu móvil</h1>
-          <p class="hero-sub">Activa CarPlay y Android Auto, casa pantallas NAC/RCC de desguace, quita el pitido de radios RD4/RD45, desactiva Stop&amp;Start y borra avisos de AdBlue o ITV desde el navegador. Lo mismo que el Arduino de los foros, pero ya montado y por Wi-Fi.</p>
+          <p class="hero-sub">Activa CarPlay y Android Auto, casa pantallas NAC/RCC de desguace, quita el pitido de radios RD4/RD45, desactiva Stop&amp;Start y lee y borra averías tras reparar, desde el navegador. Lo mismo que el Arduino de los foros, pero ya montado y por Wi-Fi.</p>
           <div class="hero-pills">
             <span class="hero-pill">✓ CarPlay, Android Auto y casar NAC/RCC</span>
           <span class="hero-pill">✓ Quitar pitido RD4/RD45 y Stop&amp;Start</span>
-          <span class="hero-pill">✓ Retrovisores, luces, AdBlue e ITV</span>
+          <span class="hero-pill">✓ Retrovisores, luces y lectura de averías</span>
           <span class="hero-pill">✓ Sin PC ni cuotas · Copia de seguridad</span>
           </div>
           <div class="hero-cta">
@@ -282,19 +289,19 @@
           <div class="phone-frame">
             <div class="phone-notch" aria-hidden="true"></div>
             <div class="phone-screen" id="phoneScreenWrap">
-              <img id="phoneScreenImg" src="images/app/app_home.webp" alt="LionCode mobile web app" loading="lazy" />
+              <img id="phoneScreenImg" src="images/app/app_home_es.webp" alt="LionCode mobile web app" loading="lazy" />
             </div>
           </div>
           <div class="app-tabs" id="appTabs">
-            <button class="app-tab active" type="button" data-img="images/app/app_home.webp" data-cap="Detección automática del vehículo y batería 12 V">
+            <button class="app-tab active" type="button" data-img="images/app/app_home_es.webp" data-cap="Detección automática del vehículo y batería 12 V">
             <span class="app-tab-num">1</span>
             <div><b>Detección automática del vehículo y batería 12 V</b><span>Un toque lee tu VIN, identifica modelo, arquitectura y bus OBD (3/8 o 6/14), sondea pantalla NAC/RCC/IVI y comprueba el voltaje de la batería.</span></div>
           </button>
-          <button class="app-tab" type="button" data-img="images/app/app_maint.webp" data-cap="Asistentes guiados paso a paso (CarPlay, Cámara, AdBlue)">
+          <button class="app-tab" type="button" data-img="images/app/app_maint_es.webp" data-cap="Asistentes guiados paso a paso (CarPlay, Cámara, AdBlue)">
             <span class="app-tab-num">2</span>
             <div><b>Asistentes guiados paso a paso (CarPlay, Cámara, AdBlue)</b><span>Asistentes claros en 4 pasos para activar CarPlay / Android Auto, cámara trasera, casar pantalla o radio RD4/RD45, batería 12 V, SCR/AdBlue y Stop & Start.</span></div>
           </button>
-          <button class="app-tab" type="button" data-img="images/app/app_ecus.webp" data-cap="53 centralitas organizadas + Backup JSON y CSV">
+          <button class="app-tab" type="button" data-img="images/app/app_ecus_es.webp" data-cap="53 centralitas organizadas + Backup JSON y CSV">
             <span class="app-tab-num">3</span>
             <div><b>53 centralitas organizadas + Backup JSON y CSV</b><span>Carrocería BSI, Multimedia, Cuadro CIROCCO, Dirección, ADAS, ESP y unidades [LIN], con copia de seguridad JSON y CSV compatible con PyPSADiag antes de escribir.</span></div>
           </button>
@@ -457,7 +464,7 @@
           </div>
           <div class="radio-body">
             <h3>IVI (i-Connect nueva generación)</h3>
-            <p><b>Qué puedes hacer:</b> activar CarPlay / Android Auto (USB y Wi-Fi), cámara y casar VIN si el Secure Gateway (SGW) permite escritura.</p>
+            <p><b>Qué puedes hacer:</b> activar CarPlay / Android Auto (USB y Wi-Fi), cámara y casar VIN, solo si el coche no tiene activa la pasarela de seguridad (SGW).</p>
             <small>Desde ~2021 (308 III, 408, C5 X, DS 4 II, Astra L y restylings 2023/2024+).</small>
           </div>
         </article>
@@ -510,7 +517,7 @@
         <p class="sec-lead">En menos de un minuto estás dentro desde el móvil. Para la ITV: lee las averías reales, repáralas y borra el testigo después.</p>
         <div class="steps-4">
           <div class="step-box"><div class="step-num">1</div><b>Enchufa al puerto OBD-II</b><span>Conecta LionCode en la toma de diagnosis (bajo el volante) y pon el contacto sin arrancar el motor.</span></div>
-        <div class="step-box"><div class="step-num">2</div><b>Conéctate a su Wi-Fi</b><span>Únete a la red privada <code>LionCode-XXXX</code> desde tu móvil, tablet o PC (clave incluida en la guía del equipo).</span></div>
+        <div class="step-box"><div class="step-num">2</div><b>Conéctate a su Wi-Fi</b><span>Únete a la red privada <code>LionCode-XXXX</code> desde tu móvil, tablet o PC (la clave viene en la tarjeta incluida en la caja).</span></div>
         <div class="step-box"><div class="step-num">3</div><b>Abre el navegador</b><span>Entra en <code>http://192.168.4.1</code> y pulsa <b>Detectar vehículo</b> (VIN, bus OBD, pantalla y batería 12 V).</span></div>
         <div class="step-box"><div class="step-num">4</div><b>Diagnostica o codifica</b><span>Lanza un escaneo rápido de fallos, usa los asistentes guiados o abre cualquiera de las 53 ECUs con backup JSON/CSV.</span></div>
         </div>
@@ -547,7 +554,7 @@
           <details class="faq-acc"><summary>¿Funciona con mi coche si no está en la lista?</summary><p>Envíanos el número de bastidor (VIN de 17 caracteres) por Telegram o comprúebalo arriba en el verificador VIN y te confirmamos al instante.</p></details>
         <details class="faq-acc"><summary>¿Puedo activar CarPlay en una pantalla SMEG o SMEG+?</summary><p>No. LionCode no trabaja con pantallas SMEG/SMEG+. Para CarPlay y casar pantalla necesitas una unidad NAC, RCC o IVI.</p></details>
         <details class="faq-acc"><summary>¿Puedo deshacer un cambio si me equivoco?</summary><p>Sí. Antes de escribir, descarga el backup en JSON o CSV (compatible con PyPSADiag). Puedes volver a cargarlo, revisar las diferencias exactas y restaurarlo.</p></details>
-        <details class="faq-acc"><summary>¿Qué pasa con los coches de 2023–2024 con Secure Gateway (SGW)?</summary><p>La lectura de fallos y datos funciona con normalidad, pero algunas escrituras pueden quedar bloqueadas por la pasarela de seguridad de Stellantis. LionCode no anula esa protección.</p></details>
+        <details class="faq-acc"><summary>¿Qué pasa con los coches recientes con Secure Gateway (SGW)?</summary><p>Si tu coche lleva la pasarela de seguridad (SGW) activa, LionCode puede leer averías y datos, pero <b>no puede escribir cambios</b>: CarPlay, cámara, casar pantalla y cualquier otra codificación quedan bloqueados. LionCode no anula esa protección. Es habitual a partir de 2021 (NEA2020) y en restylings de 2023–2024: si tu coche es de esos años, consúltanos antes de comprar.</p></details>
         <details class="faq-acc"><summary>¿Necesito un PC con Windows o instalar una app?</summary><p>No. LionCode crea su propia red Wi-Fi (<code>LionCode-XXXX</code>) y funciona desde el navegador de cualquier móvil (iOS/Android), tablet, Mac, Windows o Linux.</p></details>
         <details class="faq-acc"><summary>¿Puedo conectar el puerto USB-C mientras está enchufado al coche?</summary><p><b>Nunca.</b> El puerto USB-C es solo para programación en mesa fuera del vehículo. Desenchufa siempre LionCode del OBD antes de conectar un cable USB-C.</p></details>
         <details class="faq-acc"><summary>¿El firmware es de código abierto?</summary><p>Sí, GNU GPLv3. Puedes consultar licencias, créditos y código fuente en <a href='/credits/'>Open Source / Créditos</a> y en GitHub.</p></details>

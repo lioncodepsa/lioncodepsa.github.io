@@ -19,6 +19,13 @@
   <link rel="alternate" hreflang="en" href="https://lioncodepsa.github.io/en/" />
   <link rel="alternate" hreflang="de" href="https://lioncodepsa.github.io/de/" />
   <link rel="alternate" hreflang="x-default" href="https://lioncodepsa.github.io/" />
+  <link rel="canonical" href="https://lioncodepsa.github.io/de/" />
+  <meta property="og:url" content="https://lioncodepsa.github.io/de/" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta property="og:site_name" content="LionCode" />
 </head>
 <body data-base="../">
   <header>
@@ -71,11 +78,11 @@
         <div>
           <div class="eyebrow"><span class="eyebrow-dot"></span> Hardware v3 · Firmware 3.1 · Einmalzahlung ohne Abo</div>
           <h1>Autonome <span>PSA / Stellantis</span> OBD-Codierung per Smartphone</h1>
-          <p class="hero-sub">CarPlay &amp; Android Auto freischalten, gebrauchte NAC/RCC-Displays anlernen, RD4/RD45-Radio-Piepen entfernen, Start-Stopp deaktivieren und AdBlue- oder TÜV-Fehler direkt im Handy-Browser lösen. Wie der Forum-Arduino – aber fertig montiert per WLAN.</p>
+          <p class="hero-sub">CarPlay &amp; Android Auto freischalten, gebrauchte NAC/RCC-Displays anlernen, RD4/RD45-Radio-Piepen entfernen, Start-Stopp deaktivieren und Fehler nach der Reparatur auslesen und löschen – direkt im Handy-Browser. Wie der Forum-Arduino – aber fertig montiert per WLAN.</p>
           <div class="hero-pills">
             <span class="hero-pill">✓ CarPlay, Android Auto &amp; NAC/RCC anlernen</span>
           <span class="hero-pill">✓ RD4/RD45-Piepen weg &amp; Start-Stopp reversibel</span>
-          <span class="hero-pill">✓ Spiegel anklappen, Licht, AdBlue &amp; TÜV</span>
+          <span class="hero-pill">✓ Spiegel anklappen, Licht &amp; Fehler auslesen</span>
           <span class="hero-pill">✓ Ohne PC &amp; ohne Abo · Automatisches Backup</span>
           </div>
           <div class="hero-cta">
@@ -282,19 +289,19 @@
           <div class="phone-frame">
             <div class="phone-notch" aria-hidden="true"></div>
             <div class="phone-screen" id="phoneScreenWrap">
-              <img id="phoneScreenImg" src="../images/app/app_home.webp" alt="LionCode mobile web app" loading="lazy" />
+              <img id="phoneScreenImg" src="../images/app/app_home_de.webp" alt="LionCode mobile web app" loading="lazy" />
             </div>
           </div>
           <div class="app-tabs" id="appTabs">
-            <button class="app-tab active" type="button" data-img="../images/app/app_home.webp" data-cap="Automatische Fahrzeugerkennung & 12-V-Batteriecheck">
+            <button class="app-tab active" type="button" data-img="../images/app/app_home_de.webp" data-cap="Automatische Fahrzeugerkennung & 12-V-Batteriecheck">
             <span class="app-tab-num">1</span>
             <div><b>Automatische Fahrzeugerkennung & 12-V-Batteriecheck</b><span>Ein Tipp liest die FIN, erkennt Modell, Architektur und OBD-Pins (3/8 oder 6/14), prüft NAC/RCC/IVI-Displays und misst die Batteriespannung.</span></div>
           </button>
-          <button class="app-tab" type="button" data-img="../images/app/app_maint.webp" data-cap="Geführte 4-Schritt-Assistenten (CarPlay, Kamera, AdBlue)">
+          <button class="app-tab" type="button" data-img="../images/app/app_maint_de.webp" data-cap="Geführte 4-Schritt-Assistenten (CarPlay, Kamera, AdBlue)">
             <span class="app-tab-num">2</span>
             <div><b>Geführte 4-Schritt-Assistenten (CarPlay, Kamera, AdBlue)</b><span>Klare Assistenten für CarPlay / Android Auto, Rückfahrkamera, Display- oder RD4/RD45-FIN-Kopplung, neue 12-V-Batterie, SCR/AdBlue-Reset und Start-Stopp.</span></div>
           </button>
-          <button class="app-tab" type="button" data-img="../images/app/app_ecus.webp" data-cap="53 Steuergeräte + PyPSADiag JSON- & CSV-Backups">
+          <button class="app-tab" type="button" data-img="../images/app/app_ecus_de.webp" data-cap="53 Steuergeräte + PyPSADiag JSON- & CSV-Backups">
             <span class="app-tab-num">3</span>
             <div><b>53 Steuergeräte + PyPSADiag JSON- & CSV-Backups</b><span>Übersichtlich sortiert (BSI, Multimedia, CIROCCO-Tacho, Lenkung, ADAS, ESP & [LIN]-Einheiten) mit vollständigem JSON/CSV-Backup vor jedem Schreiben.</span></div>
           </button>
@@ -399,7 +406,7 @@
       <section id="pantallas" class="card-sec">
         <div class="sec-kicker">06 · Visueller Display-Guide</div>
         <h2>Welches Display oder Radio hat mein Auto?</h2>
-        <p class="sec-lead">Für <b>CarPlay, Android Auto oder Display-Kopplung</b> ist der verbaute Mediatyp entscheidend. Foto anklicken zum Vergrößern:</p>
+        <p class="sec-lead">Für <b>CarPlay, Android Auto oder Display-Kopplung</b> ist der verbaute Displaytyp entscheidend. Foto anklicken zum Vergrößern:</p>
         <div class="radio-grid">
           <article class="radio-card">
           <div class="radio-img-wrap" data-zoom="../images/radios/radioR4R5.jpeg" data-zcap="RD4 / RD45 (klassisches Tastenradio)">
@@ -457,7 +464,7 @@
           </div>
           <div class="radio-body">
             <h3>IVI (neue Generation i-Connect)</h3>
-            <p><b>Möglich:</b> CarPlay / Android Auto (USB & kabellos), Kamera und FIN, sofern das Secure Gateway (SGW) Schreibzugriffe zulässt.</p>
+            <p><b>Möglich:</b> CarPlay / Android Auto (USB & kabellos), Kamera und FIN, nur wenn im Fahrzeug kein aktives Secure Gateway (SGW) verbaut ist.</p>
             <small>Ab ca. 2021 (308 III, 408, C5 X, DS 4 II, Astra L & Facelifts 2023/2024+).</small>
           </div>
         </article>
@@ -547,7 +554,7 @@
           <details class="faq-acc"><summary>Mein Modell steht nicht in der Liste – passt LionCode?</summary><p>Prüfen Sie oben Ihre 17-stellige FIN oder senden Sie sie uns per Telegram für eine sofortige Rückmeldung.</p></details>
         <details class="faq-acc"><summary>Kann ich CarPlay bei einem SMEG- oder SMEG+-Display aktivieren?</summary><p>Nein. SMEG/SMEG+ wird nicht unterstützt. Für CarPlay oder Display-Kopplung wird NAC, RCC oder IVI benötigt.</p></details>
         <details class="faq-acc"><summary>Kann ich Änderungen rückgängig machen?</summary><p>Ja. Laden Sie vor jedem Schreibvorgang ein JSON- oder CSV-Backup (PyPSADiag-kompatibel) herunter – Sie können es jederzeit vergleichen und wiederherstellen.</p></details>
-        <details class="faq-acc"><summary>Wie sieht es bei 2023–2024er Modellen mit Secure Gateway (SGW) aus?</summary><p>Das Auslesen von Fehlern funktioniert normal; einige Schreibvorgänge können durch das Stellantis-SGW gesperrt sein. LionCode umgeht kein SGW.</p></details>
+        <details class="faq-acc"><summary>Wie sieht es bei neueren Fahrzeugen mit Secure Gateway (SGW) aus?</summary><p>Hat Ihr Fahrzeug ein aktives Secure Gateway (SGW), kann LionCode Fehler und Daten auslesen, aber <b>keine Änderungen schreiben</b>: CarPlay, Kamera, Display-Kopplung und jede andere Codierung sind gesperrt. LionCode umgeht diesen Schutz nicht. Das ist ab 2021 (NEA2020) und bei Facelifts 2023–2024 üblich: Ist Ihr Fahrzeug aus diesen Jahren, fragen Sie uns vor dem Kauf.</p></details>
         <details class="faq-acc"><summary>Brauche ich einen Windows-PC oder eine App?</summary><p>Nein. LionCode erzeugt ein eigenes WLAN (<code>LionCode-XXXX</code>) und läuft direkt im Browser jedes Smartphones (iOS/Android), Tablets oder Rechners.</p></details>
         <details class="faq-acc"><summary>Darf ich USB-C anschließen, während der Adapter im Auto steckt?</summary><p><b>Niemals.</b> USB-C ist ausschließlich für die Programmierung am Schreibtisch außerhalb des Fahrzeugs gedacht.</p></details>
         <details class="faq-acc"><summary>Ist die Firmware Open Source?</summary><p>Ja, GNU GPLv3. Alle Lizenzhinweise, Credits und Quellcode-Links finden Sie unter <a href='/credits/'>Open Source / Credits</a> und auf GitHub.</p></details>

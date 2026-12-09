@@ -1,44 +1,44 @@
 # Créditos de fotografías de vehículos (Wikimedia Commons)
 
-Todas las fotografías de vehículos incluidas en `docs/img/vehiculos/` proceden de Wikimedia Commons bajo licencias libres (CC0 / Dominio Público / CC BY / CC BY-SA).
+Las 38 fotografías de vehículos proceden de Wikimedia Commons bajo licencias libres. LionCode las ha **recortado y redimensionado**; no se han hecho otros cambios. Las obras derivadas de fotos CC BY-SA se distribuyen bajo la misma licencia.
 
-| Archivo | Archivo original (Wikimedia Commons) | Autor | Licencia |
+| Archivo | Original en Wikimedia Commons | Autor | Licencia |
 | :--- | :--- | :--- | :--- |
-| `peugeot_207_308_i.jpg` | Peugeot 308 5-Türer front-1.JPG | M 93 | CC BY-SA 3.0 |
-| `peugeot_208_i.jpg` | PEUGEOT 208 (A9) front view.jpg | Mateusmatsuda | CC BY 4.0 |
-| `peugeot_208_ii.jpg` | Peugeot 208 II 1.2 PureTech 100 (2021) (52075685626).jpg | Charles from Port Chester, New York | CC BY 2.0 |
-| `peugeot_301.jpg` | 2017 Peugeot 301 (facelift, front).jpg | User3204 | CC BY-SA 4.0 |
-| `peugeot_308_ii.jpg` | 2020 - Peugeot 308 II (B) - 54.jpg | A.BourgeoisP | CC BY-SA 4.0 |
-| `peugeot_308_iii.jpg` | 2022 - Peugeot 308 III (C) - 196.jpg | A.BourgeoisP | CC BY-SA 4.0 |
-| `peugeot_3008_ii.jpg` | Peugeot 3008 II BlueHDi 130 (2021) (52013942904).jpg | Charles from Port Chester, New York | CC BY 2.0 |
-| `peugeot_508_i.jpg` | Peugeot 508 Sedan front.JPG | Tokumeigakarinoaoshima | CC0 1.0 |
-| `peugeot_508_ii.jpg` | 2019 Peugeot 508 GT-Line BlueHDi 1.5 (130 PS) Front (1).jpg | Vauxford | CC BY-SA 4.0 |
-| `peugeot_rifter.jpg` | 2018 Peugeot Rifter Allure BlueHDi 1.6 Front.jpg | Vauxford | CC BY-SA 4.0 |
-| `peugeot_traveller.jpg` | 2019 Peugeot Traveller Business BlueHDi 2.0 Front.jpg | Vauxford | CC BY-SA 4.0 |
-| `citroen_c4_i.jpg` | Citroen C4 front 20081201.jpg | Rudolf Stricker | Attribution |
-| `citroen_c3_iii.jpg` | 2018 Citroen C3 Flair PureTech Front.jpg | Harvey Bold | CC BY 4.0 |
-| `citroen_c_elysee.jpg` | 2016 Dongfeng-Citroën C-Elysée, front 8.5.18.jpg | Kevauto | CC BY-SA 4.0 |
-| `citroen_c4_ii.jpg` | Citroën-C4 Mk2 Front-view.JPG | Luc106 | Public Domain |
-| `citroen_c4_picasso_ii.jpg` | Citroen C4 Picasso II Front.jpg | KGC626 | CC BY-SA 4.0 |
-| `citroen_c4_iii.jpg` | 2021 Citroen C4 Shine Front.jpg | Liam Walker | CC BY-SA 4.0 |
-| `citroen_c5_ii.jpg` | Citroën C5 II front-1.JPG | Luftfahrrad | CC BY-SA 3.0 |
-| `citroen_c5_aircross.jpg` | 2024 Citroen C5 Aircross E-Series PureTech Front.jpg | Harvey Bold | CC0 1.0 |
-| `citroen_c5_x.jpg` | Citroën C5 X PureTech 130 (2022) (53048823247).jpg | Charles from Port Chester, New York | CC BY 2.0 |
-| `citroen_berlingo_iii.jpg` | 2021 Citroen Berlingo Multispace Feel PureTech Front.jpg | Harvey Bold | CC0 1.0 |
-| `citroen_spacetourer.jpg` | 2024 Citroen SpaceTourer Business Lounge BlueHDi Front.jpg | Harvey Bold | CC BY 4.0 |
-| `ds_3_i.jpg` | Citroën DS3 front 20100410.jpg | M 93 | Attribution |
-| `ds_3_crossback.jpg` | DS 3 Crossback E-Tense IMG 9617.jpg | Alexander-93 | CC BY-SA 4.0 |
-| `ds_5.jpg` | 2011 DS 5 (front).jpg | User3204 | CC BY-SA 4.0 |
-| `ds_4_ii.jpg` | DS 4 E-Tense 1X7A0155.jpg | Alexander Migl | CC BY-SA 4.0 |
-| `ds_7.jpg` | 2018 DS 7 Crossback Performance Line PureTech Front.jpg | Harvey Bold | CC BY 4.0 |
-| `opel_corsa_f.jpg` | Opel Corsa F.jpg | ClearHam | CC0 1.0 |
-| `opel_mokka_b.jpg` | Opel Mokka B (2022) (52060594249).jpg | Charles from Port Chester, New York | CC BY 2.0 |
-| `opel_crossland.jpg` | 2018 Opel Crossland X front.jpg | LuvsMG481 | CC BY-SA 4.0 |
-| `opel_grandland.jpg` | 2017 Opel Grandland X 1.6 Turbo D Napred.jpg | KGC626 | CC BY-SA 4.0 |
-| `opel_astra_l.jpg` | Opel Astra L 1X7A6738.jpg | Alexander Migl | CC BY-SA 4.0 |
-| `opel_combo_e.jpg` | 2018 Opel Combo life front quarter left Ruesselsheim LWEOS1817.jpg | Lüko Willms | CC BY-SA 3.0 |
-| `opel_vivaro_c.jpg` | Opel Zafira Life (Facelift) IMG 9905.jpg | Alexander-93 | CC BY-SA 4.0 |
-| `toyota_proace_ii.jpg` | 2024 Toyota ProAce IMG 9982.jpg | Alexander-93 | CC BY-SA 4.0 |
-| `toyota_proace_city.jpg` | 2024 Toyota ProAce City Electric Automesse Ludwigsburg 2024 IMG 1401.jpg | Alexander-93 | CC BY-SA 4.0 |
-| `fiat_doblo_iii.jpg` | Fiat E-Doblò IMG 0740.jpg | Alexander-93 | CC BY-SA 4.0 |
-| `fiat_scudo_iii.jpg` | Fiat Scudo (2022) 1X7A0336.jpg | Alexander Migl | CC BY-SA 4.0 |
+| `peugeot_207_308_i.webp` | [Peugeot 308 5-Türer front-1.JPG](https://commons.wikimedia.org/wiki/File:Peugeot_308_5-T%C3%BCrer_front-1.JPG) | M 93 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `peugeot_208_i.webp` | [PEUGEOT 208 (A9) front view.jpg](https://commons.wikimedia.org/wiki/File:PEUGEOT_208_%28A9%29_front_view.jpg) | Mateusmatsuda | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| `peugeot_208_ii.webp` | [Peugeot 208 II 1.2 PureTech 100 (2021) (52075685626).jpg](https://commons.wikimedia.org/wiki/File:Peugeot_208_II_1.2_PureTech_100_%282021%29_%2852075685626%29.jpg) | Charles from Port Chester, New York | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| `peugeot_301.webp` | [2017 Peugeot 301 (facelift, front).jpg](https://commons.wikimedia.org/wiki/File:2017_Peugeot_301_%28facelift%2C_front%29.jpg) | User3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `peugeot_308_ii.webp` | [2020 - Peugeot 308 II (B) - 54.jpg](https://commons.wikimedia.org/wiki/File:2020_-_Peugeot_308_II_%28B%29_-_54.jpg) | A.BourgeoisP | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `peugeot_308_iii.webp` | [2022 - Peugeot 308 III (C) - 196.jpg](https://commons.wikimedia.org/wiki/File:2022_-_Peugeot_308_III_%28C%29_-_196.jpg) | A.BourgeoisP | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `peugeot_3008_ii.webp` | [Peugeot 3008 II BlueHDi 130 (2021) (52013942904).jpg](https://commons.wikimedia.org/wiki/File:Peugeot_3008_II_BlueHDi_130_%282021%29_%2852013942904%29.jpg) | Charles from Port Chester, New York | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| `peugeot_508_i.webp` | [Peugeot 508 Sedan front.JPG](https://commons.wikimedia.org/wiki/File:Peugeot_508_Sedan_front.JPG) | Tokumeigakarinoaoshima | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `peugeot_508_ii.webp` | [2019 Peugeot 508 GT-Line BlueHDi 1.5 (130 PS) Front (1).jpg](https://commons.wikimedia.org/wiki/File:2019_Peugeot_508_GT-Line_BlueHDi_1.5_%28130_PS%29_Front_%281%29.jpg) | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `peugeot_rifter.webp` | [2018 Peugeot Rifter Allure BlueHDi 1.6 Front.jpg](https://commons.wikimedia.org/wiki/File:2018_Peugeot_Rifter_Allure_BlueHDi_1.6_Front.jpg) | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `peugeot_traveller.webp` | [2019 Peugeot Traveller Business BlueHDi 2.0 Front.jpg](https://commons.wikimedia.org/wiki/File:2019_Peugeot_Traveller_Business_BlueHDi_2.0_Front.jpg) | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `citroen_c4_i.webp` | [Citroen C4 front 20081201.jpg](https://commons.wikimedia.org/wiki/File:Citroen_C4_front_20081201.jpg) | Rudolf Stricker | Attribution |
+| `citroen_c3_iii.webp` | [2018 Citroen C3 Flair PureTech - 1200cc 1.2 (110PS) Petrol - Red - 05-2024, Front.jpg](https://commons.wikimedia.org/wiki/File:2018_Citroen_C3_Flair_PureTech_-_1200cc_1.2_%28110PS%29_Petrol_-_Red_-_05-2024%2C_Front.jpg) | Harvey Bold | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| `citroen_c_elysee.webp` | [2016 Dongfeng-Citroën C-Elysée, front 8.5.18.jpg](https://commons.wikimedia.org/wiki/File:2016_Dongfeng-Citro%C3%ABn_C-Elys%C3%A9e%2C_front_8.5.18.jpg) | Kevauto | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `citroen_c4_ii.webp` | [Citroën-C4 Mk2 Front-view.JPG](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn-C4_Mk2_Front-view.JPG) | Luc106 | Public domain |
+| `citroen_c4_picasso_ii.webp` | [Citroen C4 Picasso II Front.jpg](https://commons.wikimedia.org/wiki/File:Citroen_C4_Picasso_II_Front.jpg) | KGC626 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `citroen_c4_iii.webp` | [2021 Citroen C4 Shine Front.jpg](https://commons.wikimedia.org/wiki/File:2021_Citroen_C4_Shine_Front.jpg) | Liam Walker | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `citroen_c5_ii.webp` | [Citroën C5 II front-1.JPG](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C5_II_front-1.JPG) | Luftfahrrad | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `citroen_c5_aircross.webp` | [2024 Citroen C5 Aircross E-Series PureTech - 1199cc 1.2 (136PS) Petrol - Platinum Grey - 02-2025, Front.jpg](https://commons.wikimedia.org/wiki/File:2024_Citroen_C5_Aircross_E-Series_PureTech_-_1199cc_1.2_%28136PS%29_Petrol_-_Platinum_Grey_-_02-2025%2C_Front.jpg) | Harvey Bold | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `citroen_c5_x.webp` | [Citroën C5 X PureTech 130 (2022) (53048823247).jpg](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C5_X_PureTech_130_%282022%29_%2853048823247%29.jpg) | Charles from Port Chester, New York | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| `citroen_berlingo_iii.webp` | [2021 Citroen Berlingo Multispace Feel PureTech - 1200cc 1.2 (130PS) Petrol - Silver - 11-2024, Front.jpg](https://commons.wikimedia.org/wiki/File:2021_Citroen_Berlingo_Multispace_Feel_PureTech_-_1200cc_1.2_%28130PS%29_Petrol_-_Silver_-_11-2024%2C_Front.jpg) | Harvey Bold | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `citroen_spacetourer.webp` | [2024 Citroen SpaceTourer Business Lounge BlueHDi - 1997cc 2.0 (180PS) Diesel - Perla Nera Black - 02-2024, Front.jpg](https://commons.wikimedia.org/wiki/File:2024_Citroen_SpaceTourer_Business_Lounge_BlueHDi_-_1997cc_2.0_%28180PS%29_Diesel_-_Perla_Nera_Black_-_02-2024%2C_Front.jpg) | Harvey Bold | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| `ds_3_i.webp` | [Citroën DS3 front 20100410.jpg](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_DS3_front_20100410.jpg) | M 93 | Attribution |
+| `ds_3_crossback.webp` | [DS 3 Crossback E-Tense IMG 9617.jpg](https://commons.wikimedia.org/wiki/File:DS_3_Crossback_E-Tense_IMG_9617.jpg) | Alexander-93 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `ds_5.webp` | [2011 DS 5 (front).jpg](https://commons.wikimedia.org/wiki/File:2011_DS_5_%28front%29.jpg) | User3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `ds_4_ii.webp` | [DS 4 E-Tense 1X7A0155.jpg](https://commons.wikimedia.org/wiki/File:DS_4_E-Tense_1X7A0155.jpg) | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `ds_7.webp` | [2018 DS 7 Crossback Performance Line PureTech - 1598cc 1.6 (220PS) Petrol - Red - 05-2024, Front.jpg](https://commons.wikimedia.org/wiki/File:2018_DS_7_Crossback_Performance_Line_PureTech_-_1598cc_1.6_%28220PS%29_Petrol_-_Red_-_05-2024%2C_Front.jpg) | Harvey Bold | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| `opel_corsa_f.webp` | [Opel Corsa F.jpg](https://commons.wikimedia.org/wiki/File:Opel_Corsa_F.jpg) | ClearHam | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `opel_mokka_b.webp` | [Opel Mokka B (2022) (52060594249).jpg](https://commons.wikimedia.org/wiki/File:Opel_Mokka_B_%282022%29_%2852060594249%29.jpg) | Charles from Port Chester, New York | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| `opel_crossland.webp` | [2018 Opel Crossland X front.jpg](https://commons.wikimedia.org/wiki/File:2018_Opel_Crossland_X_front.jpg) | LuvsMG481 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `opel_grandland.webp` | [2017 Opel Grandland X 1.6 Turbo D Napred.jpg](https://commons.wikimedia.org/wiki/File:2017_Opel_Grandland_X_1.6_Turbo_D_Napred.jpg) | KGC626 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `opel_astra_l.webp` | [Opel Astra L 1X7A6738.jpg](https://commons.wikimedia.org/wiki/File:Opel_Astra_L_1X7A6738.jpg) | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `opel_combo_e.webp` | [2018 Opel Combo life front quarter left Ruesselsheim LWEOS1817.jpg](https://commons.wikimedia.org/wiki/File:2018_Opel_Combo_life_front_quarter_left_Ruesselsheim_LWEOS1817.jpg) | Lüko Willms | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `opel_vivaro_c.webp` | [Opel Zafira Life (Facelift) IMG 9905.jpg](https://commons.wikimedia.org/wiki/File:Opel_Zafira_Life_%28Facelift%29_IMG_9905.jpg) | Alexander-93 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `toyota_proace_ii.webp` | [2024 Toyota ProAce IMG 9982.jpg](https://commons.wikimedia.org/wiki/File:2024_Toyota_ProAce_IMG_9982.jpg) | Alexander-93 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `toyota_proace_city.webp` | [2024 Toyota ProAce City Electric Automesse Ludwigsburg 2024 IMG 1401.jpg](https://commons.wikimedia.org/wiki/File:2024_Toyota_ProAce_City_Electric_Automesse_Ludwigsburg_2024_IMG_1401.jpg) | Alexander-93 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `fiat_doblo_iii.webp` | [Fiat E-Doblò IMG 0740.jpg](https://commons.wikimedia.org/wiki/File:Fiat_E-Dobl%C3%B2_IMG_0740.jpg) | Alexander-93 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `fiat_scudo_iii.webp` | [Fiat Scudo (2022) 1X7A0336.jpg](https://commons.wikimedia.org/wiki/File:Fiat_Scudo_%282022%29_1X7A0336.jpg) | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
