@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Open Source / Créditos - LionCode</title>
   <meta name="description" content="LionCode es software libre bajo licencia GNU GPLv3. Créditos, código fuente y atribuciones.">
+  <meta name="theme-color" content="#0b0e13" />
+  <script>(function(){try{var p=new URLSearchParams(location.search).get("theme"),t=p||localStorage.getItem("lioncode_theme")||"fusion";if(t==="pse"||t==="fusion"||t==="heritage")document.documentElement.dataset.theme=t;}catch(_){}})();</script>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="canonical" href="https://lioncodepsa.github.io/credits/" />
   <meta property="og:url" content="https://lioncodepsa.github.io/credits/" />
@@ -26,12 +28,22 @@
     <div class="container">
       <div class="header-content">
         <a href="/"><img src="../images/logo_lockup.png" alt="LionCode" class="logo"></a>
-        <nav class="lang-switcher">
-          <a href="/" class="active">ES</a>
-          <a href="/fr/">FR</a>
-          <a href="/en/">EN</a>
-          <a href="/de/">DE</a>
-        </nav>
+        <div class="header-right">
+          <div class="psa-theme-pill" title="Paleta Peugeot Sport">
+            <div class="psa-theme-stops">
+              <button type="button" class="psa-stop" data-theme-pick="0" title="PSE · 9X8">PSE</button>
+              <button type="button" class="psa-stop active" data-theme-pick="1" title="Fusión PSA Sport">PSA</button>
+              <button type="button" class="psa-stop" data-theme-pick="2" title="Heritage · PTS">PTS</button>
+            </div>
+            <input type="range" class="psa-range" data-psa-range min="0" max="2" step="1" value="1" aria-label="Paleta Peugeot Sport" />
+          </div>
+          <nav class="lang-switcher">
+            <a href="/" class="active">ES</a>
+            <a href="/fr/">FR</a>
+            <a href="/en/">EN</a>
+            <a href="/de/">DE</a>
+          </nav>
+        </div>
       </div>
     </div>
   </header>
@@ -218,5 +230,6 @@
       </div>
     </div>
   </footer>
+  <script src="../js/theme.js"></script>
 </body>
 </html>

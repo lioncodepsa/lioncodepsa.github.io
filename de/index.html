@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LionCode — Autonome OBD-Diagnose & Codierung für PSA / Stellantis</title>
   <meta name="description" content="Apple CarPlay & Android Auto freischalten, Fehler vor dem TÜV lesen und löschen, NAC/RCC/IVI-Displays anlernen direkt vom Smartphone. Eigenständig per WLAN, ohne Abo." />
-  <meta name="theme-color" content="#070d1a" />
+  <meta name="theme-color" content="#0b0e13" />
+  <script>(function(){try{var p=new URLSearchParams(location.search).get("theme"),t=p||localStorage.getItem("lioncode_theme")||"fusion";if(t==="pse"||t==="fusion"||t==="heritage")document.documentElement.dataset.theme=t;}catch(_){}})();</script>
   <meta property="og:title" content="LionCode — Autonome OBD-Diagnose & Codierung für PSA / Stellantis" />
   <meta property="og:description" content="Apple CarPlay & Android Auto freischalten, Fehler vor dem TÜV lesen und löschen, NAC/RCC/IVI-Displays anlernen direkt vom Smartphone. Eigenständig per WLAN, ohne Abo." />
   <meta property="og:image" content="https://lioncodepsa.github.io/images/producto/lioncode_hero_dark.jpg" />
@@ -47,6 +48,14 @@
           <a href="#faq">FAQ</a>
         </nav>
         <div class="header-right">
+          <div class="psa-theme-pill" title="Peugeot Sport Farbpalette">
+            <div class="psa-theme-stops">
+              <button type="button" class="psa-stop" data-theme-pick="0" title="PSE · 9X8">PSE</button>
+              <button type="button" class="psa-stop active" data-theme-pick="1" title="PSA Sport Fusion">PSA</button>
+              <button type="button" class="psa-stop" data-theme-pick="2" title="Heritage · PTS">PTS</button>
+            </div>
+            <input type="range" class="psa-range" data-psa-range min="0" max="2" step="1" value="1" aria-label="Peugeot Sport Farbpalette" />
+          </div>
           <nav class="lang-switcher" aria-label="Language">
             <a href="/">ES</a>
             <a href="/fr/">FR</a>
@@ -70,6 +79,18 @@
       <a href="#vehiculos">Fahrzeuge</a>
       <a href="#itv">TÜV</a>
       <a href="#faq">FAQ</a>
+      <div class="psa-drawer-theme">
+        <div class="psa-drawer-head">
+          <span>Peugeot Sport Palette</span>
+          <span data-theme-label>PSA Sport Fusion</span>
+        </div>
+        <input type="range" class="psa-range" data-psa-range min="0" max="2" step="1" value="1" aria-label="Peugeot Sport Palette" />
+        <div class="psa-drawer-stops">
+          <button type="button" class="psa-stop" data-theme-pick="0">PSE · 9X8</button>
+          <button type="button" class="psa-stop active" data-theme-pick="1">Fusion</button>
+          <button type="button" class="psa-stop" data-theme-pick="2">Heritage · PTS</button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -347,10 +368,10 @@
         <div id="viewer-3d-container" class="viewer-box">
           <div id="viewer-poster" class="viewer-poster">
             <svg width="64" height="64" viewBox="0 0 80 80" fill="none" aria-hidden="true">
-              <rect x="20" y="15" width="40" height="50" rx="4" stroke="#3b82f6" stroke-width="2" fill="rgba(59,130,246,0.1)"/>
-              <circle cx="40" cy="40" r="6" stroke="#93c5fd" stroke-width="2"/>
-              <line x1="40" y1="20" x2="40" y2="34" stroke="#93c5fd" stroke-width="1.5"/>
-              <line x1="40" y1="46" x2="40" y2="62" stroke="#93c5fd" stroke-width="1.5"/>
+              <rect x="20" y="15" width="40" height="50" rx="4" stroke="var(--primary-2)" stroke-width="2" fill="var(--primary-soft)"/>
+              <circle cx="40" cy="40" r="6" stroke="var(--primary-light)" stroke-width="2"/>
+              <line x1="40" y1="20" x2="40" y2="34" stroke="var(--primary-light)" stroke-width="1.5"/>
+              <line x1="40" y1="46" x2="40" y2="62" stroke="var(--primary-light)" stroke-width="1.5"/>
             </svg>
             <div>Interaktive 3D-Ansicht wird geladen...</div>
           </div>
@@ -592,6 +613,7 @@
     </div>
   </div>
 
+  <script src="../js/theme.js"></script>
   <script src="../js/site.js"></script>
 </body>
 </html>

@@ -4,14 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LionCode — Visor 3D despiezable</title>
+<script>(function(){try{var p=new URLSearchParams(location.search).get("theme"),t=p||localStorage.getItem("lioncode_theme")||"fusion";if(t==="pse"||t==="fusion"||t==="heritage")document.documentElement.dataset.theme=t;}catch(_){}})();</script>
 <style>
-  :root { --bg:#0f1115; --panel:#171a21; --line:#272c36; --text:#e6e8ec; --muted:#9aa3b2; --acc:#4da3ff; }
+  :root, [data-theme="fusion"] { --bg:#0b0e13; --panel:#12161f; --line:rgba(148,163,184,0.16); --text:#f1f5f9; --muted:#8b9ab0; --acc:#009fe3; --acc-soft:rgba(0,159,227,0.16); --acc-light:#74c9f8; }
+  [data-theme="pse"] { --bg:#0b0d10; --panel:#12151b; --line:rgba(156,168,186,0.15); --text:#f2f5f8; --muted:#8a95a5; --acc:#d4fb00; --acc-soft:rgba(202,240,0,0.14); --acc-light:#d4fb00; }
+  [data-theme="heritage"] { --bg:#080d17; --panel:#0f1726; --line:rgba(148,163,184,0.17); --text:#f3f6fb; --muted:#8c9db8; --acc:#009fe3; --acc-soft:rgba(0,159,227,0.16); --acc-light:#7dd3fc; }
   * { box-sizing:border-box; }
   html,body { margin:0; height:100%; background:var(--bg); color:var(--text); font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; overflow:hidden; }
   #view { position:fixed; inset:0; }
   canvas { display:block; width:100%; height:100%; outline:none; touch-action:none; cursor:grab; }
   canvas:active { cursor:grabbing; }
-  #panel { position:fixed; top:12px; left:12px; width:268px; max-height:calc(100% - 24px); overflow:auto; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; box-shadow:0 8px 30px rgba(0,0,0,.35); }
+  #panel { position:fixed; top:12px; left:12px; width:268px; max-height:calc(100% - 24px); overflow:auto; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; box-shadow:0 8px 30px rgba(0,0,0,.45); }
   #panel h1 { font-size:15px; margin:0 0 2px; }
   #panel .sub { color:var(--muted); font-size:12px; margin-bottom:12px; }
   .row { margin:10px 0; }
@@ -21,15 +24,15 @@
   .chk input { accent-color:var(--acc); }
   .sw { width:10px; height:10px; border-radius:3px; display:inline-block; border:1px solid #0006; }
   .btns { display:flex; flex-wrap:wrap; gap:6px; }
-  button { background:#222833; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 10px; font:inherit; font-size:12px; cursor:pointer; }
+  button { background:#1d2431; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 10px; font:inherit; font-size:12px; cursor:pointer; }
   button:hover { border-color:var(--acc); }
-  button.on { background:#16365a; border-color:var(--acc); }
-  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:16px 0 6px; font-weight:600; }
+  button.on { background:var(--acc-soft); border-color:var(--acc); color:var(--acc-light); }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--acc-light); margin:16px 0 6px; font-weight:700; }
   table { width:100%; border-collapse:collapse; font-size:12px; }
   td { padding:3px 4px; border-top:1px solid var(--line); }
   td:first-child { white-space:nowrap; }
-  #tip { position:fixed; pointer-events:none; background:#000c; border:1px solid #fff3; color:#fff; padding:6px 9px; border-radius:8px; font-size:12px; max-width:280px; display:none; z-index:5; }
-  #tip b { color:#8cc8ff; }
+  #tip { position:fixed; pointer-events:none; background:#000d; border:1px solid var(--line); color:#fff; padding:6px 9px; border-radius:8px; font-size:12px; max-width:280px; display:none; z-index:5; }
+  #tip b { color:var(--acc-light); }
   #note { color:var(--muted); font-size:11px; margin-top:12px; }
   #toggle { position:fixed; top:12px; left:12px; z-index:6; display:none; }
   @media (max-width:640px){ #panel{ width:calc(100% - 24px); max-height:46%; top:auto; bottom:12px; } }
@@ -354,5 +357,6 @@ applyExplode(0);
   placeCam(); renderer.render(scene, camera);
 })();
 </script>
+<script src="../js/theme.js"></script>
 </body>
 </html>
