@@ -63,5 +63,5 @@ lioncodepsa.github.io/
 ## 🚀 Publicación y contacto
 
 - **Hosting**: GitHub Pages automático desde la rama `main` en **https://lioncodepsa.github.io/**
-- **Repositorio de firmware y hardware (GPLv3)**: https://github.com/hualde/esp32-lioncode
+- **Código fuente del firmware (GPLv3)**: https://github.com/lioncodepsa/lioncode-firmware
 - **Contacto**: Telegram [@lioncodepsa](https://t.me/lioncodepsa) · TikTok [@lioncodepsa](https://www.tiktok.com/@lioncodepsa) · Email `lioncodepsa@proton.me`
