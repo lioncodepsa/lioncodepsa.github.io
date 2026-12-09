@@ -1,25 +1,62 @@
-# LionCode - Sitio Web de Marketing
+# LionCode — Web Comercial Oficial
 
-Sitio estático multilingüe para LionCode, dongle de diagnóstico y codificación OBD ESP32 para vehículos PSA/Stellantis.
+Sitio estático oficial de **LionCode** (`https://lioncodepsa.github.io/`), el dongle autónomo OBD-II con Wi-Fi para diagnóstico y telecodificación de vehículos **PSA / Stellantis** (Peugeot, Citroën, DS, Opel/Vauxhall, Toyota ProAce/ProAce City y Fiat Scudo/Doblo).
 
-## 🌐 Idiomas
+---
 
-- **Español** (default): `/` → `index.html`
-- **Francés**: `/fr/` → `fr/index.html`
-- **Inglés**: `/en/` → `en/index.html`
-- **Alemán**: `/de/` → `de/index.html`
+## 🌐 Idiomas y páginas
 
-Cada idioma tiene contenido natural adaptado (no traducciones literales).
+| Idioma / Sección | Ruta | Archivo |
+| :--- | :--- | :--- |
+| **Español** (principal) | `/` | `index.html` |
+| **Francés** | `/fr/` | `fr/index.html` |
+| **Inglés** | `/en/` | `en/index.html` |
+| **Alemán** | `/de/` | `de/index.html` |
+| **Visor 3D del hardware v3** | `/3d/` | `3d/index.html` |
+| **Licencia GPLv3 y Créditos** | `/credits/` | `credits/index.html` |
+| **Guía del Cliente (PDF)** | `/docs/LionCode_Guia_Cliente.pdf` | `docs/LionCode_Guia_Cliente.pdf` |
 
-## 🎨 Diseño
+Cada idioma cuenta con textos redactados de forma natural y coherente (sin traducciones literales).
 
-- **Colores**: Dark navy `#0f172a`, blue `#3b82f6`, light blue `#93c5fd`, white text
-- **Motivo**: Patrón sutil de líneas de circuito en el fondo
-- **Mobile-first**: Diseño responsive, optimizado para TikTok → sitio web en móviles
-- **Sin build step**: HTML/CSS puro + JavaScript vanilla mínimo
+---
 
-## 🚀 Deploy
+## ✨ Qué incluye la web (v3.1)
 
-Configurado para GitHub Pages en https://lioncodepsa.github.io
+- **Hero comercial y galería de estudio**: fotos reales del dongle (`images/producto/`), selector de idiomas persistente y CTAs directos a Telegram (`@lioncodepsa`).
+- **Interfaz real del equipo**: mockup móvil interactivo con pestañas (Inicio, 53 ECUs, Mantenimiento y Multimedia) usando imágenes WebP optimizadas (`images/app/*.webp`).
+- **Comprobador de compatibilidad por VIN** (`js/site.js`): valida 100 % en local (sin enviar el VIN a ningún servidor) la arquitectura del coche (`AEE2004`, `AEE2010` o `NEA2020`) y el modo de pines OBD automáticos.
+- **Identificador visual de pantallas multimedia**: comparativa fotográfica con zoom modal de las 5 pantallas PSA (`SMEG+`, `RCC`, `NAC`, `IVI`, `RD4/RD45`).
+- **Catálogo visual de 38 vehículos compatibles**: con filtros interactivos por marca y arquitectura (`images/vehiculos/`).
+- **Seguimiento de origen sin cookies (`?ref=` / `?utm_source=`)**: guarda la referencia en `sessionStorage`, la mantiene al cambiar de idioma y la añade discretamente (`[ref:<origen>]`) a los enlaces de Telegram para medir campañas (p. ej. `?ref=tiktok`, `?ref=foro`).
+- **Optimización móvil**: todas las imágenes están comprimidas y optimizadas (`WebP` + JPEG progresivo, ~1,76 MB en total para todo el catálogo de imágenes) y sin dependencias externas pesadas ni paso de compilación (*zero build step*).
 
-**Nota:** El dominio personalizado lioncodepsa.com se puede configurar más adelante una vez que esté registrado y configurado el DNS.
+---
+
+## 📁 Estructura
+
+```text
+lioncodepsa.github.io/
+├── index.html                  # Español (raíz)
+├── fr/index.html               # Francés
+├── en/index.html               # Inglés
+├── de/index.html               # Alemán
+├── 3d/index.html               # Visor 3D interactivo del Hardware v3
+├── credits/index.html          # Créditos open-source, Wikimedia Commons y GPLv3
+├── css/style.css               # Hoja de estilos principal
+├── js/site.js                  # Comprobador VIN, filtros, mockup, lightbox y ?ref=
+├── docs/LionCode_Guia_Cliente.pdf
+└── images/
+    ├── logo.png, logo_full.png, logo_icon.png
+    ├── producto/               # Fotos de estudio del dispositivo
+    ├── app/                    # Capturas WebP de la interfaz embebida
+    ├── radios/                 # Fotos de sistemas multimedia PSA
+    └── vehiculos/              # 38 vehículos compatibles
+```
+
+---
+
+## 🚀 Publicación y contacto
+
+- **Hosting**: GitHub Pages automático desde la rama `main` en **https://lioncodepsa.github.io/**
+- **Repositorio de firmware y hardware (GPLv3)**: https://github.com/hualde/esp32-lioncode
+- **Contacto**: Telegram [@lioncodepsa](https://t.me/lioncodepsa) · TikTok [@lioncodepsa](https://www.tiktok.com/@lioncodepsa) · Email `lioncodepsa@proton.me`
