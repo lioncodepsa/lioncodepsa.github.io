@@ -48,8 +48,9 @@
       vinNoBrand: (w) => `<b>No compatible (${w}):</b> el prefijo del fabricante no corresponde a vehículos del grupo PSA / Stellantis soportados.`,
       vinExtPlat: (b, v) => `<b>NO COMPATIBLE:</b> ${b} (${v}) corresponde a una plataforma externa (Toyota B0, Mitsubishi o Fiat Sevel/Tofas).`,
       vinFiatOnly: "<b>NO COMPATIBLE:</b> en Fiat solo aplican los modelos sobre plataforma PSA K0/K9 (Scudo III, Ulysse, Doblò III).",
+      vinUnknown: (b, v) => `<b>NO RECONOCIDO:</b> ${b} (código ${v}) no coincide con ningún modelo de nuestra lista de compatibles. No lo garantizamos: escríbenos con el VIN y te lo confirmamos antes de comprar.`,
       vinPartial: (b, m) => `<span class="badge b-part">SOPORTE PARCIAL · AEE2004</span> <b>${b} — ${m}</b><br><span class="muted">Pines OBD: 3/8 (automático en LionCode) · KWP2000 (10 ECUs: radio RD4/RD45, pantallas, dirección DAE_BVH2, airbag, audio). Sin BSI2004.</span>`,
-      vinFull: (b, m, y, nea) => `<span class="badge b-full">SOPORTE COMPLETO · ${nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">Pines OBD: <b>${nea ? "6/14" : "3/8"}</b> (selección automática en LionCode) · Diagnóstico DTC, asistentes CarPlay/cámara/mantenimiento y telecodificación.${nea ? " Nota: si el coche tiene la pasarela de seguridad (SGW) activa, solo podrás leer; las escrituras (CarPlay, cámara, codificación) quedan bloqueadas." : ""}</span>`,
+      vinFull: (b, m, y, nea) => `<span class="badge b-full">SOPORTE COMPLETO · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">Pines OBD: <b>${nea === null ? "3/8 o 6/14" : nea ? "6/14" : "3/8"}</b> (selección automática en LionCode) · Diagnóstico DTC, asistentes CarPlay/cámara/mantenimiento y telecodificación.${nea !== false ? " Nota: si el coche tiene la pasarela de seguridad (SGW) activa, solo podrás leer; las escrituras (CarPlay, cámara, codificación) quedan bloqueadas." : ""}</span>`,
       fullBadge: "Completo",
       partBadge: "Parcial",
       platLabel: "Plataforma",
@@ -64,8 +65,9 @@
       vinNoBrand: (w) => `<b>Non compatible (${w}) :</b> ce préfixe constructeur ne correspond pas à un véhicule PSA / Stellantis pris en charge.`,
       vinExtPlat: (b, v) => `<b>NON COMPATIBLE :</b> ${b} (${v}) repose sur une plateforme externe (Toyota B0, Mitsubishi ou Fiat Sevel/Tofas).`,
       vinFiatOnly: "<b>NON COMPATIBLE :</b> chez Fiat, seuls les modèles sur plateforme PSA K0/K9 sont compatibles (Scudo III, Ulysse, Doblò III).",
+      vinUnknown: (b, v) => `<b>NON RECONNU :</b> ${b} (code ${v}) ne correspond à aucun modèle de notre liste de compatibilité. Nous ne le garantissons pas : écrivez-nous avec le VIN et nous vous confirmerons avant l’achat.`,
       vinPartial: (b, m) => `<span class="badge b-part">SUPPORT PARTIEL · AEE2004</span> <b>${b} — ${m}</b><br><span class="muted">Broches OBD : 3/8 (automatique sur LionCode) · KWP2000 (10 calculateurs : autoradio RD4/RD45, écrans, direction DAE_BVH2, airbag, audio). Sans BSI2004.</span>`,
-      vinFull: (b, m, y, nea) => `<span class="badge b-full">SUPPORT COMPLET · ${nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">Broches OBD : <b>${nea ? "6/14" : "3/8"}</b> (sélection automatique LionCode) · Diagnostic DTC, assistants CarPlay/caméra/entretien et télécodage.${nea ? " Note : si la passerelle de sécurité (SGW) est active, lecture seule ; les écritures (CarPlay, caméra, codage) sont bloquées." : ""}</span>`,
+      vinFull: (b, m, y, nea) => `<span class="badge b-full">SUPPORT COMPLET · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">Broches OBD : <b>${nea === null ? "3/8 ou 6/14" : nea ? "6/14" : "3/8"}</b> (sélection automatique LionCode) · Diagnostic DTC, assistants CarPlay/caméra/entretien et télécodage.${nea !== false ? " Note : si la passerelle de sécurité (SGW) est active, lecture seule ; les écritures (CarPlay, caméra, codage) sont bloquées." : ""}</span>`,
       fullBadge: "Complet",
       partBadge: "Partiel",
       platLabel: "Plateforme",
@@ -80,8 +82,9 @@
       vinNoBrand: (w) => `<b>Not compatible (${w}):</b> manufacturer prefix does not match supported PSA / Stellantis vehicles.`,
       vinExtPlat: (b, v) => `<b>NOT COMPATIBLE:</b> ${b} (${v}) uses an external platform (Toyota B0, Mitsubishi or Fiat Sevel/Tofas).`,
       vinFiatOnly: "<b>NOT COMPATIBLE:</b> for Fiat, only PSA K0/K9 platform vans apply (Scudo III, Ulysse, Doblò III).",
+      vinUnknown: (b, v) => `<b>NOT RECOGNISED:</b> ${b} (code ${v}) does not match any model on our compatibility list. We cannot guarantee it: send us the VIN and we will confirm before you buy.`,
       vinPartial: (b, m) => `<span class="badge b-part">PARTIAL SUPPORT · AEE2004</span> <b>${b} — ${m}</b><br><span class="muted">OBD pins: 3/8 (automatic on LionCode) · KWP2000 (10 ECUs: RD4/RD45 radio, displays, DAE_BVH2 steering, airbag, audio). No BSI2004.</span>`,
-      vinFull: (b, m, y, nea) => `<span class="badge b-full">FULL SUPPORT · ${nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">OBD pins: <b>${nea ? "6/14" : "3/8"}</b> (automatic on LionCode) · DTC diagnostics, CarPlay/camera/maintenance wizards & coding.${nea ? " Note: if the car has an active Secure Gateway (SGW), read-only; writes (CarPlay, camera, coding) are blocked." : ""}</span>`,
+      vinFull: (b, m, y, nea) => `<span class="badge b-full">FULL SUPPORT · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">OBD pins: <b>${nea === null ? "3/8 or 6/14" : nea ? "6/14" : "3/8"}</b> (automatic on LionCode) · DTC diagnostics, CarPlay/camera/maintenance wizards & coding.${nea !== false ? " Note: if the car has an active Secure Gateway (SGW), read-only; writes (CarPlay, camera, coding) are blocked." : ""}</span>`,
       fullBadge: "Full",
       partBadge: "Partial",
       platLabel: "Platform",
@@ -96,8 +99,9 @@
       vinNoBrand: (w) => `<b>Nicht kompatibel (${w}):</b> Herstellerpräfix gehört nicht zu unterstützten PSA / Stellantis-Fahrzeugen.`,
       vinExtPlat: (b, v) => `<b>NICHT KOMPATIBEL:</b> ${b} (${v}) nutzt eine Fremdplattform (Toyota B0, Mitsubishi oder Fiat Sevel/Tofas).`,
       vinFiatOnly: "<b>NICHT KOMPATIBEL:</b> bei Fiat werden nur PSA-K0/K9-Modelle unterstützt (Scudo III, Ulysse, Doblò III).",
+      vinUnknown: (b, v) => `<b>NICHT ERKANNT:</b> ${b} (Code ${v}) passt zu keinem Modell unserer Kompatibilitätsliste. Keine Garantie: Schreiben Sie uns die FIN, wir bestätigen vor dem Kauf.`,
       vinPartial: (b, m) => `<span class="badge b-part">TEILUNTERSTÜTZUNG · AEE2004</span> <b>${b} — ${m}</b><br><span class="muted">OBD-Pins: 3/8 (automatisch in LionCode) · KWP2000 (10 Steuergeräte: RD4/RD45 Radio, Displays, DAE_BVH2 Lenkung, Airbag, Audio). Ohne BSI2004.</span>`,
-      vinFull: (b, m, y, nea) => `<span class="badge b-full">VOLLE UNTERSTÜTZUNG · ${nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">OBD-Pins: <b>${nea ? "6/14" : "3/8"}</b> (automatisch in LionCode) · DTC-Diagnose, CarPlay/Kamera/Wartungs-Assistenten & Codierung.${nea ? " Hinweis: Bei aktivem Secure Gateway (SGW) nur Lesezugriff; Schreibvorgänge (CarPlay, Kamera, Codierung) sind gesperrt." : ""}</span>`,
+      vinFull: (b, m, y, nea) => `<span class="badge b-full">VOLLE UNTERSTÜTZUNG · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">OBD-Pins: <b>${nea === null ? "3/8 oder 6/14" : nea ? "6/14" : "3/8"}</b> (automatisch in LionCode) · DTC-Diagnose, CarPlay/Kamera/Wartungs-Assistenten & Codierung.${nea !== false ? " Hinweis: Bei aktivem Secure Gateway (SGW) nur Lesezugriff; Schreibvorgänge (CarPlay, Kamera, Codierung) sind gesperrt." : ""}</span>`,
       fullBadge: "Voll",
       partBadge: "Teilweise",
       platLabel: "Plattform",
@@ -209,32 +213,77 @@
     }
   }
 
-  /* 7. VIN Compatibility Decoder */
+  /* 7. VIN Compatibility Decoder
+     Lista blanca estricta: solo se da por compatible un VIN cuyo WMI + familia (pos. 4)
+     + versión (pos. 5) + año (pos. 10) coincide con un modelo del catálogo, comprobado con
+     VIN reales. Cualquier otra combinación => "no reconocido" (nunca "compatible" por defecto). */
   const WMI = {
     VF3: "Peugeot", VR3: "Peugeot", "8AD": "Peugeot", "936": "Peugeot",
     VF7: "Citroën", VR7: "Citroën", "8BC": "Citroën", "935": "Citroën",
     VR1: "DS Automobiles",
-    VXK: "Opel / Vauxhall", W0V: "Opel / Vauxhall", VXV: "Opel / Vauxhall",
-    YAR: "Toyota (PSA K0/K9)", ZFA: "Fiat (PSA K0/K9)"
+    VXK: "Opel / Vauxhall", W0V: "Opel / Vauxhall", W0L: "Opel / Vauxhall", VXE: "Opel / Vauxhall",
+    YAR: "Toyota", ZFA: "Fiat", VXF: "Fiat", VYF: "Fiat"
   };
+  // Letra de año (pos. 10). En VIN PSA anteriores a ~2010 aquí hay una cifra (año no deducible).
   const YEAR_MAP = { A:2010,B:2011,C:2012,D:2013,E:2014,F:2015,G:2016,H:2017,J:2018,K:2019,L:2020,M:2021,N:2022,P:2023,R:2024,S:2025,T:2026,V:2027 };
-  const NO_COMPAT = new Set(["PM","PN","PS","VU","BU","AA","AB","YA","YB","YC","YD","YE"]);
-  const AEE2004 = new Set(["3A","3C","3E","3H","WA","WB","WC","WD","WE","WK","4A","4C","4E","4H","0U","0A","0E","LA","LC","UA","UD","SC"]);
-  const NEA_PURE = new Set(["FP","F3","F4","ND","J4"]);
-  const MODEL_MAP = {
-    MJ:"3008 II / 5008 II", MC:"3008 II / 5008 II", MR:"3008 II / 5008 II",
-    LB:"308 II", LC:"308 II", LJ:"308 II SW", LR:"308 II SW", LW:"308 II",
-    CA:"208 I", CB:"208 I", CC:"208 I", CR:"208 I", CU:"2008 I", DD:"301 / C-Elysée",
-    "8D":"508 I", "8E":"508 I SW", FB:"508 II", FC:"508 II SW", FJ:"508 II", FR:"508 II / DS 4 II",
-    UB:"208 II / 2008 II", UH:"208 II / Corsa F", UP:"208 II / 2008 II / DS 3 / Corsa F", UR:"208 II / DS 3 / Corsa F", US:"2008 II / Mokka B", UK:"Mokka B",
-    FP:"308 III / 408 / Astra L", F3:"308 III / DS 4 II / Astra L", F4:"308 III SW / DS 4 II / Astra L",
-    NC:"C4 II", NX:"DS 4 I", KF:"DS 5", "3A":"C4 Picasso II / 307", "3B":"C4 Picasso II", "3C":"C4 Picasso II / 307", "3D":"C4 Picasso II",
-    "0B":"C4 Cactus", SX:"C3 III", "2C":"C3 Aircross I", "2R":"C3 Aircross I", AR:"C5 Aircross",
-    BA:"C4 III / C4 X", BB:"C4 III / C4 X", BC:"C4 III / C4 X", BD:"C4 III / C4 X", ND:"C5 X",
-    JC:"DS 7", JR:"DS 7", J4:"DS 7 (NEA2020)", UC:"DS 3 Crossback", F2:"DS 9",
-    "7H":"Crossland", "75":"Crossland", Z1:"Grandland", "76":"Grandland",
-    RD:"C5 II (X7)", RW:"C5 II Tourer (X7)", SA:"DS 3 I", SB:"DS 3 Cabrio"
-  };
+  // Plataformas externas conocidas (pos. 4-5): 107/108/C1, 4007/C-Crosser, 4008/C4 Aircross, Bipper/Nemo, Boxer/Jumper.
+  const NO_COMPAT = new Set(["PM","PN","PS","VU","VV","BU","AA","AB","YA","YB","YC","YD","YE"]);
+  // [WMIs, pos.4, pos.5 admitidas ("" = cualquiera), modelo (o mapa por pos.5), clave, desde, hasta]
+  // "desde" >= 2010 obliga a que la pos. 10 sea una letra de año dentro del rango (descarta 406, C5 I, Xsara, 807/C8...).
+  const PSA_P = ["VF3"], PSA_C = ["VF7"];
+  const MODELS = [
+    [PSA_P, "W", "ABCE",  "207", "P:W", 2006, 2015],
+    [PSA_P, "3", "BCEH",  "307 (fase 2, 2005–2008)", "P:3", 2001, 2009],
+    [PSA_P, "4", "ABCEH", "308 I", "P:4", 2007, 2014],                  // 4J = RCZ: excluido
+    [PSA_P, "0", "UE",    { U:"3008 I", E:"5008 I" }, "P:0", 2009, 2017],
+    [PSA_P, "C", "ACU",   { A:"208 I", C:"208 I", U:"2008 I" }, "P:C", 2012, 2020],
+    [PSA_P, "D", "D",     "301", "P:D", 2012, 2021],
+    [PSA_P, "L", "BCHP",  { B:"308 II", C:"308 SW II", H:"308 II", P:"308 II" }, "P:L", 2013, 2022],
+    [PSA_P, "M", "",      "3008 II / 5008 II", "P:M", 2016, 2024],
+    [PSA_P, "8", "DEU",   { D:"508 I", E:"508 I / 508 SW I", U:"508 RXH" }, "P:8", 2010, 2019],
+    [["VR3"], "U", "",    { P:"208 II", H:"e-208", S:"2008 II", K:"e-2008", _:"208 II / 2008 II" }, "P:U", 2019, 2027],
+    [["VR3"], "F", "",    "308 III / 408 / 508 II", "P:F", 2018, 2027],
+    [["VR3"], "E", "",    "K9 (Partner / Rifter)", "P:E", 2018, 2027],  // VF3E = 807: excluido
+    [["VF3", "VR3"], "V", "", "K0 (Expert / Traveller)", "P:V", 2016, 2027],
+    [PSA_C, "S", "CXAB",  { C:"C3 II", X:"C3 III", A:"DS 3", B:"DS 3 Cabrio" }, "C:S", 2009, 2025], // SH = C3 Picasso: excluido
+    [PSA_C, "L", "AC",    "C4 I", "C:L", 2004, 2011],
+    [PSA_C, "U", "ABDE",  "C4 Picasso I", "C:U", 2006, 2014],
+    [PSA_C, "2", "R",     "C3 Aircross I", "C:2", 2017, 2025],
+    [PSA_C, "D", "D",     "C-Elysée", "C:D", 2012, 2023],              // VF7DC/DE = C5 I: excluido
+    [PSA_C, "N", "CX",    { C:"C4 II", X:"DS 4 I" }, "C:N", 2010, 2019], // VF7N0-2 = Xsara: excluido
+    [PSA_C, "0", "BP",    "C4 Cactus", "C:0", 2014, 2022],
+    [PSA_C, "3", "ADE",   "C4 Picasso II / SpaceTourer", "C:3", 2013, 2023],
+    [PSA_C, "R", "DW",    "C5 II (X7)", "C:R", 2008, 2018],            // VF7RC/RE = C5 I: excluido
+    [PSA_C, "K", "",      "DS 5", "C:K", 2011, 2019],
+    [["VR7"], "A", "",    "C5 Aircross", "C:A", 2018, 2026],
+    [["VR7"], "B", "",    { A:"C4 III", C:"ë-C4", D:"C4 X", _:"C4 III / C4 X" }, "C:B", 2020, 2027],
+    [["VR7"], "N", "",    "C5 X", "C:N7", 2021, 2027],
+    [["VR7"], "E", "",    "K9 (Berlingo)", "C:E", 2018, 2027],         // VF7E = C8: excluido
+    [["VF7", "VR7"], "V", "", "K0 (Jumpy / SpaceTourer)", "C:V", 2016, 2027],
+    [["VR1"], "U", "",    "DS 3 Crossback / DS 3", "D:U", 2019, 2027],
+    [["VR1"], "F", "",    "DS 4 II", "D:F", 2021, 2027],
+    [["VR1"], "J", "",    "DS 7", "D:J", 2017, 2027],
+    [["VR1"], "X", "",    "DS 9", "D:X", 2020, 2027],
+    [["VXK"], "U", "",    { P:"Corsa F", H:"Corsa-e", S:"Mokka B", K:"Mokka-e", _:"Corsa F / Mokka B" }, "O:U", 2019, 2027],
+    [["VXK"], "F", "",    "Astra L", "O:F", 2021, 2027],
+    [["W0V", "VXK"], "7", "", "Crossland", "O:7", 2017, 2025],
+    [["W0V"], "Z", "",    "Grandland X", "O:Z", 2017, 2025],           // W0VZ también es Insignia B: se filtra por motor
+    [["W0V"], "E", "",    "K9 (Combo E / Combo Life)", "O:E", 2018, 2027],
+    [["VXE"], "V", "",    "K0 (Vivaro C / Zafira Life)", "O:V", 2019, 2027],
+    [["YAR"], "E", "",    "K9 (Proace City)", "T:E", 0, 0],            // Toyota: pos. 10 no es el año
+    [["YAR"], "V", "",    "K0 (Proace / Proace Verso)", "T:V", 0, 0],  // YARX = Proace I, YART = Proace Max: excluidos
+    [["VYF"], "E", "",    "K9 (Doblò III)", "F:E", 2022, 2027],
+    [["VXF"], "V", "",    "K0 (Scudo III / Ulysse)", "F:V", 2022, 2027]
+  ];
+  // Grandland X (W0VZ) lleva códigos de motor PSA en pos. 6-7; el Insignia B (también W0VZ) no.
+  const PSA_ENGINE = /^(HN|HM|HP|YH|BH|EH|AH|RH|5G|5F|DG|ZK|9H|8H)$/;
+  // AEE2004 (soporte parcial): clave de familia, o clave + versión.
+  const PARTIAL = new Set(["P:W", "P:3", "P:4", "P:0", "C:L", "C:U", "C:R", "C:S:C", "C:S:A", "C:S:B"]);
+  // Familias que pasan a NEA2020 en el año indicado (antes AEE2010).
+  const NEA_FROM = { "P:U":2023, "O:U":2023, "D:U":2023, "C:B":2023, "D:J":2023, "D:X":2023, "P:F":2023,
+    "P:E":2024, "C:E":2024, "O:E":2024, "T:E":2024, "F:E":2024, "P:V":2024, "C:V":2024, "O:V":2024, "T:V":2024, "F:V":2024 };
+  // EMP2 V3 nacidos con NEA2020: DS 4 II, Astra L, C5 X.
+  const NEA_ALWAYS = new Set(["D:F", "O:F", "C:N7"]);
 
   function checkVin() {
     const inp = document.getElementById("vinInput");
@@ -242,43 +291,43 @@
     if (!inp || !box) return;
     const vin = inp.value.trim().toUpperCase().replace(/[\s-]/g, "");
     box.style.display = "block";
-    if (!/^[A-HJ-NPR-Z0-9]{17}$/.test(vin)) {
-      box.className = "vin-result err";
-      box.innerHTML = T.vinInvalid;
-      return;
-    }
-    const wmi = vin.slice(0, 3);
-    const vds2 = vin.slice(3, 5);
+    const fail = (html) => { box.className = "vin-result err"; box.innerHTML = html; };
+    if (!/^[A-HJ-NPR-Z0-9]{17}$/.test(vin)) return fail(T.vinInvalid);
+    const wmi = vin.slice(0, 3), vds2 = vin.slice(3, 5), f4 = vin[3], f5 = vin[4];
     const brand = WMI[wmi];
-    if (!brand) {
-      box.className = "vin-result err";
-      box.innerHTML = T.vinNoBrand(wmi);
-      return;
-    }
-    if (NO_COMPAT.has(vds2)) {
-      box.className = "vin-result err";
-      box.innerHTML = T.vinExtPlat(brand, vds2);
-      return;
-    }
-    if (wmi === "ZFA" && vds2[0] !== "E" && vds2[0] !== "V") {
-      box.className = "vin-result err";
-      box.innerHTML = T.vinFiatOnly;
-      return;
-    }
-    const year = YEAR_MAP[vin[9]] || "";
-    let model = MODEL_MAP[vds2];
-    if (!model && vds2[0] === "E") model = "K9 (Partner / Rifter / Berlingo / Combo / Proace City / Doblò)";
-    if (!model && vds2[0] === "V") model = "K0 (Expert / Traveller / Jumpy / Vivaro / Proace / Scudo)";
-    if (!model) model = "PSA / Stellantis";
+    if (!brand) return fail(T.vinNoBrand(wmi));
+    if (NO_COMPAT.has(vds2)) return fail(T.vinExtPlat(brand, vds2));
+    if (wmi === "ZFA") return fail(T.vinFiatOnly);
 
-    if (AEE2004.has(vds2) && !(wmi === "VF7" && (vds2 === "3A" || vds2 === "3C"))) {
+    const year = YEAR_MAP[vin[9]] || 0;
+    const m = MODELS.find((e) => e[0].includes(wmi) && e[1] === f4 && (!e[2] || e[2].includes(f5)));
+    const unknown = () => { box.className = "vin-result warn"; box.innerHTML = T.vinUnknown(brand, vds2); };
+    if (!m) return unknown();
+    const [, , , names, key, yFrom, yTo] = m;
+    if (yFrom) {
+      if (year && (year < yFrom || year > yTo)) return unknown();   // año fuera de la producción del modelo
+      if (!year && yFrom >= 2010) return unknown();                  // VIN antiguo con familia de un modelo reciente
+    }
+    if (key === "O:Z" && !PSA_ENGINE.test(vin.slice(5, 7))) return unknown();
+    let model = typeof names === "object" ? (names[f5] || names._) : names;
+    if (!model) return unknown();
+    const shownYear = yFrom ? year : 0;
+
+    if (PARTIAL.has(key) || PARTIAL.has(key + ":" + f5)) {
       box.className = "vin-result warn";
       box.innerHTML = T.vinPartial(brand, model);
       return;
     }
-    const isNea = NEA_PURE.has(vds2) || (year >= 2023 && ["FB","FC","FJ","FR","UB","UH","UP","UR","US","UK","BA","BB","BC","BD","JC","JR","UC","F2"].includes(vds2)) || (year >= 2024 && (vds2[0] === "E" || vds2[0] === "V"));
+    let nea = false;                        // true = NEA2020 · false = AEE2010 · null = depende (3/8 o 6/14)
+    if (NEA_ALWAYS.has(key)) nea = true;
+    else if (NEA_FROM[key]) nea = shownYear ? shownYear >= NEA_FROM[key] : null;
+    // VR3F: 508 II (AEE2010, hasta 2022) comparte prefijo con 308 III / 408 (NEA2020, desde 2021).
+    if (key === "P:F" && shownYear) {
+      if (shownYear <= 2020) { nea = false; model = "508 II"; }
+      else if (shownYear <= 2022) nea = null;
+    }
     box.className = "vin-result ok";
-    box.innerHTML = T.vinFull(brand, model, year, isNea);
+    box.innerHTML = T.vinFull(brand, model, shownYear || "", nea);
   }
 
   const btnVin = document.getElementById("btnCheckVin");

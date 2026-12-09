@@ -384,7 +384,7 @@ section[id] { scroll-margin-top: 74px; }
 }
 .order-step-text { font-size: 13px; color: var(--gray-light); line-height: 1.4; }
 
-.kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 18px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px; }
 .kpi {
   background: linear-gradient(180deg, rgba(22, 34, 60, 0.9) 0%, rgba(14, 23, 42, 0.95) 100%);
   border: 1px solid var(--border);
@@ -1286,6 +1286,7 @@ footer {
   .hero-card { grid-template-columns: 1fr; padding: 20px; }
   .order-steps { grid-template-columns: 1fr; }
   .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .kpi-grid .kpi:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .app-showcase { grid-template-columns: 1fr; }
   .video-showcase { grid-template-columns: 1fr; }
   .demand-grid { grid-template-columns: repeat(2, 1fr); }
