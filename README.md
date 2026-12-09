@@ -22,7 +22,7 @@ Cada idioma cuenta con textos redactados de forma natural y coherente (sin tradu
 
 ## ✨ Qué incluye la web (v3.1)
 
-- **Hero comercial y galería de estudio**: fotos reales del dongle (`images/producto/`), selector de idiomas persistente y CTAs directos a Telegram (`@lioncodepsa`).
+- **Hero comercial, galería de estudio y vídeo oficial (9:16)**: fotos reales del dongle (`images/producto/`), spot comercial en vídeo (`video/lioncode_spot.mp4`, H.264 + AAC con *faststart* y póster `video/lioncode_spot_poster.jpg`), selector de idiomas persistente y CTAs directos a Telegram (`@lioncodepsa`).
 - **Interfaz real del equipo**: mockup móvil interactivo con pestañas (Inicio, 53 ECUs, Mantenimiento y Multimedia) usando imágenes WebP optimizadas (`images/app/*.webp`).
 - **Comprobador de compatibilidad por VIN** (`js/site.js`): valida 100 % en local (sin enviar el VIN a ningún servidor) la arquitectura del coche (`AEE2004`, `AEE2010` o `NEA2020`) y el modo de pines OBD automáticos.
 - **Identificador visual de pantallas multimedia**: comparativa fotográfica con zoom modal de las 5 pantallas PSA (`SMEG+`, `RCC`, `NAC`, `IVI`, `RD4/RD45`).
@@ -45,6 +45,9 @@ lioncodepsa.github.io/
 ├── css/style.css               # Hoja de estilos principal
 ├── js/site.js                  # Comprobador VIN, filtros, mockup, lightbox y ?ref=
 ├── docs/LionCode_Guia_Cliente.pdf
+├── video/
+│   ├── lioncode_spot.mp4       # Spot comercial oficial 9:16 (H.264 + AAC faststart)
+│   └── lioncode_spot_poster.jpg
 └── images/
     ├── logo.png, logo_full.png, logo_icon.png
     ├── producto/               # Fotos de estudio del dispositivo

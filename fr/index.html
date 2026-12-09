@@ -26,6 +26,7 @@
       <div class="header-content">
         <a href="/fr/" class="brand-link"><img src="../images/logo_lockup.png" alt="LionCode" class="logo" /></a>
         <nav class="nav-links" aria-label="Primary">
+          <a href="#video">Vidéo</a>
           <a href="#app">App mobile</a>
           <a href="#comparativa">Comparatif</a>
           <a href="#hardware">Hardware & 3D</a>
@@ -49,6 +50,7 @@
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#video">Vidéo (28 s)</a>
       <a href="#app">App mobile</a>
       <a href="#comparativa">Comparatif</a>
       <a href="#hardware">Hardware & 3D</a>
@@ -76,8 +78,8 @@
           </div>
           <div class="hero-cta">
             <a href="https://t.me/lioncodepsa?text=Bonjour%2C%20j'ai%20un%20%5Bmod%C3%A8le%5D%20de%20%5Bann%C3%A9e%5D%20et%20je%20veux..." class="cta-button" target="_blank" rel="noopener">Commandez par Telegram</a>
+            <a href="#video" class="btn">▶ Voir la vidéo (28 s)</a>
             <a href="#vin" class="btn">Vérifier mon VIN</a>
-            <a href="#app" class="btn">Voir l'app mobile</a>
           </div>
         </div>
 
@@ -121,6 +123,54 @@
       <div class="kpi"><strong>0 € d'abonnement</strong><span>Achat unique, 100 % hors-ligne, open source GPLv3</span></div>
       <div class="kpi"><strong>Hardware v3</strong><span>Relais Omron 3/8 ↔ 6/14, protection 60 V et OTA Wi-Fi</span></div>
       </div>
+
+      <!-- ==================== VIDEO SPOT (9:16) ==================== -->
+      <section id="video" class="card-sec">
+        <div class="sec-kicker">▶ Vidéo officielle · 28 secondes</div>
+        <h2>Découvrez LionCode Hardware v3 en action</h2>
+        <p class="sec-lead">Un aperçu rapide en format vertical (HD avec son) de tout ce que fait LionCode dès que vous le branchez sur la prise OBD-II de votre véhicule.</p>
+        <div class="video-showcase">
+          <div class="video-frame">
+            <div class="video-screen">
+              <video id="spotVideo" playsinline preload="metadata" poster="../video/lioncode_spot_poster.jpg">
+                <source src="../video/lioncode_spot.mp4" type="video/mp4" />
+              </video>
+              <button id="spotPlayOverlay" class="video-play-overlay" type="button" aria-label="Lire la vidéo LionCode">
+                <span class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20" /></svg>
+                </span>
+                <span class="video-play-pill">▶ Lancer · 28 s (HD)</span>
+              </button>
+            </div>
+          </div>
+          <div class="video-copy">
+            <div class="video-points">
+              <div class="video-point">
+                <span class="video-point-num">01</span>
+                <div><b>Sans PC ni application</b><span>Se branche sur l'OBD-II, crée son propre Wi-Fi et fonctionne dans votre navigateur mobile.</span></div>
+              </div>
+              <div class="video-point">
+                <span class="video-point-num">02</span>
+                <div><b>Hardware v3 automobile</b><span>Relais auto 3/8 ↔ 6/14, transceiver NXP TJA1051T/3 et protection jusqu'à 60 V.</span></div>
+              </div>
+              <div class="video-point">
+                <span class="video-point-num">03</span>
+                <div><b>Assistants en 4 étapes</b><span>CarPlay / Android Auto, caméra de recul, appairage VIN d'écran et lecture/effacement des défauts.</span></div>
+              </div>
+              <div class="video-point">
+                <span class="video-point-num">04</span>
+                <div><b>Achat unique · GPLv3</b><span>6 marques, 38 gammes et 53 calculateurs sans abonnement, avec mises à jour OTA Wi-Fi.</span></div>
+              </div>
+            </div>
+            <div class="video-actions">
+              <a href="https://t.me/lioncodepsa?text=Bonjour%2C%20j'ai%20un%20%5Bmod%C3%A8le%5D%20de%20%5Bann%C3%A9e%5D%20et%20je%20veux..." class="cta-button" target="_blank" rel="noopener">Vérifier pour mon véhicule</a>
+              <a href="#vin" class="btn">Vérifier mon VIN</a>
+              <a href="#app" class="btn">Voir l'interface</a>
+            </div>
+            <p class="video-meta-note">Format 9:16 (1080×1920) · Anglais international · Chargement à la demande (aucune donnée consommée avant Play).</p>
+          </div>
+        </div>
+      </section>
 
       <!-- ==================== 01 · MOBILE APP MOCKUP ==================== -->
       <section id="app" class="card-sec">

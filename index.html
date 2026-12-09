@@ -26,6 +26,7 @@
       <div class="header-content">
         <a href="/" class="brand-link"><img src="images/logo_lockup.png" alt="LionCode" class="logo" /></a>
         <nav class="nav-links" aria-label="Primary">
+          <a href="#video">Vídeo</a>
           <a href="#app">App móvil</a>
           <a href="#comparativa">Comparativa</a>
           <a href="#hardware">Hardware y 3D</a>
@@ -49,6 +50,7 @@
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#video">Vídeo (28 s)</a>
       <a href="#app">App móvil</a>
       <a href="#comparativa">Comparativa</a>
       <a href="#hardware">Hardware y 3D</a>
@@ -76,8 +78,8 @@
           </div>
           <div class="hero-cta">
             <a href="https://t.me/lioncodepsa?text=Hola%2C%20tengo%20un%20%5Bmodelo%5D%20de%20%5Ba%C3%B1o%5D%20y%20quiero..." class="cta-button" target="_blank" rel="noopener">Pide el tuyo por Telegram</a>
+            <a href="#video" class="btn">▶ Ver vídeo (28 s)</a>
             <a href="#vin" class="btn">Comprobar mi VIN</a>
-            <a href="#app" class="btn">Ver la app en el móvil</a>
           </div>
         </div>
 
@@ -121,6 +123,54 @@
       <div class="kpi"><strong>0 € en cuotas</strong><span>Pago único, 100 % offline, software libre GPLv3</span></div>
       <div class="kpi"><strong>Hardware v3</strong><span>Relé Omron 3/8 ↔ 6/14, protección 60 V y OTA Wi-Fi</span></div>
       </div>
+
+      <!-- ==================== VIDEO SPOT (9:16) ==================== -->
+      <section id="video" class="card-sec">
+        <div class="sec-kicker">▶ Spot oficial · 28 segundos</div>
+        <h2>Descubre LionCode Hardware v3 en acción</h2>
+        <p class="sec-lead">Un resumen rápido en formato vertical (HD con audio) de todo lo que hace LionCode nada más enchufarlo al puerto OBD-II de tu coche.</p>
+        <div class="video-showcase">
+          <div class="video-frame">
+            <div class="video-screen">
+              <video id="spotVideo" playsinline preload="metadata" poster="video/lioncode_spot_poster.jpg">
+                <source src="video/lioncode_spot.mp4" type="video/mp4" />
+              </video>
+              <button id="spotPlayOverlay" class="video-play-overlay" type="button" aria-label="Reproducir vídeo de LionCode">
+                <span class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20" /></svg>
+                </span>
+                <span class="video-play-pill">▶ Ver vídeo · 28 s (HD)</span>
+              </button>
+            </div>
+          </div>
+          <div class="video-copy">
+            <div class="video-points">
+              <div class="video-point">
+                <span class="video-point-num">01</span>
+                <div><b>Sin PC ni apps</b><span>Se enchufa al OBD-II, crea su propia red Wi-Fi y se maneja desde el navegador del móvil.</span></div>
+              </div>
+              <div class="video-point">
+                <span class="video-point-num">02</span>
+                <div><b>Hardware v3 automotriz</b><span>Relé automático 3/8 ↔ 6/14, transceptor NXP TJA1051T/3 y protección hasta 60 V.</span></div>
+              </div>
+              <div class="video-point">
+                <span class="video-point-num">03</span>
+                <div><b>Asistentes en 4 pasos</b><span>CarPlay / Android Auto, cámara trasera, emparejado VIN de pantallas y lectura/borrado de DTCs.</span></div>
+              </div>
+              <div class="video-point">
+                <span class="video-point-num">04</span>
+                <div><b>Pago único · GPLv3</b><span>6 marcas, 38 gamas y 53 centralitas sin suscripciones anuales y con OTA por Wi-Fi gratis.</span></div>
+              </div>
+            </div>
+            <div class="video-actions">
+              <a href="https://t.me/lioncodepsa?text=Hola%2C%20tengo%20un%20%5Bmodelo%5D%20de%20%5Ba%C3%B1o%5D%20y%20quiero..." class="cta-button" target="_blank" rel="noopener">Consultar para mi coche</a>
+              <a href="#vin" class="btn">Comprobar mi VIN</a>
+              <a href="#app" class="btn">Ver capturas de la app</a>
+            </div>
+            <p class="video-meta-note">Formato 9:16 (1080×1920) · Inglés internacional · Carga bajo demanda (no consume datos hasta que pulsas Play).</p>
+          </div>
+        </div>
+      </section>
 
       <!-- ==================== 01 · MOBILE APP MOCKUP ==================== -->
       <section id="app" class="card-sec">

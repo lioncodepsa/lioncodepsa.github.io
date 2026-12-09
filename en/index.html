@@ -26,6 +26,7 @@
       <div class="header-content">
         <a href="/en/" class="brand-link"><img src="../images/logo_lockup.png" alt="LionCode" class="logo" /></a>
         <nav class="nav-links" aria-label="Primary">
+          <a href="#video">Video</a>
           <a href="#app">Mobile UI</a>
           <a href="#comparativa">Comparison</a>
           <a href="#hardware">Hardware & 3D</a>
@@ -49,6 +50,7 @@
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#video">Video (28s)</a>
       <a href="#app">Mobile UI</a>
       <a href="#comparativa">Comparison</a>
       <a href="#hardware">Hardware & 3D</a>
@@ -76,8 +78,8 @@
           </div>
           <div class="hero-cta">
             <a href="https://t.me/lioncodepsa?text=Hello%2C%20I%20have%20a%20%5Bmodel%5D%20from%20%5Byear%5D%20and%20I%20want..." class="cta-button" target="_blank" rel="noopener">Order via Telegram</a>
+            <a href="#video" class="btn">▶ Watch video (28s)</a>
             <a href="#vin" class="btn">Check my VIN</a>
-            <a href="#app" class="btn">Preview mobile UI</a>
           </div>
         </div>
 
@@ -121,6 +123,54 @@
       <div class="kpi"><strong>€0 subscriptions</strong><span>One-time purchase, 100% offline, open-source GPLv3</span></div>
       <div class="kpi"><strong>Hardware v3</strong><span>Omron 3/8 ↔ 6/14 relay, 60 V protection & Wi-Fi OTA</span></div>
       </div>
+
+      <!-- ==================== VIDEO SPOT (9:16) ==================== -->
+      <section id="video" class="card-sec">
+        <div class="sec-kicker">▶ Official spot · 28 seconds</div>
+        <h2>See LionCode Hardware v3 in action</h2>
+        <p class="sec-lead">A quick 9:16 vertical overview (HD with audio) showing everything LionCode does as soon as you plug it into your car's OBD-II port.</p>
+        <div class="video-showcase">
+          <div class="video-frame">
+            <div class="video-screen">
+              <video id="spotVideo" playsinline preload="metadata" poster="../video/lioncode_spot_poster.jpg">
+                <source src="../video/lioncode_spot.mp4" type="video/mp4" />
+              </video>
+              <button id="spotPlayOverlay" class="video-play-overlay" type="button" aria-label="Play LionCode video">
+                <span class="video-play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20" /></svg>
+                </span>
+                <span class="video-play-pill">▶ Play video · 28s (HD)</span>
+              </button>
+            </div>
+          </div>
+          <div class="video-copy">
+            <div class="video-points">
+              <div class="video-point">
+                <span class="video-point-num">01</span>
+                <div><b>No PC, no app install</b><span>Plugs into OBD-II, creates its own private Wi-Fi and runs straight inside your phone browser.</span></div>
+              </div>
+              <div class="video-point">
+                <span class="video-point-num">02</span>
+                <div><b>Automotive Hardware v3</b><span>Automatic 3/8 ↔ 6/14 relay, NXP TJA1051T/3 CAN transceiver and 60 V surge protection.</span></div>
+              </div>
+              <div class="video-point">
+                <span class="video-point-num">03</span>
+                <div><b>4-step guided wizards</b><span>CarPlay / Android Auto, rear camera, replacement screen VIN pairing and DTC scan/clear.</span></div>
+              </div>
+              <div class="video-point">
+                <span class="video-point-num">04</span>
+                <div><b>One-time purchase · GPLv3</b><span>6 brands, 38 vehicle ranges and 53 ECUs with zero yearly fees and free Wi-Fi OTA updates.</span></div>
+              </div>
+            </div>
+            <div class="video-actions">
+              <a href="https://t.me/lioncodepsa?text=Hello%2C%20I%20have%20a%20%5Bmodel%5D%20from%20%5Byear%5D%20and%20I%20want..." class="cta-button" target="_blank" rel="noopener">Ask about my car</a>
+              <a href="#vin" class="btn">Check my VIN</a>
+              <a href="#app" class="btn">Preview mobile UI</a>
+            </div>
+            <p class="video-meta-note">9:16 HD (1080×1920) · On-demand streaming (zero mobile data used until you press Play).</p>
+          </div>
+        </div>
+      </section>
 
       <!-- ==================== 01 · MOBILE APP MOCKUP ==================== -->
       <section id="app" class="card-sec">

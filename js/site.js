@@ -419,4 +419,25 @@
   });
   if (searchInp) searchInp.oninput = renderVehicles;
   renderVehicles();
+
+  /* 6. Product video player overlay */
+  const spotVideo = document.getElementById("spotVideo");
+  const spotOverlay = document.getElementById("spotPlayOverlay");
+  if (spotVideo && spotOverlay) {
+    spotOverlay.addEventListener("click", () => {
+      spotOverlay.classList.add("hidden");
+      spotVideo.controls = true;
+      const p = spotVideo.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(() => spotOverlay.classList.remove("hidden"));
+      }
+    });
+    spotVideo.addEventListener("play", () => {
+      spotOverlay.classList.add("hidden");
+      spotVideo.controls = true;
+    });
+    spotVideo.addEventListener("ended", () => {
+      spotOverlay.classList.remove("hidden");
+    });
+  }
 })();
