@@ -44,7 +44,9 @@ lioncodepsa.github.io/
 ├── credits/index.html          # Créditos open-source, Wikimedia Commons y GPLv3
 ├── css/style.css               # Hoja de estilos principal
 ├── js/site.js                  # Comprobador VIN, filtros, mockup, lightbox y ?ref=
-├── docs/LionCode_Guia_Cliente.pdf
+├── docs/
+│   ├── LionCode_Folleto_Funciones.pdf   # Folleto comercial A4 (2 págs., Top 15 funciones)
+│   └── LionCode_Guia_Cliente.pdf        # Guía visual completa (23 págs.)
 ├── video/
 │   ├── lioncode_spot.mp4       # Spot comercial oficial 9:16 (H.264 + AAC faststart)
 │   └── lioncode_spot_poster.jpg

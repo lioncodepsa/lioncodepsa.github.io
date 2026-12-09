@@ -440,4 +440,21 @@
       spotOverlay.classList.remove("hidden");
     });
   }
+
+  /* 7. Top-15 forum demand category filter */
+  const demandFilterBar = document.getElementById("demandFilters");
+  if (demandFilterBar) {
+    const cards = Array.from(document.querySelectorAll("#demandGrid .demand-card"));
+    demandFilterBar.querySelectorAll(".demand-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        demandFilterBar.querySelectorAll(".demand-pill").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const cat = btn.dataset.dcat || "all";
+        cards.forEach((c) => {
+          const match = cat === "all" || c.dataset.dcat === cat;
+          c.classList.toggle("hidden-by-filter", !match);
+        });
+      });
+    });
+  }
 })();

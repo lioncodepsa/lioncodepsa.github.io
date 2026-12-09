@@ -27,6 +27,7 @@
         <a href="/" class="brand-link"><img src="images/logo_lockup.png" alt="LionCode" class="logo" /></a>
         <nav class="nav-links" aria-label="Primary">
           <a href="#video">Vídeo</a>
+          <a href="#que-hace">Top 15 funciones</a>
           <a href="#app">App móvil</a>
           <a href="#comparativa">Comparativa</a>
           <a href="#hardware">Hardware y 3D</a>
@@ -51,6 +52,7 @@
     </div>
     <div class="mobile-drawer" id="mobileDrawer">
       <a href="#video">Vídeo (28 s)</a>
+      <a href="#que-hace">Top 15 funciones</a>
       <a href="#app">App móvil</a>
       <a href="#comparativa">Comparativa</a>
       <a href="#hardware">Hardware y 3D</a>
@@ -69,12 +71,12 @@
         <div>
           <div class="eyebrow"><span class="eyebrow-dot"></span> Hardware v3 · Firmware 3.1 · Pago único sin suscripción</div>
           <h1>Diagnóstico y codificación <span>PSA / Stellantis</span> desde tu móvil</h1>
-          <p class="hero-sub">Activa Apple CarPlay y Android Auto, lee averías antes de la ITV, casa tu pantalla NAC/RCC/IVI y haz mantenimiento guiado desde el navegador. Sin apps, sin PC y sin cuotas anuales.</p>
+          <p class="hero-sub">Activa CarPlay y Android Auto, casa pantallas NAC/RCC de desguace, quita el pitido de radios RD4/RD45, desactiva Stop&amp;Start y borra avisos de AdBlue o ITV desde el navegador. Lo mismo que el Arduino de los foros, pero ya montado y por Wi-Fi.</p>
           <div class="hero-pills">
-            <span class="hero-pill">✓ 53 centralitas (incl. LIN)</span>
-          <span class="hero-pill">✓ CarPlay, cámara y VIN guiados</span>
-          <span class="hero-pill">✓ Relé automático 3/8 ↔ 6/14</span>
-          <span class="hero-pill">✓ Backup JSON/CSV + OTA Wi-Fi</span>
+            <span class="hero-pill">✓ CarPlay, Android Auto y casar NAC/RCC</span>
+          <span class="hero-pill">✓ Quitar pitido RD4/RD45 y Stop&amp;Start</span>
+          <span class="hero-pill">✓ Retrovisores, luces, AdBlue e ITV</span>
+          <span class="hero-pill">✓ Sin PC ni cuotas · Copia de seguridad</span>
           </div>
           <div class="hero-cta">
             <a href="https://t.me/lioncodepsa?text=Hola%2C%20tengo%20un%20%5Bmodelo%5D%20de%20%5Ba%C3%B1o%5D%20y%20quiero..." class="cta-button" target="_blank" rel="noopener">Pide el tuyo por Telegram</a>
@@ -172,9 +174,108 @@
         </div>
       </section>
 
-      <!-- ==================== 01 · MOBILE APP MOCKUP ==================== -->
+      <!-- ==================== 01 · TOP 15 FORUM DEMAND FUNCTIONS ==================== -->
+      <section id="que-hace" class="card-sec">
+        <div class="sec-kicker">01 · Lo más pedido en los foros PSA / Stellantis</div>
+        <h2>Las 15 funciones más demandadas de LionCode</h2>
+        <p class="sec-lead">Ordenadas de más a menos demanda real en los foros de Peugeot, Citroën, DS y Opel. Hazlo tú mismo desde el móvil, con copia de seguridad antes de cada cambio y sin pasar por el taller:</p>
+        <div class="demand-filters" id="demandFilters">
+          <button class="demand-pill active" type="button" data-dcat="all">Todas (15)</button>
+          <button class="demand-pill" type="button" data-dcat="media">Multimedia y Pantallas (5)</button>
+          <button class="demand-pill" type="button" data-dcat="comfort">Confort y Luces (4)</button>
+          <button class="demand-pill" type="button" data-dcat="diag">Motor, ITV y AdBlue (4)</button>
+          <button class="demand-pill" type="button" data-dcat="safe">Backup y Wi-Fi (2)</button>
+        </div>
+        <div class="demand-grid" id="demandGrid">
+          <article class="demand-card top-hit" data-dcat="media">
+            <div class="demand-head"><span class="demand-rank">#01</span><span class="demand-tag">Top #1</span></div>
+            <h3>Activar CarPlay y Android Auto</h3>
+            <p>Habilita Apple CarPlay y Android Auto en pantallas NAC y RCC compatibles en unos minutos.</p>
+          </article>
+          <article class="demand-card top-hit" data-dcat="media">
+            <div class="demand-head"><span class="demand-rank">#02</span><span class="demand-tag">Top #2</span></div>
+            <h3>Casar con tu VIN una pantalla de desguace</h3>
+            <p>Empareja pantallas de segunda mano (NAC, RCC A1 a A2 o paso de SMEG a NAC) sin pasar por el taller.</p>
+          </article>
+          <article class="demand-card top-hit" data-dcat="media">
+            <div class="demand-head"><span class="demand-rank">#03</span><span class="demand-tag">Top #3</span></div>
+            <h3>Quitar el pitido de una radio RD4 o RD45</h3>
+            <p>Graba tu VIN en radios RD4 / RD45 de segunda mano para eliminar el pitido antirrobo al instante.</p>
+          </article>
+          <article class="demand-card" data-dcat="diag">
+            <div class="demand-head"><span class="demand-rank">#04</span><span class="demand-tag">Motor</span></div>
+            <h3>Desactivar el Stop&amp;Start</h3>
+            <p>Desactivación reversible del Stop&amp;Start en motores diésel compatibles.</p>
+          </article>
+          <article class="demand-card" data-dcat="comfort">
+            <div class="demand-head"><span class="demand-rank">#05</span><span class="demand-tag">Confort</span></div>
+            <h3>Retrovisores que se pliegan al cerrar</h3>
+            <p>Activa o configura el plegado automático de los espejos retrovisores al cerrar el coche.</p>
+          </article>
+          <article class="demand-card" data-dcat="comfort">
+            <div class="demand-head"><span class="demand-rank">#06</span><span class="demand-tag">Luces</span></div>
+            <h3>Luces de curva, bienvenida y diurnas</h3>
+            <p>Configura luz de curva (cornering), luces de bienvenida y las opciones de luces diurnas.</p>
+          </article>
+          <article class="demand-card" data-dcat="comfort">
+            <div class="demand-head"><span class="demand-rank">#07</span><span class="demand-tag">Confort</span></div>
+            <h3>Cierre automático de puertas al circular</h3>
+            <p>Activa el bloqueo automático de las puertas en cuanto el coche empieza a rodar.</p>
+          </article>
+          <article class="demand-card" data-dcat="diag">
+            <div class="demand-head"><span class="demand-rank">#08</span><span class="demand-tag">ITV / DTC</span></div>
+            <h3>Leer y borrar averías en todas las centralitas</h3>
+            <p>Escaneo completo de las 53 ECUs con revisión previa a la ITV (reparar primero, borrar después).</p>
+          </article>
+          <article class="demand-card" data-dcat="diag">
+            <div class="demand-head"><span class="demand-rank">#09</span><span class="demand-tag">AdBlue / Eco</span></div>
+            <h3>Borrar aviso de AdBlue o Modo Eco</h3>
+            <p>Borra el aviso de AdBlue o sal del Modo Eco después de reparar y reinicia el ciclo.</p>
+          </article>
+          <article class="demand-card" data-dcat="diag">
+            <div class="demand-head"><span class="demand-rank">#10</span><span class="demand-tag">Batería</span></div>
+            <h3>Registrar una batería nueva</h3>
+            <p>Registra el cambio de batería 12 V en el vehículo para que la gestión de carga trabaje bien.</p>
+          </article>
+          <article class="demand-card" data-dcat="media">
+            <div class="demand-head"><span class="demand-rank">#11</span><span class="demand-tag">Pantalla NAC</span></div>
+            <h3>Personalizar la pantalla NAC</h3>
+            <p>Cambia el tema visual, activa el retrovisor que baja al dar marcha atrás y el uso compartido de USB y Wi-Fi.</p>
+          </article>
+          <article class="demand-card" data-dcat="media">
+            <div class="demand-head"><span class="demand-rank">#12</span><span class="demand-tag">Cuadro</span></div>
+            <h3>Temas e indicadores del cuadro</h3>
+            <p>Personaliza los temas gráficos y los indicadores mostrados en el cuadro de instrumentos (CIROCCO y otros).</p>
+          </article>
+          <article class="demand-card" data-dcat="comfort">
+            <div class="demand-head"><span class="demand-rank">#13</span><span class="demand-tag">Chasis</span></div>
+            <h3>Portón, dirección asistida y aparcamiento</h3>
+            <p>Ajusta opciones del portón motorizado, la asistencia de dirección y el sistema de aparcamiento.</p>
+          </article>
+          <article class="demand-card" data-dcat="safe">
+            <div class="demand-head"><span class="demand-rank">#14</span><span class="demand-tag">Seguridad</span></div>
+            <h3>Copia de seguridad antes de cada cambio</h3>
+            <p>Descarga copia de seguridad automática (JSON y CSV) antes de tocar nada para poder deshacer cualquier cambio.</p>
+          </article>
+          <article class="demand-card" data-dcat="safe">
+            <div class="demand-head"><span class="demand-rank">#15</span><span class="demand-tag">Sin PC</span></div>
+            <h3>Todo desde el móvil, por Wi-Fi</h3>
+            <p>Sin PC, sin internet y sin suscripción: lo mismo que el Arduino de los foros, pero ya montado y listo para enchufar.</p>
+          </article>
+        </div>
+        <div class="demand-callout">
+          <div><strong>Lo mismo que el Arduino de los foros (PyPSADiag), pero ya montado y listo para enchufar</strong><span>Sin soldar cables, sin buscar transceptores, sin portátil Windows y con relé automático 3/8 ↔ 6/14.</span></div>
+          <a href="/docs/LionCode_Folleto_Funciones.pdf" class="btn sm" target="_blank" rel="noopener">📄 Descargar Folleto PDF (Top 15 funciones)</a>
+        </div>
+        <div class="demand-cta-row">
+          <a href="https://t.me/lioncodepsa?text=Hola%2C%20tengo%20un%20%5Bmodelo%5D%20de%20%5Ba%C3%B1o%5D%20y%20quiero..." class="cta-button" target="_blank" rel="noopener">Confirmar estas funciones en mi coche</a>
+          <a href="#vin" class="btn">Comprobar mi VIN</a>
+        </div>
+      </section>
+
+      <!-- ==================== 02 · MOBILE APP MOCKUP ==================== -->
       <section id="app" class="card-sec">
-        <div class="sec-kicker">01 · Interfaz real en tu teléfono</div>
+        <div class="sec-kicker">02 · Interfaz real en tu teléfono</div>
         <h2>Mira cómo se usa desde el navegador del móvil</h2>
         <p class="sec-lead">Sin instalar ninguna app. Te conectas a su red Wi-Fi privada, abres <code>http://192.168.4.1</code> y trabajas en 4 idiomas (ES / EN / FR / DE). Pulsa cada paso para ver capturas reales:</p>
         <div class="app-showcase">
@@ -201,50 +302,15 @@
         </div>
       </section>
 
-      <!-- ==================== 02 · CAPABILITIES ==================== -->
-      <section id="que-hace" class="card-sec">
-        <div class="sec-kicker">02 · Capacidades</div>
-        <h2>¿Qué puedes hacer con LionCode?</h2>
-        <p class="sec-lead">Asistentes guiados para lo más demandado y acceso técnico completo con copia de seguridad previa.</p>
-        <div class="cap-grid">
-          <div class="cap-box">
-          <span class="cap-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
-          <div><b>Escaneo rápido y borrado de averías (DTC)</b><span>Lee con descripción comprensible y borra fallos tras reparar en BSI, motor, frenos ESP, dirección, sensores de aparcamiento y pantalla NAC/RCC/IVI. <i>Sin Seed-Key.</i></span></div>
-        </div>
-        <div class="cap-box">
-          <span class="cap-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
-          <div><b>CarPlay, Android Auto, Cámara y VIN</b><span>Activa <b>Apple CarPlay / Android Auto</b>, habilita <b>cámara trasera / Visiopark 360°</b> y casa pantallas <b>NAC, RCC o IVI</b> y radios <b>RD4 / RD45</b> con tu VIN.</span></div>
-        </div>
-        <div class="cap-box">
-          <span class="cap-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
-          <div><b>Mantenimiento guiado (sin Seed-Key)</b><span>Salir de <b>Modo Eco</b> (BSI2010), registrar <b>batería 12 V nueva</b>, reset de fallos <b>SCR / AdBlue</b> tras reparación, <b>Stop &amp; Start</b> y lectura rápida de voltaje OBD-II.</span></div>
-        </div>
-        <div class="cap-box">
-          <span class="cap-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span>
-          <div><b>53 centralitas + Backup JSON y CSV</b><span>Cuadro digital CIROCCO, HUD, portón motorizado, ADAS, dirección, confort BSI y las <b>3 unidades LIN</b>. Exporta y restaura backups en <b>JSON o CSV (PyPSADiag)</b>.</span></div>
-        </div>
-        <div class="cap-box">
-          <span class="cap-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
-          <div><b>Conmutación automática OBD (3/8 ↔ 6/14)</b><span>Sin cables adaptadores ni interruptores manuales: el relé interno Omron conmuta solo entre pines <b>3/8</b> (AEE2004/2010) y <b>6/14</b> (NEA2020).</span></div>
-        </div>
-        <div class="cap-box">
-          <span class="cap-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></span>
-          <div><b>Actualizaciones OTA por Wi-Fi</b><span>Actualiza el firmware de tu LionCode directamente desde el navegador del móvil sin abrir la caja y con protección anti-fallo (rollback).</span></div>
-        </div>
-        </div>
-        <div class="section-cta">
-          <a href="https://t.me/lioncodepsa?text=Hola%2C%20tengo%20un%20%5Bmodelo%5D%20de%20%5Ba%C3%B1o%5D%20y%20quiero..." class="cta-button" target="_blank" rel="noopener">Pide el tuyo por Telegram</a>
-        </div>
-      </section>
 
       <!-- ==================== 03 · COMPARISON ==================== -->
       <section id="comparativa" class="card-sec">
         <div class="sec-kicker">03 · Comparativa real</div>
         <h2>Por qué elegir LionCode frente a otras opciones</h2>
-        <p class="sec-lead">Un adaptador ELM327 genérico apenas lee el motor, y un DiagBox requiere portátil Windows y cables aparatosos. LionCode une el soporte nativo PSA con la comodidad del móvil.</p>
+        <p class="sec-lead">Un ELM327 genérico apenas lee el motor, DiagBox exige portátil Windows y el Arduino de los foros requiere montar placa, cables y ordenador. LionCode lo entrega todo ya montado y por Wi-Fi desde tu móvil.</p>
         <div class="table-wrap">
           <table class="cmp-table">
-            <thead><tr><th>Característica</th><th class="hl">LionCode HW v3</th><th>Concesionario / Taller</th><th>DiagBox + Portátil</th><th>Apps ELM327</th></tr></thead>
+            <thead><tr><th>Característica</th><th class="hl">LionCode HW v3</th><th>Concesionario / Taller</th><th>DiagBox / Arduino casero</th><th>Apps ELM327</th></tr></thead>
             <tbody>
               <tr><td><b>Coste y suscripciones</b></td><td class="hl"><span class="c-yes">✓ Pago único, 0 € cuotas</span></td><td><span class="c-no">✕ 60–150 € por visita</span></td><td><span class="c-mid">~ Portátil + cable + horas</span></td><td><span class="c-no">✕ Cuota anual / créditos</span></td></tr>
             <tr><td><b>Uso desde el móvil sin PC</b></td><td class="hl"><span class="c-yes">✓ Navegador Wi-Fi (sin app)</span></td><td><span class="c-no">✕ Cita previa y taller</span></td><td><span class="c-no">✕ Requiere Windows + USB</span></td><td><span class="c-yes">✓ App móvil</span></td></tr>
@@ -273,7 +339,8 @@
             <li><b>Software libre GNU GPLv3</b> en GitHub: sin dependencia de servidores externos.</li>
             </ul>
             <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:16px;">
-              <a class="btn primary sm" href="/docs/LionCode_Guia_Cliente.pdf" target="_blank" rel="noopener">Descargar Guía PDF</a>
+              <a class="btn primary sm" href="/docs/LionCode_Folleto_Funciones.pdf" target="_blank" rel="noopener">Folleto Top 15 (PDF)</a>
+              <a class="btn sm" href="/docs/LionCode_Guia_Cliente.pdf" target="_blank" rel="noopener">Guía completa (22 págs.)</a>
               <a class="btn sm" href="/3d/" target="_blank" rel="noopener">Abrir visor 3D a pantalla completa →</a>
             </div>
           </div>
