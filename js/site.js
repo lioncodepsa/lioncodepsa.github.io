@@ -3,6 +3,45 @@
   const LANG = (document.documentElement.lang || "es").slice(0, 2).toLowerCase();
   const BASE = document.body.dataset.base || "";
 
+  /* 0. Referral tracking (?ref=tiktok, ?ref=foro, ?utm_source=...) -> Telegram CTAs & lang switcher */
+  (function initRefTracking() {
+    const params = new URLSearchParams(window.location.search);
+    let rawRef = params.get("ref") || params.get("utm_source") || "";
+    rawRef = rawRef.trim().toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 32);
+    try {
+      if (rawRef) {
+        sessionStorage.setItem("lc_ref", rawRef);
+      } else {
+        rawRef = sessionStorage.getItem("lc_ref") || "";
+      }
+    } catch (_) {}
+    if (!rawRef) return;
+
+    // Propagate ?ref= across language switcher links
+    document.querySelectorAll(".lang-switcher a").forEach((a) => {
+      const href = a.getAttribute("href");
+      if (!href) return;
+      const u = new URL(href, window.location.origin);
+      u.searchParams.set("ref", rawRef);
+      a.setAttribute("href", u.pathname + u.search + u.hash);
+    });
+
+    // Append [ref: source] to all Telegram CTA links so you see the exact origin in Telegram
+    const tag = ` [ref:${rawRef}]`;
+    document.querySelectorAll('a[href*="t.me/lioncodepsa"]').forEach((a) => {
+      try {
+        const u = new URL(a.href);
+        const curText = u.searchParams.get("text");
+        if (curText) {
+          if (!curText.includes("[ref:")) u.searchParams.set("text", curText + tag);
+        } else {
+          u.searchParams.set("text", `LionCode${tag}`);
+        }
+        a.href = u.toString();
+      } catch (_) {}
+    });
+  })();
+
   const STR = {
     es: {
       vinInvalid: "<b>VIN no válido:</b> debe tener exactamente 17 caracteres alfanuméricos (sin letras I, O ni Q).",
@@ -245,47 +284,47 @@
   const VEHICLES = [
     { brand: "Peugeot", model: "207 / 307 CAN / 308 I / 3008 I / 5008 I", code: "A7 / T6 / T7 / T84 / T87", years: "2005–2017", arch: "AEE2004", pins: "3/8", level: "PARTIAL", ev: false, radio: true, nea: false, featured: false, img: "images/vehiculos/peugeot_207_308_i.jpg", chips: ["RD4 / RD45 VIN", "AUX / Bluetooth", "EMF / MATT", "DAE_BVH2", "DTC (10 ECUs)"] },
     { brand: "Peugeot", model: "208 I / 2008 I", code: "A9 / A94", years: "2012–2019", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: false, nea: false, featured: true, img: "images/vehiculos/peugeot_208_i.jpg", chips: ["BSI2010", "CarPlay / NAC / RCC", "Camera", "Battery / AdBlue / S&S", "DTC"] },
-    { brand: "Peugeot", model: "208 II / e-208 · 2008 II / e-2008", code: "P21 / P24 (CMP)", years: "2019–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: true, sgw: true, img: "images/vehiculos/peugeot_208_ii.jpg", chips: ["BSI / NAC / IVI", "CarPlay / Camera", "CIROCCO 3D", "ADAS", "EV (AVAS)", "DTC"] },
+    { brand: "Peugeot", model: "208 II / e-208 · 2008 II / e-2008", code: "P21 / P24 (CMP)", years: "2019+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: true, sgw: true, img: "images/vehiculos/peugeot_208_ii.jpg", chips: ["BSI / NAC / IVI", "CarPlay / Camera", "CIROCCO 3D", "ADAS", "EV (AVAS)", "DTC"] },
     { brand: "Peugeot", model: "301", code: "M33", years: "2012–2023", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: true, nea: false, featured: false, img: "images/vehiculos/peugeot_301.jpg", chips: ["BSI2010", "EMF_C_UDS", "RD45 / RCC", "Steering", "DTC"] },
     { brand: "Peugeot", model: "308 II / 308 SW II", code: "T9 (EMP2)", years: "2013–2021", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: false, nea: false, featured: true, img: "images/vehiculos/peugeot_308_ii.jpg", chips: ["BSI2010", "Retrofit NAC / CarPlay", "Camera 180°", "AdBlue / Battery / S&S", "ADAS / ESP", "DTC"] },
-    { brand: "Peugeot", model: "308 III / SW III · 408", code: "P5 / P54 (EMP2 V3)", years: "2021–act.", arch: "NEA2020", pins: "6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/peugeot_308_iii.jpg", chips: ["IVI / FMUX / BSRF", "Visiopark 360°", "ADAS", "EV / PHEV", "DTC"] },
+    { brand: "Peugeot", model: "308 III / SW III · 408", code: "P5 / P54 (EMP2 V3)", years: "2021+", arch: "NEA2020", pins: "6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/peugeot_308_iii.jpg", chips: ["IVI / FMUX / BSRF", "Visiopark 360°", "ADAS", "EV / PHEV", "DTC"] },
     { brand: "Peugeot", model: "3008 II / 5008 II", code: "P84 / P87 (EMP2)", years: "2016–2024", arch: "AEE2010", pins: "3/8", level: "FULL", ev: true, radio: false, nea: false, featured: true, img: "images/vehiculos/peugeot_3008_ii.jpg", chips: ["BSI2010", "CarPlay / NAC / RCC", "i-Cockpit CIROCCO", "Visiopark 360°", "Tailgate", "AdBlue / S&S", "DTC"] },
     { brand: "Peugeot", model: "508 I / SW / RXH", code: "W2", years: "2010–2018", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: false, nea: false, featured: false, img: "images/vehiculos/peugeot_508_i.jpg", chips: ["BSI2010", "HUD VTH2010", "Tailgate", "Battery / AdBlue", "DTC"] },
-    { brand: "Peugeot", model: "508 II / SW II", code: "R8 (EMP2)", years: "2018–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/peugeot_508_ii.jpg", chips: ["BSI / NAC / IVI", "CIROCCO", "Visiopark 360°", "Tailgate", "PHEV", "DTC"] },
-    { brand: "Peugeot", model: "Partner III / Rifter · e-Rifter", code: "K9", years: "2018–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: true, sgw: true, img: "images/vehiculos/peugeot_rifter.jpg", chips: ["BSI2010", "CarPlay / Camera", "AdBlue / Battery", "HUD / ADAS", "EV", "DTC"] },
-    { brand: "Peugeot", model: "Expert III / Traveller · e-Traveller", code: "K0", years: "2016–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/peugeot_traveller.jpg", chips: ["BSI2010", "CarPlay / Visiopark", "AdBlue / Battery", "HUD / ADAS", "EV", "DTC"] },
+    { brand: "Peugeot", model: "508 II / SW II", code: "R8 (EMP2)", years: "2018+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/peugeot_508_ii.jpg", chips: ["BSI / NAC / IVI", "CIROCCO", "Visiopark 360°", "Tailgate", "PHEV", "DTC"] },
+    { brand: "Peugeot", model: "Partner III / Rifter · e-Rifter", code: "K9", years: "2018+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: true, sgw: true, img: "images/vehiculos/peugeot_rifter.jpg", chips: ["BSI2010", "CarPlay / Camera", "AdBlue / Battery", "HUD / ADAS", "EV", "DTC"] },
+    { brand: "Peugeot", model: "Expert III / Traveller · e-Traveller", code: "K0", years: "2016+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/peugeot_traveller.jpg", chips: ["BSI2010", "CarPlay / Visiopark", "AdBlue / Battery", "HUD / ADAS", "EV", "DTC"] },
 
     { brand: "Citroën", model: "C3 II / C4 I / C4 Picasso I", code: "A51 / B5 / B58", years: "2004–2016", arch: "AEE2004", pins: "3/8", level: "PARTIAL", ev: false, radio: true, nea: false, featured: false, img: "images/vehiculos/citroen_c4_i.jpg", chips: ["RD4 / RD45 VIN", "AUX / Bluetooth", "EMF / MATT", "DAE_BVH2", "DTC (10 ECUs)"] },
     { brand: "Citroën", model: "C3 III / C3 Aircross I", code: "B618 / A88", years: "2016–2024", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: false, nea: false, featured: true, img: "images/vehiculos/citroen_c3_iii.jpg", chips: ["BSI2010", "CarPlay / NAC / RCC", "Camera", "HUD (Aircross)", "AdBlue / S&S", "DTC"] },
     { brand: "Citroën", model: "C-Elysée", code: "M43", years: "2012–2023", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: true, nea: false, featured: false, img: "images/vehiculos/citroen_c_elysee.jpg", chips: ["BSI2010", "EMF_C_UDS", "RD45 / RCC", "Steering", "DTC"] },
     { brand: "Citroën", model: "C4 II / C4 Cactus", code: "B7 / E3", years: "2010–2020", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: true, nea: false, featured: false, img: "images/vehiculos/citroen_c4_ii.jpg", chips: ["BSI2010", "NAC / RCC / RD45", "MATT2010", "ESP / Sensors", "DTC"] },
     { brand: "Citroën", model: "C4 Picasso II / SpaceTourer", code: "B78 (EMP2)", years: "2013–2022", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: false, nea: false, featured: false, img: "images/vehiculos/citroen_c4_picasso_ii.jpg", chips: ["BSI2010", "CIROCCO_B78", "Visiopark 360°", "Tailgate", "AdBlue / S&S", "DTC"] },
-    { brand: "Citroën", model: "C4 III / ë-C4 · C4 X", code: "C41 / C43 (CMP)", years: "2020–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/citroen_c4_iii.jpg", chips: ["BSI / NAC / IVI", "HUD / ADAS", "VP360", "EV (AVAS)", "DTC"] },
+    { brand: "Citroën", model: "C4 III / ë-C4 · C4 X", code: "C41 / C43 (CMP)", years: "2020+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/citroen_c4_iii.jpg", chips: ["BSI / NAC / IVI", "HUD / ADAS", "VP360", "EV (AVAS)", "DTC"] },
     { brand: "Citroën", model: "C5 II (X7)", code: "X7", years: "2008–2017", arch: "AEE2004 / AEE2010", pins: "3/8", level: "PARTIAL", ev: false, radio: true, nea: false, featured: false, img: "images/vehiculos/citroen_c5_ii.jpg", chips: ["AEE2004: 10 ECUs", "AEE2010: BSI2010", "RD4 / RD45", "DTC"] },
-    { brand: "Citroën", model: "C5 Aircross", code: "C84 (EMP2)", years: "2018–act.", arch: "AEE2010", pins: "3/8", level: "FULL", ev: true, radio: false, nea: false, featured: true, img: "images/vehiculos/citroen_c5_aircross.jpg", chips: ["BSI2010", "CarPlay / NAC / RCC", "CIROCCO", "Visiopark 360°", "Tailgate", "PHEV", "DTC"] },
-    { brand: "Citroën", model: "C5 X", code: "E43 (EMP2 V3)", years: "2021–act.", arch: "NEA2020", pins: "6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/citroen_c5_x.jpg", chips: ["IVI / FMUX / BSRF", "ADAS / VP360", "PHEV", "DTC"] },
-    { brand: "Citroën", model: "Berlingo III / ë-Berlingo", code: "K9", years: "2018–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: true, sgw: true, img: "images/vehiculos/citroen_berlingo_iii.jpg", chips: ["BSI2010", "CarPlay / Camera", "AdBlue / Battery", "HUD / ADAS", "EV", "DTC"] },
-    { brand: "Citroën", model: "Jumpy III / SpaceTourer · ë-", code: "K0", years: "2016–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/citroen_spacetourer.jpg", chips: ["BSI2010", "CarPlay / Camera", "HUD / ADAS", "AdBlue / Battery", "EV", "DTC"] },
+    { brand: "Citroën", model: "C5 Aircross", code: "C84 (EMP2)", years: "2018+", arch: "AEE2010", pins: "3/8", level: "FULL", ev: true, radio: false, nea: false, featured: true, img: "images/vehiculos/citroen_c5_aircross.jpg", chips: ["BSI2010", "CarPlay / NAC / RCC", "CIROCCO", "Visiopark 360°", "Tailgate", "PHEV", "DTC"] },
+    { brand: "Citroën", model: "C5 X", code: "E43 (EMP2 V3)", years: "2021+", arch: "NEA2020", pins: "6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/citroen_c5_x.jpg", chips: ["IVI / FMUX / BSRF", "ADAS / VP360", "PHEV", "DTC"] },
+    { brand: "Citroën", model: "Berlingo III / ë-Berlingo", code: "K9", years: "2018+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: true, sgw: true, img: "images/vehiculos/citroen_berlingo_iii.jpg", chips: ["BSI2010", "CarPlay / Camera", "AdBlue / Battery", "HUD / ADAS", "EV", "DTC"] },
+    { brand: "Citroën", model: "Jumpy III / SpaceTourer · ë-", code: "K0", years: "2016+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/citroen_spacetourer.jpg", chips: ["BSI2010", "CarPlay / Camera", "HUD / ADAS", "AdBlue / Battery", "EV", "DTC"] },
 
     { brand: "DS", model: "DS 3 / DS 3 Cabrio (I)", code: "A55 / A56", years: "2010–2019", arch: "AEE2004 / AEE2010", pins: "3/8", level: "PARTIAL", ev: false, radio: true, nea: false, featured: false, img: "images/vehiculos/ds_3_i.jpg", chips: ["Pre: 10 ECUs KWP", "Facelift: BSI2010 + NAC/RCC", "CarPlay / Camera", "DTC"] },
-    { brand: "DS", model: "DS 3 Crossback / DS 3 E-TENSE", code: "D34 (CMP)", years: "2019–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/ds_3_crossback.jpg", chips: ["BSI / NAC / IVI", "HUD / CIROCCO", "EV (AVAS)", "DTC"] },
+    { brand: "DS", model: "DS 3 Crossback / DS 3 E-TENSE", code: "D34 (CMP)", years: "2019+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/ds_3_crossback.jpg", chips: ["BSI / NAC / IVI", "HUD / CIROCCO", "EV (AVAS)", "DTC"] },
     { brand: "DS", model: "DS 4 I / DS 5", code: "B75 / B81", years: "2011–2018", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: true, nea: false, featured: false, img: "images/vehiculos/ds_5.jpg", chips: ["BSI2010", "HUD (DS 5)", "NAC / RCC / RD45", "AdBlue / Battery", "DTC"] },
-    { brand: "DS", model: "DS 4 II", code: "D41 (EMP2 V3)", years: "2021–act.", arch: "NEA2020", pins: "6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/ds_4_ii.jpg", chips: ["IVI / FMUX / BSRF", "ADAS / VP360", "PHEV", "DTC"] },
-    { brand: "DS", model: "DS 7 Crossback / DS 7 · DS 9", code: "X74 / X83 (EMP2)", years: "2018–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/ds_7.jpg", chips: ["BSI / NAC / IVI", "CIROCCO", "VP360 / Tailgate", "E-TENSE", "DTC"] },
+    { brand: "DS", model: "DS 4 II", code: "D41 (EMP2 V3)", years: "2021+", arch: "NEA2020", pins: "6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/ds_4_ii.jpg", chips: ["IVI / FMUX / BSRF", "ADAS / VP360", "PHEV", "DTC"] },
+    { brand: "DS", model: "DS 7 Crossback / DS 7 · DS 9", code: "X74 / X83 (EMP2)", years: "2018+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/ds_7.jpg", chips: ["BSI / NAC / IVI", "CIROCCO", "VP360 / Tailgate", "E-TENSE", "DTC"] },
 
-    { brand: "Opel", model: "Corsa F / Corsa-e", code: "P2JO (CMP)", years: "2019–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: true, sgw: true, img: "images/vehiculos/opel_corsa_f.jpg", chips: ["BSI2010", "CarPlay / NAC / RCC / IVI", "Camera / ADAS", "EV (AVAS)", "DTC"] },
-    { brand: "Opel", model: "Mokka B / Mokka-e", code: "P2QO (CMP)", years: "2020–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/opel_mokka_b.jpg", chips: ["BSI / NAC / IVI", "CIROCCO / EV", "ADAS / Sensors", "DTC"] },
+    { brand: "Opel", model: "Corsa F / Corsa-e", code: "P2JO (CMP)", years: "2019+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: true, sgw: true, img: "images/vehiculos/opel_corsa_f.jpg", chips: ["BSI2010", "CarPlay / NAC / RCC / IVI", "Camera / ADAS", "EV (AVAS)", "DTC"] },
+    { brand: "Opel", model: "Mokka B / Mokka-e", code: "P2QO (CMP)", years: "2020+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/opel_mokka_b.jpg", chips: ["BSI / NAC / IVI", "CIROCCO / EV", "ADAS / Sensors", "DTC"] },
     { brand: "Opel", model: "Crossland X / Crossland", code: "P17", years: "2017–2024", arch: "AEE2010", pins: "3/8", level: "FULL", ev: false, radio: false, nea: false, featured: false, img: "images/vehiculos/opel_crossland.jpg", chips: ["BSI2010", "CarPlay / Camera / HUD", "AdBlue / Battery / S&S", "DTC"] },
     { brand: "Opel", model: "Grandland X / Grandland", code: "P1UO (EMP2)", years: "2017–2024", arch: "AEE2010", pins: "3/8", level: "FULL", ev: true, radio: false, nea: false, featured: false, img: "images/vehiculos/opel_grandland.jpg", chips: ["BSI2010", "VP360 / Tailgate", "AdBlue / Battery / S&S", "PHEV", "DTC"] },
-    { brand: "Opel", model: "Astra L / Sports Tourer", code: "OV51 / OV52 (EMP2 V3)", years: "2021–act.", arch: "NEA2020", pins: "6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/opel_astra_l.jpg", chips: ["IVI / FMUX / BSRF", "ADAS / VP360", "EV / PHEV", "DTC"] },
-    { brand: "Opel", model: "Combo E / Life / Combo-e", code: "K9", years: "2018–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/opel_combo_e.jpg", chips: ["BSI2010", "CarPlay / Camera", "AdBlue / Battery", "EV", "DTC"] },
-    { brand: "Opel", model: "Vivaro C / Zafira Life / -e", code: "K0", years: "2019–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/opel_vivaro_c.jpg", chips: ["BSI2010", "CarPlay / Camera / HUD", "AdBlue / Battery", "EV", "DTC"] },
+    { brand: "Opel", model: "Astra L / Sports Tourer", code: "OV51 / OV52 (EMP2 V3)", years: "2021+", arch: "NEA2020", pins: "6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/opel_astra_l.jpg", chips: ["IVI / FMUX / BSRF", "ADAS / VP360", "EV / PHEV", "DTC"] },
+    { brand: "Opel", model: "Combo E / Life / Combo-e", code: "K9", years: "2018+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/opel_combo_e.jpg", chips: ["BSI2010", "CarPlay / Camera", "AdBlue / Battery", "EV", "DTC"] },
+    { brand: "Opel", model: "Vivaro C / Zafira Life / -e", code: "K0", years: "2019+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/opel_vivaro_c.jpg", chips: ["BSI2010", "CarPlay / Camera / HUD", "AdBlue / Battery", "EV", "DTC"] },
 
-    { brand: "Toyota", model: "Proace II / Proace Verso / Electric", code: "K0 (PSA)", years: "2016–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/toyota_proace_ii.jpg", chips: ["100% PSA", "BSI2010", "CarPlay / Camera / HUD", "AdBlue / EV", "DTC"] },
-    { brand: "Toyota", model: "Proace City / Verso / Electric", code: "K9 (PSA)", years: "2020–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/toyota_proace_city.jpg", chips: ["100% PSA", "BSI2010", "CarPlay / Camera", "AdBlue / EV", "DTC"] },
+    { brand: "Toyota", model: "Proace II / Proace Verso / Electric", code: "K0 (PSA)", years: "2016+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/toyota_proace_ii.jpg", chips: ["100% PSA", "BSI2010", "CarPlay / Camera / HUD", "AdBlue / EV", "DTC"] },
+    { brand: "Toyota", model: "Proace City / Verso / Electric", code: "K9 (PSA)", years: "2020+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/toyota_proace_city.jpg", chips: ["100% PSA", "BSI2010", "CarPlay / Camera", "AdBlue / EV", "DTC"] },
 
-    { brand: "Fiat", model: "Doblò III / E-Doblò", code: "K9 (PSA)", years: "2022–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/fiat_doblo_iii.jpg", chips: ["100% PSA", "BSI2010", "CarPlay / Camera", "EV", "DTC"] },
-    { brand: "Fiat", model: "Scudo III / Ulysse / E-Scudo", code: "K0 (PSA)", years: "2022–act.", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/fiat_scudo_iii.jpg", chips: ["100% PSA", "BSI2010", "CarPlay / Camera / HUD", "EV", "DTC"] }
+    { brand: "Fiat", model: "Doblò III / E-Doblò", code: "K9 (PSA)", years: "2022+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/fiat_doblo_iii.jpg", chips: ["100% PSA", "BSI2010", "CarPlay / Camera", "EV", "DTC"] },
+    { brand: "Fiat", model: "Scudo III / Ulysse / E-Scudo", code: "K0 (PSA)", years: "2022+", arch: "AEE2010 / NEA2020", pins: "3/8 · 6/14", level: "FULL", ev: true, radio: false, nea: true, featured: false, sgw: true, img: "images/vehiculos/fiat_scudo_iii.jpg", chips: ["100% PSA", "BSI2010", "CarPlay / Camera / HUD", "EV", "DTC"] }
   ];
 
   const grid = document.getElementById("vehicleGrid");
