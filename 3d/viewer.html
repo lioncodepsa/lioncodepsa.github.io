@@ -4,11 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LionCode — Visor 3D despiezable</title>
-<script>(function(){try{var p=new URLSearchParams(location.search).get("theme"),t=p||localStorage.getItem("lioncode_theme")||"fusion";if(t==="pse"||t==="fusion"||t==="heritage")document.documentElement.dataset.theme=t;}catch(_){}})();</script>
 <style>
-  :root, [data-theme="fusion"] { --bg:#0b0e13; --panel:#12161f; --line:rgba(148,163,184,0.16); --text:#f1f5f9; --muted:#8b9ab0; --acc:#009fe3; --acc-soft:rgba(0,159,227,0.16); --acc-light:#74c9f8; }
-  [data-theme="pse"] { --bg:#0b0d10; --panel:#12151b; --line:rgba(156,168,186,0.15); --text:#f2f5f8; --muted:#8a95a5; --acc:#d4fb00; --acc-soft:rgba(202,240,0,0.14); --acc-light:#d4fb00; }
-  [data-theme="heritage"] { --bg:#080d17; --panel:#0f1726; --line:rgba(148,163,184,0.17); --text:#f3f6fb; --muted:#8c9db8; --acc:#009fe3; --acc-soft:rgba(0,159,227,0.16); --acc-light:#7dd3fc; }
+  :root { --bg:#080d17; --panel:#0f1726; --line:rgba(148,163,184,0.17); --text:#f3f6fb; --muted:#8c9db8; --acc:#009fe3; --acc-soft:rgba(0,159,227,0.16); --acc-light:#7dd3fc; }
   * { box-sizing:border-box; }
   html,body { margin:0; height:100%; background:var(--bg); color:var(--text); font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; overflow:hidden; }
   #view { position:fixed; inset:0; }
@@ -24,7 +21,7 @@
   .chk input { accent-color:var(--acc); }
   .sw { width:10px; height:10px; border-radius:3px; display:inline-block; border:1px solid #0006; }
   .btns { display:flex; flex-wrap:wrap; gap:6px; }
-  button { background:#1d2431; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 10px; font:inherit; font-size:12px; cursor:pointer; }
+  button { background:#182640; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 10px; font:inherit; font-size:12px; cursor:pointer; }
   button:hover { border-color:var(--acc); }
   button.on { background:var(--acc-soft); border-color:var(--acc); color:var(--acc-light); }
   h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--acc-light); margin:16px 0 6px; font-weight:700; }
@@ -357,6 +354,5 @@ applyExplode(0);
   placeCam(); renderer.render(scene, camera);
 })();
 </script>
-<script src="../js/theme.js"></script>
 </body>
 </html>
