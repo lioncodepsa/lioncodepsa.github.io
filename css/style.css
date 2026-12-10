@@ -1699,6 +1699,184 @@ details:not([open]) > summary .drawer-toggle-pill::before { content: "+ "; }
 }
 .problem-a b { color: var(--primary-light); }
 
+/* ==================== PERMANENT PAGE READING GUIDE ==================== */
+.nav-links a.active-sec {
+  color: var(--white);
+  background: var(--primary-soft);
+  box-shadow: inset 0 0 0 1px var(--primary-border);
+}
+
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 2.5px;
+  background: var(--lc-bar);
+  z-index: 60;
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
+/* Desktop right-side floating guide rail */
+.page-guide-rail {
+  position: fixed;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 42;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 8px;
+  border-radius: 16px;
+  background: rgba(8, 13, 23, 0.86);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 32px rgba(2, 5, 12, 0.55);
+}
+.page-guide-rail::before {
+  content: "";
+  position: absolute;
+  left: 19px;
+  top: 18px;
+  bottom: 18px;
+  width: 2px;
+  background: rgba(148, 163, 184, 0.16);
+  border-radius: 2px;
+  pointer-events: none;
+}
+.guide-rail-item {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 9px 5px 5px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--gray);
+  font-size: 11.5px;
+  font-weight: 700;
+  transition: color 0.18s, background 0.18s, transform 0.18s;
+  white-space: nowrap;
+}
+.guide-rail-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #0f1726;
+  border: 1.5px solid rgba(148, 163, 184, 0.35);
+  color: var(--gray-light);
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: all 0.18s;
+}
+.guide-rail-item:hover {
+  color: var(--white);
+  background: rgba(0, 159, 227, 0.12);
+}
+.guide-rail-item.is-passed .guide-rail-num {
+  border-color: rgba(0, 159, 227, 0.55);
+  color: var(--primary-light);
+}
+.guide-rail-item.is-active {
+  color: var(--white);
+  background: rgba(0, 159, 227, 0.20);
+  box-shadow: inset 0 0 0 1px rgba(0, 159, 227, 0.45);
+}
+.guide-rail-item.is-active .guide-rail-num {
+  background: linear-gradient(135deg, var(--primary), var(--primary-2));
+  border-color: var(--primary-light);
+  color: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 159, 227, 0.55);
+}
+.guide-rail-item.is-price .guide-rail-num {
+  border-color: rgba(245, 196, 0, 0.55);
+  color: #fde047;
+}
+.guide-rail-item.is-price.is-active {
+  background: rgba(245, 196, 0, 0.18);
+  box-shadow: inset 0 0 0 1px rgba(245, 196, 0, 0.55);
+  color: #fef08a;
+}
+.guide-rail-item.is-price.is-active .guide-rail-num {
+  background: var(--lc-gold);
+  border-color: #fef08a;
+  color: #080d17;
+  box-shadow: 0 0 10px rgba(245, 196, 0, 0.5);
+}
+
+/* Sticky horizontal pill guide for screens < 1420px (laptops, tablets, phones) */
+.page-guide-bar {
+  display: none;
+  position: sticky;
+  top: 62px;
+  z-index: 44;
+  background: rgba(8, 13, 23, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 6px 12px;
+}
+.page-guide-bar-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.page-guide-bar-inner::-webkit-scrollbar { display: none; }
+.guide-bar-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--gray);
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  border: 1px solid transparent;
+  background: rgba(15, 23, 38, 0.72);
+  transition: all 0.18s;
+}
+.guide-bar-pill b {
+  font-size: 10px;
+  color: var(--primary-light);
+  font-weight: 800;
+}
+.guide-bar-pill.is-active {
+  color: #ffffff;
+  background: rgba(0, 159, 227, 0.22);
+  border-color: rgba(0, 159, 227, 0.55);
+}
+.guide-bar-pill.is-price b { color: #fde047; }
+.guide-bar-pill.is-price.is-active {
+  background: rgba(245, 196, 0, 0.20);
+  border-color: rgba(245, 196, 0, 0.55);
+  color: #fef08a;
+}
+
+@media (max-width: 1460px) {
+  .page-guide-rail { display: none; }
+  .page-guide-bar { display: block; }
+  .card-sec, .price-card { scroll-margin-top: 112px; }
+}
+@media (max-width: 560px) {
+  .page-guide-bar { top: 56px; padding: 5px 10px; }
+  .guide-bar-pill { font-size: 11px; padding: 3.5px 9px; }
+}
+
 @media (max-width: 980px) {
   .hero-card { grid-template-columns: 1fr; padding: 20px; }
   .kpi-grid { grid-template-columns: repeat(2, 1fr); }

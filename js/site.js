@@ -545,4 +545,140 @@
       });
     });
   }
+
+  /* 9. Permanent on-screen reading guide (desktop side rail + mobile sticky pill bar + progress bar) */
+  (function initPageGuide() {
+    const GUIDE_LABELS = {
+      es: [
+        { id: "problemas", num: "01", label: "Problemas" },
+        { id: "vin", num: "02", label: "Tu coche" },
+        { id: "que-hace", num: "03", label: "Qué hace" },
+        { id: "app", num: "04", label: "Cómo se usa" },
+        { id: "comparativa", num: "05", label: "Calidad" },
+        { id: "precio", num: "06", label: `Precio · ${LIONCODE_PRICE}`, price: true },
+        { id: "faq", num: "07", label: "Dudas" }
+      ],
+      fr: [
+        { id: "problemas", num: "01", label: "Problèmes" },
+        { id: "vin", num: "02", label: "Votre auto" },
+        { id: "que-hace", num: "03", label: "Fonctions" },
+        { id: "app", num: "04", label: "Utilisation" },
+        { id: "comparativa", num: "05", label: "Qualité" },
+        { id: "precio", num: "06", label: `Prix · ${LIONCODE_PRICE}`, price: true },
+        { id: "faq", num: "07", label: "FAQ" }
+      ],
+      en: [
+        { id: "problemas", num: "01", label: "Problems" },
+        { id: "vin", num: "02", label: "Your car" },
+        { id: "que-hace", num: "03", label: "Features" },
+        { id: "app", num: "04", label: "How it works" },
+        { id: "comparativa", num: "05", label: "Quality" },
+        { id: "precio", num: "06", label: `Price · ${LIONCODE_PRICE}`, price: true },
+        { id: "faq", num: "07", label: "FAQ" }
+      ],
+      de: [
+        { id: "problemas", num: "01", label: "Probleme" },
+        { id: "vin", num: "02", label: "Dein Auto" },
+        { id: "que-hace", num: "03", label: "Funktionen" },
+        { id: "app", num: "04", label: "Anwendung" },
+        { id: "comparativa", num: "05", label: "Qualität" },
+        { id: "precio", num: "06", label: `Preis · ${LIONCODE_PRICE}`, price: true },
+        { id: "faq", num: "07", label: "FAQ" }
+      ]
+    };
+
+    const items = (GUIDE_LABELS[LANG] || GUIDE_LABELS.es)
+      .map((s) => ({ ...s, el: document.getElementById(s.id) }))
+      .filter((s) => s.el);
+    if (items.length < 3) return;
+
+    // Top hairline reading progress bar
+    const prog = document.createElement("div");
+    prog.className = "scroll-progress-bar";
+    prog.setAttribute("aria-hidden", "true");
+    document.body.appendChild(prog);
+
+    // Desktop right-side floating rail
+    const rail = document.createElement("nav");
+    rail.className = "page-guide-rail";
+    rail.setAttribute("aria-label", "Page sections");
+    rail.innerHTML = items.map((s) =>
+      `<a class="guide-rail-item${s.price ? " is-price" : ""}" href="#${s.id}" data-gid="${s.id}">` +
+      `<span class="guide-rail-num">${s.num}</span><span>${s.label}</span></a>`
+    ).join("");
+    document.body.appendChild(rail);
+
+    // Compact sticky pill bar under header for < 1460px screens
+    const header = document.querySelector("header");
+    let bar = null;
+    if (header) {
+      bar = document.createElement("nav");
+      bar.className = "page-guide-bar";
+      bar.setAttribute("aria-label", "Page sections");
+      bar.innerHTML = `<div class="page-guide-bar-inner">${items.map((s) =>
+        `<a class="guide-bar-pill${s.price ? " is-price" : ""}" href="#${s.id}" data-gid="${s.id}">` +
+        `<b>${s.num}</b><span>${s.label}</span></a>`
+      ).join("")}</div>`;
+      header.insertAdjacentElement("afterend", bar);
+    }
+
+    const railLinks = Array.from(rail.querySelectorAll("a"));
+    const barLinks = bar ? Array.from(bar.querySelectorAll("a")) : [];
+    const navLinks = Array.from(document.querySelectorAll(".nav-links a[href^='#']"));
+    let currentId = "";
+
+    function setActive(id) {
+      if (!id || id === currentId) return;
+      currentId = id;
+      const activeIdx = items.findIndex((s) => s.id === id);
+      railLinks.forEach((a, i) => {
+        a.classList.toggle("is-active", i === activeIdx);
+        a.classList.toggle("is-passed", i < activeIdx);
+        if (i === activeIdx) a.setAttribute("aria-current", "location");
+        else a.removeAttribute("aria-current");
+      });
+      barLinks.forEach((a, i) => {
+        const isAct = i === activeIdx;
+        a.classList.toggle("is-active", isAct);
+        if (isAct) {
+          a.setAttribute("aria-current", "location");
+          if (bar && getComputedStyle(bar).display !== "none") {
+            a.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+          }
+        } else {
+          a.removeAttribute("aria-current");
+        }
+      });
+      navLinks.forEach((a) => {
+        a.classList.toggle("active-sec", a.getAttribute("href") === `#${id}`);
+      });
+    }
+
+    let ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        const doc = document.documentElement;
+        const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+        prog.style.width = `${Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100)).toFixed(1)}%`;
+
+        const probe = window.scrollY + Math.min(220, window.innerHeight * 0.32);
+        let active = items[0].id;
+        for (const s of items) {
+          const top = s.el.getBoundingClientRect().top + window.scrollY;
+          if (top <= probe) active = s.id;
+        }
+        if (window.scrollY + window.innerHeight >= doc.scrollHeight - 40) {
+          active = items[items.length - 1].id;
+        }
+        setActive(active);
+      });
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    onScroll();
+  })();
 })();
