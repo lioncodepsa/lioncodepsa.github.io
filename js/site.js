@@ -1,7 +1,16 @@
 /* LionCode — Shared interactive engine for ES / FR / EN / DE */
 (function () {
+  /* Precio único global: edita este valor para actualizarlo en ES / FR / EN / DE a la vez */
+  const LIONCODE_PRICE = "XX €";
+
   const LANG = (document.documentElement.lang || "es").slice(0, 2).toLowerCase();
   const BASE = document.body.dataset.base || "";
+
+  if (LIONCODE_PRICE) {
+    document.querySelectorAll("[data-lc-price]").forEach((el) => {
+      el.textContent = LIONCODE_PRICE;
+    });
+  }
 
   /* 0. Referral tracking (?ref=tiktok, ?ref=foro, ?utm_source=...) -> Telegram CTAs & lang switcher */
   (function initRefTracking() {
@@ -502,7 +511,19 @@
     });
   }
 
-  /* 7. Top-15 forum demand category filter */
+  /* 7. Top-15 forum demand category filter + expand toggle */
+  const btnExpandDemand = document.getElementById("btnExpandDemand");
+  const demandExtra = document.getElementById("demandExtra");
+  if (btnExpandDemand && demandExtra) {
+    btnExpandDemand.addEventListener("click", () => {
+      const open = demandExtra.classList.toggle("open");
+      btnExpandDemand.setAttribute("aria-expanded", String(open));
+      const lblOpen = btnExpandDemand.dataset.labelOpen || btnExpandDemand.textContent;
+      const lblClose = btnExpandDemand.dataset.labelClose || lblOpen;
+      btnExpandDemand.textContent = open ? lblClose : lblOpen;
+    });
+  }
+
   const demandFilterBar = document.getElementById("demandFilters");
   if (demandFilterBar) {
     const cards = Array.from(document.querySelectorAll("#demandGrid .demand-card"));

@@ -35,16 +35,12 @@
       <div class="header-content">
         <a href="/fr/" class="brand-link"><img src="../images/logo_lockup.png" alt="LionCode" class="logo" /></a>
         <nav class="nav-links" aria-label="Primary">
-          <a href="#video">Vidéo</a>
-          <a href="#que-hace">Top 15 fonctions</a>
-          <a href="#app">App mobile</a>
-          <a href="#comparativa">Comparatif</a>
-          <a href="#hardware">Hardware & 3D</a>
-          <a href="#vin">Vérifier VIN</a>
-          <a href="#pantallas">Écrans</a>
-          <a href="#vehiculos">Véhicules</a>
-          <a href="#itv">CT</a>
+          <a href="#vin">Vérifier mon auto</a>
+          <a href="#que-hace">Fonctions</a>
+          <a href="#app">Mode d’emploi</a>
+          <a href="#comparativa">Qualité</a>
           <a href="#faq">FAQ</a>
+          <a href="#precio" class="nav-price">Prix</a>
         </nav>
         <div class="header-right">
           <nav class="lang-switcher" aria-label="Language">
@@ -60,16 +56,12 @@
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer">
-      <a href="#video">Vidéo (28 s)</a>
-      <a href="#que-hace">Top 15 fonctions</a>
-      <a href="#app">App mobile</a>
-      <a href="#comparativa">Comparatif</a>
-      <a href="#hardware">Hardware & 3D</a>
-      <a href="#vin">Vérifier VIN</a>
-      <a href="#pantallas">Écrans</a>
-      <a href="#vehiculos">Véhicules</a>
-      <a href="#itv">CT</a>
-      <a href="#faq">FAQ</a>
+      <a href="#vin">Vérifier mon véhicule (VIN et écrans)</a>
+      <a href="#que-hace">Fonctions + Vidéo (28 s)</a>
+      <a href="#app">Utilisation sur mobile</a>
+      <a href="#comparativa">Pourquoi LionCode et 3D</a>
+      <a href="#precio">Prix et commande</a>
+      <a href="#faq">Non compatibles et FAQ</a>
     </div>
   </header>
 
@@ -78,19 +70,18 @@
       <!-- ==================== HERO ==================== -->
       <section class="hero-card">
         <div>
-          <div class="eyebrow"><span class="eyebrow-dot"></span> Achat unique sans abonnement</div>
-          <h1>Diagnostic et codage <span>PSA / Stellantis</span> depuis votre mobile</h1>
-          <p class="hero-sub">Activez CarPlay et Android Auto, appairez un écran NAC/RCC d'occasion, supprimez le bip d'un autoradio RD4/RD45, désactivez le Start&amp;Stop, et lisez puis effacez les défauts après réparation, depuis votre mobile.</p>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Autonome en Wi-Fi · Sans PC ni abonnement</div>
+          <h1>Diagnostic et codage <span>PSA / Stellantis</span> depuis votre smartphone</h1>
+          <p class="hero-sub">Activez CarPlay et Android Auto, appairez un écran d’occasion, supprimez le bip des autoradios RD4/RD45, désactivez le Start&amp;Stop et lisez vos défauts depuis le navigateur.</p>
           <div class="hero-pills">
-            <span class="hero-pill">✓ CarPlay, Android Auto &amp; appairage NAC/RCC</span>
-          <span class="hero-pill">✓ Anti-bip RD4/RD45 &amp; Start&amp;Stop réversible</span>
-          <span class="hero-pill">✓ Rétros rabattables, feux &amp; lecture des défauts</span>
-          <span class="hero-pill">✓ Sans PC ni abonnement · Sauvegarde incluse</span>
+            <span class="hero-pill">✓ CarPlay, caméra et appairage écran</span>
+            <span class="hero-pill">✓ Sauvegarde automatique intégrée</span>
+            <span class="hero-pill">✓ Prêt à brancher · 0 € d’abonnement</span>
           </div>
           <div class="hero-cta">
-            <a href="https://t.me/lioncodepsa?text=Bonjour%2C%20j'ai%20un%20%5Bmod%C3%A8le%5D%20de%20%5Bann%C3%A9e%5D%20et%20je%20veux..." class="cta-button" target="_blank" rel="noopener">Commandez par Telegram</a>
-            <a href="#video" class="btn">▶ Voir la vidéo (28 s)</a>
-            <a href="#vin" class="btn">Vérifier mon VIN</a>
+            <a href="#vin" class="cta-button">Vérifier si mon auto est compatible</a>
+            <a href="#precio" class="hero-price-pill"><span>Paiement unique</span> <strong data-lc-price>XX €</strong> <span>↓</span></a>
+            <a href="#video" class="btn">▶ Vidéo (28 s)</a>
           </div>
         </div>
 
@@ -98,35 +89,165 @@
           <div class="product-main-wrap" id="heroMainWrap">
             <img id="heroMainImg" src="../images/producto/lioncode_hero_dark.jpg" alt="LionCode OBD-II" />
             <span class="zoom-hint">🔍 Agrandir</span>
-            <span id="heroCaption" class="product-caption">LionCode · Boîtier OBD-II compact avec relais automatique</span>
+            <span id="heroCaption" class="product-caption">LionCode · Boîtier OBD-II autonome en Wi-Fi</span>
           </div>
           <div class="product-thumbs" id="productThumbs">
-            <button class="p-thumb active" type="button" data-src="../images/producto/lioncode_hero_dark.jpg" data-cap="LionCode · Boîtier OBD-II compact avec relais automatique">
+            <button class="p-thumb active" type="button" data-src="../images/producto/lioncode_hero_dark.jpg" data-cap="LionCode · Boîtier OBD-II autonome en Wi-Fi">
               <img src="../images/producto/lioncode_hero_dark.jpg" alt="LionCode 3/4 dark" />
             </button>
-            <button class="p-thumb" type="button" data-src="../images/producto/lioncode_detail_dark.jpg" data-cap="Connecteur OBD-II intégré · ESP32-C3 + transceiver automobile TJA1051T/3">
+            <button class="p-thumb" type="button" data-src="../images/producto/lioncode_detail_dark.jpg" data-cap="Connecteur OBD-II intégré · Commutation de bus automatique sans adaptateur">
               <img src="../images/producto/lioncode_detail_dark.jpg" alt="LionCode front detail" />
             </button>
-            <button class="p-thumb" type="button" data-src="../images/producto/lioncode_studio_light.jpg" data-cap="Finition mate professionnelle · Étiquette LionCode encastrée">
+            <button class="p-thumb" type="button" data-src="../images/producto/lioncode_studio_light.jpg" data-cap="Finition mate professionnelle · Assemblé et testé">
               <img src="../images/producto/lioncode_studio_light.jpg" alt="LionCode light studio" />
             </button>
           </div>
         </div>
       </section>
 
-
       <!-- ==================== KPIs ==================== -->
       <div class="kpi-grid">
-        <div class="kpi"><strong>6 marques</strong><span>Peugeot, Citroën, DS, Opel, Toyota et Fiat (K0/K9)</span></div>
-      <div class="kpi"><strong>+80 modèles et versions · 53 ECUs</strong><span>AEE2004, AEE2010, NEA2020 et 3 unités LIN</span></div>
-      <div class="kpi"><strong>0 € d'abonnement</strong><span>Achat unique, 100 % hors-ligne, open source GPLv3</span></div>
+        <div class="kpi"><strong>6 marques · +80 modèles</strong><span>Peugeot, Citroën, DS, Opel, Toyota et Fiat (K0/K9)</span></div>
+        <div class="kpi"><strong>Sans PC ni application</strong><span>Crée son propre Wi-Fi et s’utilise dans le navigateur mobile</span></div>
+        <div class="kpi"><strong>Sûr et réversible</strong><span>Sauvegarde automatique avant chaque écriture</span></div>
       </div>
 
-      <!-- ==================== VIDEO SPOT (9:16) ==================== -->
-      <section id="video" class="card-sec">
-        <div class="sec-kicker">▶ Vidéo officielle · 28 secondes</div>
-        <h2>Découvrez LionCode en action</h2>
-        <div class="video-showcase">
+      <!-- ==================== 01 · COMPATIBILITÉ ==================== -->
+      <section id="vin" class="card-sec">
+        <div class="sec-kicker">01 · L’essentiel d’abord</div>
+        <h2>Compatible avec votre voiture ? Vérifiez en 10 secondes</h2>
+        <p class="sec-lead">Saisissez les 17 caractères de votre numéro VIN pour connaître instantanément la compatibilité. Tout est calculé localement dans votre navigateur.</p>
+        <div class="vin-row">
+          <input id="vinInput" type="text" maxlength="17" placeholder="Saisissez votre VIN à 17 caractères (ex. VF3MJAHXVHS123456)" />
+          <button id="btnCheckVin" class="btn primary" type="button">Vérifier le VIN</button>
+        </div>
+        <div class="vin-samples">
+          <span class="muted" style="font-size:12px;">Tester un exemple :</span>
+          <button class="vin-sample" type="button" data-vin="VF3MJAHXVHS123456">Peugeot 3008 II</button>
+          <button class="vin-sample" type="button" data-vin="VR3FPHNSXNY123456">Peugeot 308 III</button>
+          <button class="vin-sample" type="button" data-vin="VF3WC9HXC8T123456">Peugeot 207</button>
+          <button class="vin-sample" type="button" data-vin="VR7EFYHZRLJ123456">Citroën Berlingo K9</button>
+        </div>
+        <div id="vinResult" class="vin-result"></div>
+
+        <div id="pantallas" class="sub-divider">
+          <h3 class="sub-title">CarPlay ou appairage d’écran ? Identifiez votre système</h3>
+          <p class="sub-lead">Pour activer CarPlay, Android Auto ou la caméra de recul, le modèle d’écran est déterminant. Cliquez sur une photo pour l’agrandir :</p>
+          <div class="radio-grid">
+            <article class="radio-card">
+              <div class="radio-img-wrap" data-zoom="../images/radios/radioR4R5.jpeg" data-zcap="RD4 / RD45 (autoradio classique)">
+                <img src="../images/radios/radioR4R5.jpeg" alt="RD4 / RD45" loading="lazy" />
+                <span class="radio-tag badge b-part">Radio / VIN / AUX seul</span>
+                <span class="radio-zoom">🔍 Agrandir</span>
+              </div>
+              <div class="radio-body">
+                <h3>RD4 / RD45 (autoradio classique)</h3>
+                <p>Appairez un autoradio d’occasion avec votre VIN (stoppe le bip antivol) et activez AUX / Bluetooth / USB sur RD45.</p>
+                <small>~2005–2016 (207, 308 I, C4 I, 301…). Sans CarPlay.</small>
+              </div>
+            </article>
+            <article class="radio-card">
+              <div class="radio-img-wrap" data-zoom="../images/radios/radioSMEG.jpeg" data-zcap="SMEG / SMEG+ (tactile 1re génération)">
+                <img src="../images/radios/radioSMEG.jpeg" alt="SMEG / SMEG+" loading="lazy" />
+                <span class="radio-tag badge b-no">Non compatible CarPlay</span>
+                <span class="radio-zoom">🔍 Agrandir</span>
+              </div>
+              <div class="radio-body">
+                <h3>SMEG / SMEG+ (1re génération)</h3>
+                <p><b>Important :</b> LionCode n’active <b>pas</b> CarPlay et n’appaire pas les SMEG, mais diagnostique bien BSI, moteur et autres calculateurs.</p>
+                <small>Fréquent sur 208 I, 308 II et C4 Picasso II (~2012–2016).</small>
+              </div>
+            </article>
+            <article class="radio-card">
+              <div class="radio-img-wrap" data-zoom="../images/radios/radioRCC.jpeg" data-zcap="RCC (tactile sans GPS)">
+                <img src="../images/radios/radioRCC.jpeg" alt="RCC" loading="lazy" />
+                <span class="radio-tag badge b-full">✓ CarPlay / Caméra / VIN</span>
+                <span class="radio-zoom">🔍 Agrandir</span>
+              </div>
+              <div class="radio-body">
+                <h3>RCC (tactile sans GPS)</h3>
+                <p>Activez Apple CarPlay et Android Auto, la caméra de recul et appairez un boîtier d’occasion via assistant guidé.</p>
+                <small>Depuis ~2017 sur les finitions sans GPS TomTom intégré.</small>
+              </div>
+            </article>
+            <article class="radio-card">
+              <div class="radio-img-wrap" data-zoom="../images/radios/radioNAC.jpeg" data-zcap="NAC (tactile avec GPS TomTom)">
+                <img src="../images/radios/radioNAC.jpeg" alt="NAC" loading="lazy" />
+                <span class="radio-tag badge b-full">✓ CarPlay / 360° / Thèmes</span>
+                <span class="radio-zoom">🔍 Agrandir</span>
+              </div>
+              <div class="radio-body">
+                <h3>NAC (tactile + GPS TomTom)</h3>
+                <p>Activez CarPlay / Android Auto, caméra de recul ou Visiopark 360°, appairage VIN et thèmes visuels.</p>
+                <small>Depuis ~2017 sur 208, 308 II, 3008 II, 508 II, C5 Aircross, DS 7, Corsa F…</small>
+              </div>
+            </article>
+            <article class="radio-card">
+              <div class="radio-img-wrap" data-zoom="../images/radios/radioIVI.jpeg" data-zcap="IVI (i-Connect nouvelle génération)">
+                <img src="../images/radios/radioIVI.jpeg" alt="IVI" loading="lazy" />
+                <span class="radio-tag badge b-nea">✓ Soumis au SGW (2021+)</span>
+                <span class="radio-zoom">🔍 Agrandir</span>
+              </div>
+              <div class="radio-body">
+                <h3>IVI (i-Connect récent)</h3>
+                <p>Active CarPlay (USB/Wi-Fi), caméra et VIN uniquement si la passerelle de sécurité (SGW) n’est pas active.</p>
+                <small>Depuis ~2021 (308 III, 408, C5 X, DS 4 II, Astra L et restylages 2023+).</small>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <details id="vehiculos" class="catalog-drawer">
+          <summary>
+            <div class="drawer-sum-left">
+              <span>Parcourir le catalogue complet par modèle (38 fiches photo · +80 modèles)</span>
+              <small>Filtrez par Peugeot, Citroën, DS, Opel, Toyota ou Fiat si vous n’avez pas le VIN sous la main.</small>
+            </div>
+            <span class="drawer-toggle-pill">Ouvrir le catalogue</span>
+          </summary>
+          <div class="drawer-body">
+            <div class="filters">
+              <input id="searchInput" class="search-box" type="text" placeholder="Rechercher modèle, année ou fonction (ex. 3008, Berlingo, Corsa, AdBlue, RD45, EV)..." />
+              <div class="pill-row" id="brandPills">
+                <span class="pill-label">Marque :</span>
+                <button class="pill active" type="button" data-brand="ALL">Toutes (38)</button>
+                <button class="pill" type="button" data-brand="Peugeot">Peugeot</button>
+                <button class="pill" type="button" data-brand="Citroën">Citroën</button>
+                <button class="pill" type="button" data-brand="DS">DS Automobiles</button>
+                <button class="pill" type="button" data-brand="Opel">Opel / Vauxhall</button>
+                <button class="pill" type="button" data-brand="Toyota">Toyota</button>
+                <button class="pill" type="button" data-brand="Fiat">Fiat</button>
+              </div>
+              <div class="pill-row" id="featPills">
+                <span class="pill-label">Filtre rapide :</span>
+                <button class="pill active" type="button" data-feat="ALL">Tous</button>
+                <button class="pill" type="button" data-feat="FULL">Support Complet</button>
+                <button class="pill" type="button" data-feat="PARTIAL">AEE2004 (Partiel)</button>
+                <button class="pill" type="button" data-feat="NEA">NEA2020 (2021+)</button>
+                <button class="pill" type="button" data-feat="EV">Électriques / PHEV</button>
+                <button class="pill" type="button" data-feat="RADIO">Autoradio RD4 / RD45</button>
+              </div>
+            </div>
+            <div class="stats-bar">
+              <span id="countInfo"></span>
+              <span>Les équipements optionnels (caméra 360°, hayon, HUD, ADAS) s’appliquent si présents ou en retrofit.</span>
+            </div>
+            <div id="vehicleGrid" class="vehicle-grid"></div>
+            <div id="showMoreWrap" class="show-more-wrap" style="display:none;">
+              <button id="btnShowMore" class="btn primary" type="button"></button>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <!-- ==================== 02 · FONCTIONS + VIDÉO 28 S ==================== -->
+      <section id="que-hace" class="card-sec">
+        <div id="video"></div>
+        <div class="sec-kicker">02 · Les fonctions les plus demandées</div>
+        <h2>Ce que vous faites en quelques minutes (et en 28 s de vidéo)</h2>
+        <p class="sec-lead">Des assistants guidés étape par étape pour l’essentiel, et un accès complet aux 53 calculateurs pour aller plus loin.</p>
+
+        <div class="features-stage">
           <div class="video-frame">
             <div class="video-screen">
               <video id="spotVideo" playsinline preload="metadata" poster="../video/lioncode_spot_poster.jpg">
@@ -136,137 +257,116 @@
                 <span class="video-play-btn" aria-hidden="true">
                   <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20" /></svg>
                 </span>
-                <span class="video-play-pill">▶ Lancer · 28 s (HD)</span>
+                <span class="video-play-pill">▶ Voir la vidéo · 28 s</span>
               </button>
             </div>
           </div>
-          <div class="video-copy">
-            <div class="video-points">
-              <div class="video-point">
-                <span class="video-point-num">01</span>
-                <div><b>Sans PC ni application</b><span>Se branche sur l'OBD-II, crée son propre Wi-Fi et fonctionne dans votre navigateur mobile.</span></div>
-              </div>
-              <div class="video-point">
-                <span class="video-point-num">02</span>
-                <div><b>Électronique de haute qualité</b><span>Relais auto 3/8 ↔ 6/14, transceiver NXP TJA1051T/3 et protection jusqu'à 60 V.</span></div>
-              </div>
-              <div class="video-point">
-                <span class="video-point-num">03</span>
-                <div><b>Assistants en 4 étapes</b><span>CarPlay / Android Auto, caméra de recul, appairage VIN d'écran et lecture/effacement des défauts.</span></div>
-              </div>
-              <div class="video-point">
-                <span class="video-point-num">04</span>
-                <div><b>Achat unique</b><span>6 marques, plus de 80 modèles et versions, et 53 calculateurs sans abonnement, avec mises à jour OTA Wi-Fi.</span></div>
-              </div>
+
+          <div>
+            <div class="top6-grid">
+              <article class="demand-card top-hit">
+                <div class="demand-head"><span class="demand-rank">#01</span><span class="demand-tag">Top #1</span></div>
+                <h3>Activer CarPlay et Android Auto</h3>
+                <p>Débloquez Apple CarPlay et Android Auto sur les écrans NAC et RCC compatibles en quelques minutes.</p>
+              </article>
+              <article class="demand-card top-hit">
+                <div class="demand-head"><span class="demand-rank">#02</span><span class="demand-tag">Top #2</span></div>
+                <h3>Appairer un écran d’occasion</h3>
+                <p>Écrivez votre VIN et télécodez un écran NAC/RCC d’occasion sans passer en concession <i>(sans .cal ni câblage)</i>.</p>
+              </article>
+              <article class="demand-card top-hit">
+                <div class="demand-head"><span class="demand-rank">#03</span><span class="demand-tag">Top #3</span></div>
+                <h3>Supprimer le bip RD4 / RD45</h3>
+                <p>Inscrivez votre VIN dans un autoradio RD4 / RD45 d’occasion pour couper le bip antivol immédiatement.</p>
+              </article>
+              <article class="demand-card">
+                <div class="demand-head"><span class="demand-rank">#04</span><span class="demand-tag">Moteur</span></div>
+                <h3>Désactiver le Start&amp;Stop</h3>
+                <p>Désactivation réversible du Start&amp;Stop sur les moteurs diesel compatibles.</p>
+              </article>
+              <article class="demand-card">
+                <div class="demand-head"><span class="demand-rank">#05</span><span class="demand-tag">CT / DTC</span></div>
+                <h3>Lire et effacer les défauts (53 ECUs)</h3>
+                <p>Scan rapide des calculateurs pour diagnostiquer vos pannes et effacer les voyants après réparation.</p>
+              </article>
+              <article class="demand-card">
+                <div class="demand-head"><span class="demand-rank">#06</span><span class="demand-tag">Entretien</span></div>
+                <h3>AdBlue, batterie 12 V et Mode Éco</h3>
+                <p>Reset AdBlue après réparation, déclaration d’une batterie neuve et sortie temporaire du Mode Éco.</p>
+              </article>
             </div>
-            <div class="video-actions">
-              <a href="#vin" class="btn">Vérifier mon VIN</a>
-              <a href="#app" class="btn">Voir l'interface</a>
+
+            <div class="demand-cta-row" style="justify-content:flex-start;margin-top:14px;">
+              <button id="btnExpandDemand" class="btn primary sm" type="button" aria-expanded="false" data-label-open="+ Voir les 15 fonctions complètes (9 de plus)" data-label-close="− Masquer la liste complète">+ Voir les 15 fonctions complètes (9 de plus)</button>
+              <a href="/docs/LionCode_Folleto_Funciones.pdf" class="btn sm" target="_blank" rel="noopener">📄 Brochure Top 15 (PDF)</a>
             </div>
+          </div>
+        </div>
+
+        <div id="demandExtra" class="demand-extra">
+          <div class="demand-filters" id="demandFilters" style="margin-top:0;">
+            <button class="demand-pill active" type="button" data-dcat="all">Toutes les fonctions extra (9)</button>
+            <button class="demand-pill" type="button" data-dcat="comfort">Confort et Éclairage (4)</button>
+            <button class="demand-pill" type="button" data-dcat="media">Écran et Combiné (2)</button>
+            <button class="demand-pill" type="button" data-dcat="safe">Sécurité et Wi-Fi (3)</button>
+          </div>
+          <div class="demand-grid" id="demandGrid">
+            <article class="demand-card" data-dcat="comfort">
+              <div class="demand-head"><span class="demand-rank">#07</span><span class="demand-tag">Confort</span></div>
+              <h3>Rétroviseurs rabattables et marche arrière</h3>
+              <p>Rabattement automatique au verrouillage et indexation marche arrière si équipé mémoire <i>(Mode Expert)</i>.</p>
+            </article>
+            <article class="demand-card" data-dcat="comfort">
+              <div class="demand-head"><span class="demand-rank">#08</span><span class="demand-tag">Éclairage</span></div>
+              <h3>Feux d’angle, accueil et feux de jour</h3>
+              <p>Configurez l’éclairage statique d’intersection, l’éclairage d’accueil et les feux diurnes <i>(Mode Expert)</i>.</p>
+            </article>
+            <article class="demand-card" data-dcat="comfort">
+              <div class="demand-head"><span class="demand-rank">#09</span><span class="demand-tag">Confort</span></div>
+              <h3>Verrouillage automatique en roulant</h3>
+              <p>Activez la condamnation automatique des portes au démarrage sur BSI2010 / IVI <i>(Mode Expert)</i>.</p>
+            </article>
+            <article class="demand-card" data-dcat="media">
+              <div class="demand-head"><span class="demand-rank">#10</span><span class="demand-tag">Écran NAC</span></div>
+              <h3>Personnaliser l’écran NAC</h3>
+              <p>Changez les thèmes graphiques, activez la caméra / Visiopark et les ports USB1/USB2 et Wi-Fi <i>(Mode Expert)</i>.</p>
+            </article>
+            <article class="demand-card" data-dcat="media">
+              <div class="demand-head"><span class="demand-rank">#11</span><span class="demand-tag">Combiné</span></div>
+              <h3>Thèmes du combiné numérique</h3>
+              <p>Personnalisez les thèmes et affichages sur CIROCCO i-Cockpit et combinés compatibles <i>(Mode Expert)</i>.</p>
+            </article>
+            <article class="demand-card" data-dcat="comfort">
+              <div class="demand-head"><span class="demand-rank">#12</span><span class="demand-tag">Châssis</span></div>
+              <h3>Hayon, direction et stationnement</h3>
+              <p>Réglez les paramètres du hayon motorisé, de la direction assistée et des radars <i>(Mode Expert)</i>.</p>
+            </article>
+            <article class="demand-card" data-dcat="safe">
+              <div class="demand-head"><span class="demand-rank">#13</span><span class="demand-tag">Caméra</span></div>
+              <h3>Activer la caméra de recul</h3>
+              <p>Assistant guidé en 4 étapes pour activer une caméra de recul ou Visiopark après montage.</p>
+            </article>
+            <article class="demand-card" data-dcat="safe">
+              <div class="demand-head"><span class="demand-rank">#14</span><span class="demand-tag">Sécurité</span></div>
+              <h3>Sauvegarde automatique avant écriture</h3>
+              <p>Enregistre la configuration d’origine avant toute modification afin de revenir en arrière à tout moment.</p>
+            </article>
+            <article class="demand-card" data-dcat="safe">
+              <div class="demand-head"><span class="demand-rank">#15</span><span class="demand-tag">Sans PC</span></div>
+              <h3>100 % sur smartphone et hors ligne</h3>
+              <p>Sans ordinateur, sans internet, sans application payante et mises à jour OTA Wi-Fi gratuites.</p>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- ==================== 01 · TOP 15 FORUM DEMAND FUNCTIONS ==================== -->
-      <section id="que-hace" class="card-sec">
-        <div class="sec-kicker">01 · Les plus demandées sur les forums PSA / Stellantis</div>
-        <h2>Les 15 fonctions les plus demandées de LionCode</h2>
-        <p class="sec-lead">Classées par ordre réel de demande sur les forums Peugeot, Citroën, DS et Opel. Tout se fait depuis votre smartphone, avec sauvegarde avant chaque modification et sans passer au garage :</p>
-        <div class="demand-filters" id="demandFilters">
-          <button class="demand-pill active" type="button" data-dcat="all">Toutes (15)</button>
-          <button class="demand-pill" type="button" data-dcat="media">Multimédia & Écrans (5)</button>
-          <button class="demand-pill" type="button" data-dcat="comfort">Confort & Feux (4)</button>
-          <button class="demand-pill" type="button" data-dcat="diag">Moteur, CT & AdBlue (4)</button>
-          <button class="demand-pill" type="button" data-dcat="safe">Backup & Wi-Fi (2)</button>
-        </div>
-        <div class="demand-grid" id="demandGrid">
-          <article class="demand-card top-hit" data-dcat="media">
-            <div class="demand-head"><span class="demand-rank">#01</span><span class="demand-tag">Top #1</span></div>
-            <h3>Activer CarPlay et Android Auto</h3>
-            <p>Activez Apple CarPlay et Android Auto sur les écrans NAC et RCC compatibles en quelques minutes.</p>
-          </article>
-          <article class="demand-card top-hit" data-dcat="media">
-            <div class="demand-head"><span class="demand-rank">#02</span><span class="demand-tag">Top #2</span></div>
-            <h3>Appairer au VIN un écran d'occasion</h3>
-            <p>Écrit votre VIN et télécode un écran d'occasion (NAC, RCC A1→A2 ou passage SMEG→NAC) sans passer au garage <i>(hors fichiers .cal et faisceau)</i>.</p>
-          </article>
-          <article class="demand-card top-hit" data-dcat="media">
-            <div class="demand-head"><span class="demand-rank">#03</span><span class="demand-tag">Top #3</span></div>
-            <h3>Supprimer le bip d'un autoradio RD4 / RD45</h3>
-            <p>Écrivez votre VIN dans un autoradio RD4 ou RD45 d'occasion pour couper le bip antivol immédiatement.</p>
-          </article>
-          <article class="demand-card" data-dcat="diag">
-            <div class="demand-head"><span class="demand-rank">#04</span><span class="demand-tag">Moteur</span></div>
-            <h3>Désactiver le Start&amp;Stop</h3>
-            <p>Désactivation réversible du Start&amp;Stop sur les moteurs diesel compatibles.</p>
-          </article>
-          <article class="demand-card" data-dcat="comfort">
-            <div class="demand-head"><span class="demand-rank">#05</span><span class="demand-tag">Confort</span></div>
-            <h3>Rétroviseurs rabattables &amp; marche arrière</h3>
-            <p>Configurez le rabattement au verrouillage (et l'indexation en marche arrière si rétros à mémoire) sur BSI2010 / IVI <i>(Mode Expert)</i>.</p>
-          </article>
-          <article class="demand-card" data-dcat="comfort">
-            <div class="demand-head"><span class="demand-rank">#06</span><span class="demand-tag">Feux</span></div>
-            <h3>Feux d'angle, d'accueil et diurnes</h3>
-            <p>Configurez l'éclairage statique d'intersection (cornering), les feux d'accueil et les options DRL sur AEE2010 / BSI2010 <i>(Mode Expert)</i>.</p>
-          </article>
-          <article class="demand-card" data-dcat="comfort">
-            <div class="demand-head"><span class="demand-rank">#07</span><span class="demand-tag">Confort</span></div>
-            <h3>Verrouillage automatique en roulant</h3>
-            <p>Activez la fermeture automatique des portes dès le départ sur BSI2010 / IVI <i>(Mode Expert)</i>.</p>
-          </article>
-          <article class="demand-card" data-dcat="diag">
-            <div class="demand-head"><span class="demand-rank">#08</span><span class="demand-tag">CT / DTC</span></div>
-            <h3>Lire et effacer les défauts (53 calculateurs)</h3>
-            <p>Scan rapide et accès aux 53 calculateurs du catalogue avec bilan avant contrôle technique (réparer d'abord, effacer ensuite).</p>
-          </article>
-          <article class="demand-card" data-dcat="diag">
-            <div class="demand-head"><span class="demand-rank">#09</span><span class="demand-tag">AdBlue / Éco</span></div>
-            <h3>Reset AdBlue après réparation &amp; Mode Éco</h3>
-            <p>Réinitialise le cycle SCR/AdBlue après réparation, et permet de quitter temporairement le Mode Éco (BSI2010) pendant le diagnostic.</p>
-          </article>
-          <article class="demand-card" data-dcat="diag">
-            <div class="demand-head"><span class="demand-rank">#10</span><span class="demand-tag">Batterie</span></div>
-            <h3>Enregistrer une batterie neuve</h3>
-            <p>Déclarez le remplacement de la batterie 12 V pour optimiser la gestion de charge.</p>
-          </article>
-          <article class="demand-card" data-dcat="media">
-            <div class="demand-head"><span class="demand-rank">#11</span><span class="demand-tag">Écran NAC</span></div>
-            <h3>Personnaliser l'écran NAC</h3>
-            <p>Changez le thème graphique, activez la caméra de recul / Visiopark et les ports USB1/USB2 + fonction Wi-Fi du NAC <i>(Mode Expert)</i>.</p>
-          </article>
-          <article class="demand-card" data-dcat="media">
-            <div class="demand-head"><span class="demand-rank">#12</span><span class="demand-tag">Combiné</span></div>
-            <h3>Thèmes et indicateurs du tableau de bord</h3>
-            <p>Personnalisez les thèmes et affichages du combiné d'instruments CIROCCO et compatibles <i>(Mode Expert)</i>.</p>
-          </article>
-          <article class="demand-card" data-dcat="comfort">
-            <div class="demand-head"><span class="demand-rank">#13</span><span class="demand-tag">Châssis</span></div>
-            <h3>Hayon, direction assistée et stationnement</h3>
-            <p>Réglez les options du hayon motorisé, de la direction assistée et de l'aide au stationnement <i>(Mode Expert)</i>.</p>
-          </article>
-          <article class="demand-card" data-dcat="safe">
-            <div class="demand-head"><span class="demand-rank">#14</span><span class="demand-tag">Sécurité</span></div>
-            <h3>Sauvegarde automatique avant écriture</h3>
-            <p>Avant chaque écriture, la configuration d'origine est sauvegardée automatiquement pour pouvoir revenir en arrière.</p>
-          </article>
-          <article class="demand-card" data-dcat="safe">
-            <div class="demand-head"><span class="demand-rank">#15</span><span class="demand-tag">Sans PC</span></div>
-            <h3>Tout depuis le smartphone, en Wi-Fi</h3>
-            <p>Sans PC, sans internet et sans abonnement : déjà monté et prêt à brancher.</p>
-          </article>
-        </div>
-        <div class="demand-cta-row">
-          <a href="/docs/LionCode_Folleto_Funciones.pdf" class="btn" target="_blank" rel="noopener">📄 Télécharger la fiche PDF (Top 15)</a>
-          <a href="#vin" class="btn">Vérifier mon VIN</a>
-        </div>
-      </section>
-
-      <!-- ==================== 02 · MOBILE APP MOCKUP ==================== -->
+      <!-- ==================== 03 · MODE D'EMPLOI ==================== -->
       <section id="app" class="card-sec">
-        <div class="sec-kicker">02 · Interface réelle sur smartphone</div>
-        <h2>Découvrez l'interface dans votre navigateur mobile</h2>
-        <p class="sec-lead">Aucune application à installer. Connectez-vous au Wi-Fi privé LionCode, ouvrez <code>http://192.168.4.1</code> et choisissez votre langue (FR / ES / EN / DE) :</p>
+        <div id="itv"></div>
+        <div class="sec-kicker">03 · Simple sur votre smartphone</div>
+        <h2>Branchez, connectez-vous au Wi-Fi : prêt en 1 minute</h2>
+        <p class="sec-lead">Aucune application à installer. Interface intégrée en 4 langues (FR / ES / EN / DE). Cliquez sur chaque étape :</p>
+
         <div class="app-showcase">
           <div class="phone-frame">
             <div class="phone-notch" aria-hidden="true"></div>
@@ -276,270 +376,158 @@
           </div>
           <div class="app-tabs" id="appTabs">
             <button class="app-tab active" type="button" data-img="../images/app/app_home_fr.webp" data-cap="Détection automatique du véhicule et batterie 12 V">
-            <span class="app-tab-num">1</span>
-            <div><b>Détection automatique du véhicule et batterie 12 V</b><span>Un clic lit votre VIN, identifie le modèle, l'architecture et les broches OBD (3/8 ou 6/14), détecte l'écran NAC/RCC/IVI et vérifie la tension batterie.</span></div>
-          </button>
-          <button class="app-tab" type="button" data-img="../images/app/app_maint_fr.webp" data-cap="Assistants guidés en 4 étapes (CarPlay, Caméra, AdBlue)">
-            <span class="app-tab-num">2</span>
-            <div><b>Assistants guidés en 4 étapes (CarPlay, Caméra, AdBlue)</b><span>Activez Apple CarPlay / Android Auto, caméra de recul, appairage écran ou autoradio RD4/RD45, batterie 12 V, reset SCR/AdBlue et Stop & Start sans manipuler d'hexadécimal.</span></div>
-          </button>
-          <button class="app-tab" type="button" data-img="../images/app/app_ecus_fr.webp" data-cap="53 calculateurs organisés">
-            <span class="app-tab-num">3</span>
-            <div><b>53 calculateurs organisés</b><span>BSI, Multimédia, Combiné CIROCCO, Direction, ADAS, ESP et calculateurs [LIN], avec sauvegarde automatique avant chaque écriture.</span></div>
-          </button>
+              <span class="app-tab-num">1</span>
+              <div><b>Détection automatique du véhicule</b><span>Un clic lit votre VIN, identifie le modèle, bascule automatiquement les broches OBD et vérifie la batterie 12 V.</span></div>
+            </button>
+            <button class="app-tab" type="button" data-img="../images/app/app_maint_fr.webp" data-cap="Assistants guidés en 4 étapes (CarPlay, Caméra, AdBlue)">
+              <span class="app-tab-num">2</span>
+              <div><b>Assistants guidés en 4 étapes</b><span>CarPlay / Android Auto, caméra de recul, appairage écran ou RD4/RD45, batterie, AdBlue et Start&amp;Stop avec sauvegarde auto.</span></div>
+            </button>
+            <button class="app-tab" type="button" data-img="../images/app/app_ecus_fr.webp" data-cap="53 calculateurs organisés">
+              <span class="app-tab-num">3</span>
+              <div><b>53 calculateurs organisés</b><span>Carrosserie, Multimédia, Combiné, Direction, Freins et ADAS classés clairement en français.</span></div>
+            </button>
           </div>
+        </div>
+
+        <div class="steps-compact">
+          <div class="step-box"><div class="step-num">1</div><b>Branchez sur OBD-II</b><span>Branchez LionCode sous le volant et mettez le contact (moteur éteint).</span></div>
+          <div class="step-box"><div class="step-num">2</div><b>Rejoignez son Wi-Fi</b><span>Connectez-vous à <code>LionCode-XXXX</code> (clé fournie sur la carte).</span></div>
+          <div class="step-box"><div class="step-num">3</div><b>Ouvrez le navigateur</b><span>Allez sur <code>http://192.168.4.1</code> et appuyez sur <b>Détecter véhicule</b>.</span></div>
+          <div class="step-box"><div class="step-num">4</div><b>Codez ou diagnostiquez</b><span>Suivez les assistants guidés avec sauvegarde automatique.</span></div>
+        </div>
+
+        <div class="warning-box" style="margin-bottom:0;">
+          <p><strong>Note importante pour le Contrôle Technique :</strong> Effacer les défauts réinitialise les moniteurs de préparation moteur vérifiés au CT. Effacez <strong>uniquement après réparation</strong> et roulez quelques jours avant le rendez-vous. <strong>LionCode ne doit pas être utilisé pour masquer une panne au CT.</strong></p>
         </div>
       </section>
 
-
-      <!-- ==================== 03 · COMPARISON ==================== -->
+      <!-- ==================== 04 · QUALITÉ ET COMPARATIF ==================== -->
       <section id="comparativa" class="card-sec">
-        <div class="sec-kicker">03 · Comparatif</div>
-        <h2>Pourquoi choisir LionCode face aux alternatives</h2>
-        <p class="sec-lead">Un ELM327 lit à peine le moteur et DiagBox impose un PC Windows. LionCode arrive déjà monté, autonome et en Wi-Fi sur mobile.</p>
+        <div id="hardware"></div>
+        <div class="sec-kicker">04 · Pourquoi LionCode</div>
+        <h2>Face au garage, à DiagBox ou à un ELM327 générique</h2>
+        <p class="sec-lead">Un dongle à 5 € ne lit que le moteur et DiagBox impose un PC Windows. LionCode arrive monté, protégé et fonctionne directement sur votre mobile.</p>
+
         <div class="table-wrap">
           <table class="cmp-table">
-            <thead><tr><th>Critère</th><th class="hl">LionCode</th><th>Concession / Garage</th><th>DiagBox</th><th>Apps ELM327</th></tr></thead>
+            <thead><tr><th>Caractéristique</th><th class="hl">LionCode</th><th>Garage / Concession</th><th>DiagBox</th><th>Apps ELM327</th></tr></thead>
             <tbody>
-              <tr><td><b>Coût et abonnements</b></td><td class="hl"><span class="c-yes">✓ Achat unique, 0 € / an</span></td><td><span class="c-no">✕ 60–150 € par passage</span></td><td><span class="c-mid">~ PC + sonde + installation</span></td><td><span class="c-no">✕ Abonnement / crédits</span></td></tr>
-            <tr><td><b>Utilisation sur mobile sans PC</b></td><td class="hl"><span class="c-yes">✓ Navigateur Wi-Fi (sans app)</span></td><td><span class="c-no">✕ Prise de rendez-vous</span></td><td><span class="c-no">✕ PC Windows + USB requis</span></td><td><span class="c-yes">✓ App mobile</span></td></tr>
-            <tr><td><b>Télécodage PSA + Seed-Key</b></td><td class="hl"><span class="c-yes">✓ Natif automatique (53 ECUs)</span></td><td><span class="c-mid">~ Bloqué par constructeur</span></td><td><span class="c-mid">~ Jetons en ligne requis</span></td><td><span class="c-no">✕ OBD générique uniquement</span></td></tr>
-            <tr><td><b>CarPlay, Caméra, Appairage NAC/RCC</b></td><td class="hl"><span class="c-yes">✓ Assistants guidés 4 étapes</span></td><td><span class="c-no">✕ Rarement activé en concession</span></td><td><span class="c-mid">~ Menus experts complexes</span></td><td><span class="c-no">✕ Non compatible</span></td></tr>
-            <tr><td><b>Broches OBD 3/8 ↔ 6/14</b></td><td class="hl"><span class="c-yes">✓ Relais automatique intégré</span></td><td><span class="c-yes">✓ Valise officielle</span></td><td><span class="c-yes">✓ Interface Full Chip</span></td><td><span class="c-no">✕ 6/14 seul (pas de BSI)</span></td></tr>
-            <tr><td><b>Sauvegarde & Open Source</b></td><td class="hl"><span class="c-yes">✓ GPLv3 + OTA Wi-Fi gratuit</span></td><td><span class="c-no">✕ Fermé</span></td><td><span class="c-no">✕ Fermé</span></td><td><span class="c-no">✕ Fermé</span></td></tr>
+              <tr><td><b>Coût et abonnements</b></td><td class="hl"><span class="c-yes">✓ Paiement unique, 0 €</span></td><td><span class="c-no">✕ 60–150 € / visite</span></td><td><span class="c-mid">~ PC + câble + install</span></td><td><span class="c-no">✕ Abo annuel / crédits</span></td></tr>
+              <tr><td><b>Sur mobile sans PC</b></td><td class="hl"><span class="c-yes">✓ Navigateur Wi-Fi</span></td><td><span class="c-no">✕ Rendez-vous requis</span></td><td><span class="c-no">✕ Windows + USB seul</span></td><td><span class="c-yes">✓ App mobile</span></td></tr>
+              <tr><td><b>CarPlay, caméra, appairage</b></td><td class="hl"><span class="c-yes">✓ Assistants 4 étapes</span></td><td><span class="c-no">✕ Rarement activé</span></td><td><span class="c-mid">~ Menus complexes</span></td><td><span class="c-no">✕ Incompatible</span></td></tr>
+              <tr><td><b>Télécodage PSA complet</b></td><td class="hl"><span class="c-yes">✓ 53 ECUs + bus auto</span></td><td><span class="c-mid">~ Limité usine</span></td><td><span class="c-mid">~ Jetons en ligne</span></td><td><span class="c-no">✕ Moteur OBD seul</span></td></tr>
+              <tr><td><b>Sauvegarde et open source</b></td><td class="hl"><span class="c-yes">✓ GPLv3 + OTA gratuit</span></td><td><span class="c-no">✕ Fermé</span></td><td><span class="c-no">✕ Fermé</span></td><td><span class="c-no">✕ Fermé</span></td></tr>
             </tbody>
           </table>
         </div>
-      </section>
 
-      <!-- ==================== 04 · HARDWARE V3 + 3D VIEWER ==================== -->
-      <section id="hardware" class="card-sec">
-        <div class="sec-kicker">04 · L'intérieur et vue 3D</div>
-        <h2>Contenu et vue 3D interactive du matériel</h2>
-        <p class="sec-lead">Électronique automobile conçue pour résister aux pics d'alternateur. Faites pivoter ou éclater le boîtier réel en 3D ci-dessous :</p>
-        <div class="hw-split">
-          <div class="hw-panel">
-            <h3>Inclus avec votre LionCode</h3>
+        <div class="quality-row">
+          <div class="quality-card">
+            <h3>De la vraie électronique automobile</h3>
             <ul class="check-ul">
-              <li><b>Boîtier LionCode</b> assemblé, testé sur banc CAN et prêt à brancher.</li>
-            <li><b>Serveur web intégré en 4 langues</b> (FR / ES / EN / DE) avec les 53 ECUs en mémoire Flash.</li>
-            <li><b>Guide client illustré (PDF, 22 pages)</b> avec photos des 5 écrans et plus de 80 modèles et versions.</li>
-            <li><b>Mises à jour firmware OTA Wi-Fi</b> gratuites sans ouvrir le boîtier.</li>
-            <li><b>Logiciel libre GNU GPLv3</b> sur GitHub : aucune dépendance cloud.</li>
+              <li><b>Commutation de bus OBD automatique :</b> relais interne qui bascule tout seul entre anciens et nouveaux modèles PSA sans câble supplémentaire.</li>
+              <li><b>Protection électrique automobile :</b> conçu pour encaisser les pics d’alternateur, inversions de polarité et décharges ESD.</li>
+              <li><b>Testé sur banc CAN et 100 % hors ligne :</b> aucune dépendance à un serveur cloud ou une application qui peut disparaître.</li>
             </ul>
-            <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:16px;">
-              <a class="btn primary sm" href="/docs/LionCode_Folleto_Funciones.pdf" target="_blank" rel="noopener">Fiche Top 15 (PDF)</a>
-              <a class="btn sm" href="/docs/LionCode_Guia_Cliente.pdf" target="_blank" rel="noopener">Guide complet (22 p.)</a>
-              <a class="btn sm" href="/3d/" target="_blank" rel="noopener">Ouvrir la vue 3D en plein écran →</a>
-            </div>
           </div>
-          <div class="hw-panel">
-            <h3>Pourquoi ce n'est pas un ELM327 à 5 €</h3>
-            <div class="spec-grid">
-              <div class="spec-item"><small>Transceiver CAN automobile</small><strong>NXP TJA1051T/3</strong><span>État récessif garanti au démarrage + protection ESD ±23 kV.</span></div>
-            <div class="spec-item"><small>Commutation OBD auto</small><strong>Relais DPDT Omron G6K</strong><span>Bascule broches 6/14 (NEA2020) et 3/8 (AEE2004/2010).</span></div>
-            <div class="spec-item"><small>Alimentation automobile</small><strong>Buck 4–60 V + TVS + PTC</strong><span>Régulateur LMR16006, TVS SMBJ24A, anti-inversion et fusible PTC.</span></div>
-            <div class="spec-item"><small>Processeur & Connectivité</small><strong>ESP32-C3 (4 Mo Flash)</strong><span>Wi-Fi AP privé, CAN TWAI natif, double partition OTA et USB-C.</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div id="viewer-3d-container" class="viewer-box">
-          <div id="viewer-poster" class="viewer-poster">
-            <svg width="64" height="64" viewBox="0 0 80 80" fill="none" aria-hidden="true">
-              <rect x="20" y="15" width="40" height="50" rx="4" stroke="var(--primary-2)" stroke-width="2" fill="var(--primary-soft)"/>
-              <circle cx="40" cy="40" r="6" stroke="var(--primary-light)" stroke-width="2"/>
-              <line x1="40" y1="20" x2="40" y2="34" stroke="var(--primary-light)" stroke-width="1.5"/>
-              <line x1="40" y1="46" x2="40" y2="62" stroke="var(--primary-light)" stroke-width="1.5"/>
-            </svg>
-            <div>Chargement de la vue 3D interactive...</div>
-          </div>
-          <iframe id="viewer-iframe" data-src="/3d/viewer.html" style="display:none;width:100%;height:100%;border:none;" allow="accelerometer; gyroscope" title="LionCode 3D Viewer"></iframe>
-          <div id="viewer-overlay" class="viewer-overlay">
+          <div class="card-3d-cta">
             <div>
-              <div style="font-size:2rem;margin-bottom:8px;">👆</div>
-              <div style="font-size:1.05rem;font-weight:700;">Touchez pour manipuler la 3D</div>
-              <div style="font-size:0.85rem;margin-top:4px;opacity:0.8;">(évite le défilement involontaire sur mobile)</div>
+              <div class="sec-kicker" style="margin-bottom:6px;">Vue interactive</div>
+              <h3>Voir LionCode de l’intérieur en 3D</h3>
+              <p>Faites pivoter, démontez le boîtier et explorez la carte électronique réelle en plein écran.</p>
+            </div>
+            <a class="btn primary sm" href="/3d/" target="_blank" rel="noopener">Ouvrir la vue 3D →</a>
+          </div>
+        </div>
+
+        <details class="tech-acc">
+          <summary>
+            <div class="drawer-sum-left">
+              <span>Fiche technique électronique (pour profils avancés)</span>
+              <small>Transceiver CAN, relais DPDT, protections d’alimentation et microcontrôleur.</small>
+            </div>
+            <span class="drawer-toggle-pill">Voir la fiche</span>
+          </summary>
+          <div class="drawer-body">
+            <div class="spec-grid" style="margin-top:0;">
+              <div class="spec-item"><small>Transceiver CAN automobile</small><strong>NXP TJA1051T/3</strong><span>État récessif garanti au démarrage + ESD ±23 kV (PESD1CAN).</span></div>
+              <div class="spec-item"><small>Commutation OBD auto</small><strong>Relais DPDT Omron G6K</strong><span>Bascule broches 6/14 (NEA2020) et 3/8 (AEE2004/2010) sans câble.</span></div>
+              <div class="spec-item"><small>Alimentation automobile</small><strong>Buck 4–60 V + TVS + PTC</strong><span>Régulateur LMR16006, TVS SMBJ24A, anti-inversion et fusible réarmable.</span></div>
+              <div class="spec-item"><small>Processeur &amp; Connectivité</small><strong>ESP32-C3 (4 Mo Flash)</strong><span>Wi-Fi AP privé, CAN TWAI natif, double partition OTA et USB-C.</span></div>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <!-- ==================== 05 · ZONE PRIX ET COMMANDE ==================== -->
+      <section id="precio" class="price-card">
+        <div class="price-grid">
+          <div class="price-left">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> Paiement unique · Sans abonnement</div>
+            <h2>Recevez votre LionCode prêt à brancher</h2>
+            <p class="price-sub">Avant tout paiement, nous vérifions avec vous le modèle exact et l’année de votre voiture pour confirmer qu’il fait bien ce que vous attendez.</p>
+
+            <div class="price-figure-box">
+              <span class="price-amount" data-lc-price>XX €</span>
+              <div class="price-meta">
+                <span class="price-badge-gold">Paiement unique · 0 € abo</span>
+                <small>Boîtier monté + firmware + OTA gratuit</small>
+              </div>
+            </div>
+
+            <p class="price-save">✓ Rentabilisé dès le premier passage au garage évité (60–150 €)</p>
+
+            <div class="price-cta-wrap">
+              <a href="https://t.me/lioncodepsa?text=Bonjour%2C%20j'ai%20un%20%5Bmod%C3%A8le%5D%20de%20%5Bann%C3%A9e%5D%20et%20je%20veux..." class="cta-button price-cta-btn" target="_blank" rel="noopener">✈️ Commander mon LionCode sur Telegram</a>
+              <a href="#vin" class="btn">Vérifier mon VIN avant</a>
+            </div>
+
+            <div class="order-steps-mini">
+              <span><b>1.</b> Envoyez modèle ou VIN</span>
+              <span><b>2.</b> Confirmation compatibilité</span>
+              <span><b>3.</b> Expédié prêt à l’emploi</span>
+            </div>
+          </div>
+
+          <div class="price-includes">
+            <h3>Ce qui est inclus</h3>
+            <ul class="check-ul">
+              <li><b>Boîtier LionCode</b> monté, testé sur banc CAN et prêt à brancher sur la prise OBD-II.</li>
+              <li><b>Interface web en 4 langues</b> (FR / ES / EN / DE) avec les 53 calculateurs et assistants guidés.</li>
+              <li><b>Mises à jour OTA par Wi-Fi</b> gratuites sans ouvrir le boîtier ni abonnement.</li>
+              <li><b>Guide client illustré (PDF, 22 pages)</b> avec photos des écrans, compatibilité et conseils CT.</li>
+              <li><b>Logiciel libre GNU GPLv3</b> sur GitHub : à vous pour toujours, 100 % hors ligne.</li>
+            </ul>
+            <div class="price-docs">
+              <a class="btn sm" href="/docs/LionCode_Guia_Cliente.pdf" target="_blank" rel="noopener">📄 Guide client (22 p.)</a>
+              <a class="btn sm" href="/docs/LionCode_Folleto_Funciones.pdf" target="_blank" rel="noopener">📄 Brochure Top 15 (PDF)</a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ==================== 05 · VIN CHECKER ==================== -->
-      <section id="vin" class="card-sec">
-        <div class="sec-kicker">05 · Vérification instantanée</div>
-        <h2>Vérifiez votre véhicule avec son numéro VIN</h2>
-        <p class="sec-lead">Saisissez les 17 caractères de votre carte grise ou pare-brise pour connaître l'architecture, les broches OBD et le niveau de prise en charge.</p>
-        <div class="vin-row">
-          <input id="vinInput" type="text" maxlength="17" placeholder="Saisissez les 17 caractères du VIN (ex. VF3MJAHXVHS123456)" />
-          <button id="btnCheckVin" class="btn primary" type="button">Vérifier le VIN</button>
-        </div>
-        <div class="vin-samples">
-          <span class="muted" style="font-size:12px;">Tester un exemple :</span>
-          <button class="vin-sample" type="button" data-vin="VF3MJAHXVHS123456">Peugeot 3008 II (AEE2010)</button>
-          <button class="vin-sample" type="button" data-vin="VR3FPHNSXNY123456">Peugeot 308 III (NEA2020)</button>
-          <button class="vin-sample" type="button" data-vin="VF3WC9HXC8T123456">Peugeot 207 (AEE2004)</button>
-          <button class="vin-sample" type="button" data-vin="VR7EFYHZRLJ123456">Citroën Berlingo K9</button>
-        </div>
-        <div id="vinResult" class="vin-result"></div>
-      </section>
-
-      <!-- ==================== 06 · 5 SCREENS GUIDE ==================== -->
-      <section id="pantallas" class="card-sec">
-        <div class="sec-kicker">06 · Guide visuel des écrans</div>
-        <h2>Quel écran ou autoradio équipe votre voiture ?</h2>
-        <p class="sec-lead">Pour <b>CarPlay, Android Auto ou l'appairage écran</b>, tout dépend du système multimédia installé. Cliquez sur une photo pour l'agrandir :</p>
-        <div class="radio-grid">
-          <article class="radio-card">
-          <div class="radio-img-wrap" data-zoom="../images/radios/radioR4R5.jpeg" data-zcap="RD4 / RD45 (autoradio classique à boutons)">
-            <img src="../images/radios/radioR4R5.jpeg" alt="RD4 / RD45 (autoradio classique à boutons)" loading="lazy" />
-            <span class="radio-tag badge b-part">Autoradio / VIN / AUX</span>
-            <span class="radio-zoom">🔍 Agrandir</span>
-          </div>
-          <div class="radio-body">
-            <h3>RD4 / RD45 (autoradio classique à boutons)</h3>
-            <p><b>Ce que vous pouvez faire :</b> appairer un autoradio d'occasion avec votre VIN (supprime le bip antivol) et activer AUX / Bluetooth / USB sur RD45.</p>
-            <small>Modèles ~2005–2016 (207, 308 I, C4 I, 301…). Pas d'écran tactile ni CarPlay.</small>
-          </div>
-        </article>
-        <article class="radio-card">
-          <div class="radio-img-wrap" data-zoom="../images/radios/radioSMEG.jpeg" data-zcap="SMEG / SMEG+ (tactile 1re génération)">
-            <img src="../images/radios/radioSMEG.jpeg" alt="SMEG / SMEG+ (tactile 1re génération)" loading="lazy" />
-            <span class="radio-tag badge b-no">Non supporté pour CarPlay</span>
-            <span class="radio-zoom">🔍 Agrandir</span>
-          </div>
-          <div class="radio-body">
-            <h3>SMEG / SMEG+ (tactile 1re génération)</h3>
-            <p><b>Important :</b> LionCode ne prend <b>pas</b> en charge les écrans SMEG/SMEG+ (ni CarPlay ni appairage), mais le diagnostic BSI/moteur reste disponible.</p>
-            <small>Fréquent sur 208 I, 308 II et C4 Picasso II (~2012–2016, écran résistif ~7").</small>
-          </div>
-        </article>
-        <article class="radio-card">
-          <div class="radio-img-wrap" data-zoom="../images/radios/radioRCC.jpeg" data-zcap="RCC (tactile sans GPS intégré)">
-            <img src="../images/radios/radioRCC.jpeg" alt="RCC (tactile sans GPS intégré)" loading="lazy" />
-            <span class="radio-tag badge b-full">✓ Compatible · CarPlay / Caméra</span>
-            <span class="radio-zoom">🔍 Agrandir</span>
-          </div>
-          <div class="radio-body">
-            <h3>RCC (tactile sans GPS intégré)</h3>
-            <p><b>Ce que vous pouvez faire :</b> activer Apple CarPlay et Android Auto, caméra de recul et appairer l'écran avec votre VIN via l'assistant guidé.</p>
-            <small>À partir de ~2017 sur finitions sans navigation TomTom (7 ou 8 pouces).</small>
-          </div>
-        </article>
-        <article class="radio-card">
-          <div class="radio-img-wrap" data-zoom="../images/radios/radioNAC.jpeg" data-zcap="NAC (tactile avec GPS TomTom)">
-            <img src="../images/radios/radioNAC.jpeg" alt="NAC (tactile avec GPS TomTom)" loading="lazy" />
-            <span class="radio-tag badge b-full">✓ Compatible · CarPlay / 360°</span>
-            <span class="radio-zoom">🔍 Agrandir</span>
-          </div>
-          <div class="radio-body">
-            <h3>NAC (tactile avec GPS TomTom)</h3>
-            <p><b>Ce que vous pouvez faire :</b> activer CarPlay / Android Auto, caméra de recul ou Visiopark 360°, appairer le VIN et personnaliser les thèmes.</p>
-            <small>Depuis ~2017 sur 208, 308 II, 3008 II, 508 II, C5 Aircross, DS 7, Corsa F, K0/K9…</small>
-          </div>
-        </article>
-        <article class="radio-card">
-          <div class="radio-img-wrap" data-zoom="../images/radios/radioIVI.jpeg" data-zcap="IVI (i-Connect nouvelle génération)">
-            <img src="../images/radios/radioIVI.jpeg" alt="IVI (i-Connect nouvelle génération)" loading="lazy" />
-            <span class="radio-tag badge b-nea">✓ NEA2020 · Soumis au SGW</span>
-            <span class="radio-zoom">🔍 Agrandir</span>
-          </div>
-          <div class="radio-body">
-            <h3>IVI (i-Connect nouvelle génération)</h3>
-            <p><b>Ce que vous pouvez faire :</b> activer CarPlay / Android Auto (USB & Wi-Fi), caméra et VIN, uniquement si la passerelle de sécurité (SGW) n'est pas active sur le véhicule.</p>
-            <small>Depuis ~2021 (308 III, 408, C5 X, DS 4 II, Astra L et restylages 2023/2024+).</small>
-          </div>
-        </article>
-        </div>
-        <div class="section-cta">
-          <a href="https://t.me/lioncodepsa?text=Bonjour%2C%20j'ai%20un%20%5Bmod%C3%A8le%5D%20de%20%5Bann%C3%A9e%5D%20et%20je%20veux..." class="cta-button" target="_blank" rel="noopener">Commandez par Telegram</a>
-        </div>
-      </section>
-
-      <!-- ==================== 07 · 38 VEHICLES CATALOG ==================== -->
-      <section id="vehiculos" class="card-sec">
-        <div class="sec-kicker">07 · Catalogue interactif</div>
-        <h2>38 fiches avec photo réelle couvrant plus de 80 modèles et versions</h2>
-        <div class="filters">
-          <input id="searchInput" class="search-box" type="text" placeholder="Rechercher par marque, modèle, année, code ou fonction (ex. 3008, Berlingo, Corsa, AdBlue, caméra, RD45, EV)..." />
-          <div class="pill-row" id="brandPills">
-            <span class="pill-label">Marque :</span>
-            <button class="pill active" type="button" data-brand="ALL">Toutes (38)</button>
-            <button class="pill" type="button" data-brand="Peugeot">Peugeot</button>
-            <button class="pill" type="button" data-brand="Citroën">Citroën</button>
-            <button class="pill" type="button" data-brand="DS">DS Automobiles</button>
-            <button class="pill" type="button" data-brand="Opel">Opel / Vauxhall</button>
-            <button class="pill" type="button" data-brand="Toyota">Toyota</button>
-            <button class="pill" type="button" data-brand="Fiat">Fiat</button>
-          </div>
-          <div class="pill-row" id="featPills">
-            <span class="pill-label">Filtre rapide :</span>
-            <button class="pill active" type="button" data-feat="ALL">Tous</button>
-            <button class="pill" type="button" data-feat="FULL">Support Complet</button>
-            <button class="pill" type="button" data-feat="PARTIAL">AEE2004 (Partiel)</button>
-            <button class="pill" type="button" data-feat="NEA">NEA2020 (2021+)</button>
-            <button class="pill" type="button" data-feat="EV">Électriques / PHEV</button>
-            <button class="pill" type="button" data-feat="RADIO">Radio RD4 / RD45</button>
-          </div>
-        </div>
-        <div class="stats-bar">
-          <span id="countInfo"></span>
-          <span>Les options (caméra 360°, hayon, HUD, ADAS) s'appliquent si le matériel est installé sur le véhicule.</span>
-        </div>
-        <div id="vehicleGrid" class="vehicle-grid"></div>
-        <div id="showMoreWrap" class="show-more-wrap" style="display:none;">
-          <button id="btnShowMore" class="btn primary" type="button"></button>
-        </div>
-      </section>
-
-      <!-- ==================== 08 · HOW IT WORKS & ITV ==================== -->
-      <section id="itv" class="card-sec">
-        <div class="sec-kicker">08 · Prise en main & Contrôle technique</div>
-        <h2>Comment ça fonctionne en 4 étapes & préparer le CT</h2>
-        <p class="sec-lead">Opérationnel en moins d'une minute depuis votre téléphone. Avant le contrôle technique : lisez, réparez, puis effacez.</p>
-        <div class="steps-4">
-          <div class="step-box"><div class="step-num">1</div><b>Branchez sur la prise OBD-II</b><span>Insérez LionCode sous le volant et mettez le contact (moteur éteint).</span></div>
-        <div class="step-box"><div class="step-num">2</div><b>Connectez-vous au Wi-Fi</b><span>Rejoignez le réseau privé <code>LionCode-XXXX</code> sur votre mobile ou PC (mot de passe fourni avec le boîtier).</span></div>
-        <div class="step-box"><div class="step-num">3</div><b>Ouvrez le navigateur</b><span>Allez sur <code>http://192.168.4.1</code> et appuyez sur <b>Détecter le véhicule</b> (VIN, bus OBD, écran et batterie 12 V).</span></div>
-        <div class="step-box"><div class="step-num">4</div><b>Diagnostiquez ou codez</b><span>Lancez le scan rapide, suivez un assistant guidé ou ouvrez l'un des 53 calculateurs.</span></div>
-        </div>
-        <div class="warning-box">
-          <p><strong>Important pour le contrôle technique (CT) :</strong> Effacer les défauts réinitialise aussi les moniteurs de préparation moteur, vérifiés au CT. Effacez <strong>uniquement après réparation</strong> et roulez quelques jours avant le rendez-vous. <strong>LionCode ne doit pas être utilisé pour masquer une panne.</strong></p>
-        </div>
-      </section>
-
-      <!-- ==================== PDF BANNER ==================== -->
-      <div class="guide-banner">
-        <div>
-          <h3>Téléchargez le Guide Client complet (PDF, 22 pages)</h3>
-          <p>Retrouvez les photos des 5 écrans, les plus de 80 modèles et versions compatibles en détail et les bonnes pratiques avant le CT (édition espagnole illustrée).</p>
-        </div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn primary" href="/docs/LionCode_Guia_Cliente.pdf" target="_blank" rel="noopener">📄 Télécharger le Guide PDF</a>
-          <a class="btn" href="https://t.me/lioncodepsa?text=Bonjour%2C%20j'ai%20un%20%5Bmod%C3%A8le%5D%20de%20%5Bann%C3%A9e%5D%20et%20je%20veux..." target="_blank" rel="noopener">Commandez par Telegram</a>
-        </div>
-      </div>
-
-      <!-- ==================== 09 · NO COMPAT & FAQ ==================== -->
+      <!-- ==================== 06 · TRANSPARENCE & FAQ ==================== -->
       <section id="faq" class="card-sec">
-        <div class="sec-kicker">09 · Transparence & FAQ</div>
-        <h2>Modèles NON compatibles et questions fréquentes</h2>
+        <div class="sec-kicker">05 · Transparence et questions fréquentes</div>
+        <h2>Modèles NON compatibles et FAQ</h2>
+        <p class="sec-lead">Nous préférons être clairs avant l’achat : ces modèles reposent sur des plateformes externes non compatibles avec LionCode.</p>
         <ul class="no-list" style="margin-bottom:18px;">
-          <li><b>Peugeot 107 / 108 · Citroën C1</b> — Plateforme Toyota B0 (hors PSA).</li>
-        <li><b>Peugeot 4007 / 4008 I · Citroën C-Crosser / C4 Aircross I</b> — Plateforme Mitsubishi.</li>
-        <li><b>Peugeot Boxer / Bipper · Citroën Jumper / Nemo</b> — Plateformes Fiat Sevel / Tofas.</li>
-        <li><b>Opel d'avant PSA</b> — Corsa E, Astra K, Insignia, Mokka A (plateforme GM).</li>
-        <li><b>Toyota et Fiat hors K0/K9</b> — Yaris, Corolla, RAV4, Ducato, 500, Panda, Tipo, Doblò I/II.</li>
-        <li><b>Anciennes PSA d'avant ~2004</b> — Architecture VAN-BUS (206, 307 VAN, Xsara, C5 I).</li>
+          <li><b>Peugeot 107 / 108 · Citroën C1</b> — Plateforme Toyota B0 (non PSA).</li>
+          <li><b>Peugeot 4007 / 4008 I · Citroën C-Crosser / C4 Aircross I</b> — Plateforme Mitsubishi.</li>
+          <li><b>Peugeot Boxer / Bipper · Citroën Jumper / Nemo</b> — Plateformes Fiat Sevel / Tofas.</li>
+          <li><b>Opel antérieures à PSA</b> — Corsa E, Astra K, Insignia, Mokka A (plateforme GM).</li>
+          <li><b>Toyota et Fiat hors K0/K9</b> — Yaris, Corolla, RAV4, Ducato, 500, Panda, Tipo, Doblò I/II.</li>
+          <li><b>PSA anciens avant ~2004</b> — Architecture VAN-BUS (206, 307 VAN, Xsara, C5 I).</li>
         </ul>
         <div class="faq-list">
-          <details class="faq-acc"><summary>Mon modèle n'est pas listé : est-il compatible ?</summary><p>Envoyez-nous votre VIN à 17 caractères sur Telegram ou utilisez le vérificateur VIN ci-dessus pour une confirmation immédiate.</p></details>
-        <details class="faq-acc"><summary>Puis-je activer CarPlay sur un écran SMEG ou SMEG+ ?</summary><p>Non. Les écrans SMEG/SMEG+ ne sont pas pris en charge. Il faut un écran NAC, RCC ou IVI.</p></details>
-        <details class="faq-acc"><summary>Puis-je revenir en arrière en cas d'erreur ?</summary><p>Oui. Avant chaque écriture, LionCode sauvegarde automatiquement la configuration d'origine, que vous pouvez restaurer à tout moment.</p></details>
-        <details class="faq-acc"><summary>Qu'en est-il des véhicules récents avec Secure Gateway (SGW) ?</summary><p>Si votre véhicule a la passerelle de sécurité (SGW) active, LionCode peut lire les défauts et les données, mais <b>ne peut pas écrire de modifications</b> : CarPlay, caméra, appairage d'écran et tout autre codage sont bloqués. LionCode ne contourne pas cette protection. C'est courant à partir de 2021 (NEA2020) et sur les restylages 2023–2024 : si votre véhicule date de ces années, contactez-nous avant d'acheter.</p></details>
-        <details class="faq-acc"><summary>Ai-je besoin d'un PC Windows ou d'installer une app ?</summary><p>Non. LionCode crée son propre Wi-Fi (<code>LionCode-XXXX</code>) et s'utilise directement dans le navigateur de tout mobile (iOS/Android), tablette ou ordinateur.</p></details>
-        <details class="faq-acc"><summary>Puis-je brancher l'USB-C quand le boîtier est sur la prise OBD ?</summary><p><b>Jamais.</b> L'USB-C sert uniquement à la programmation sur bureau hors véhicule. Débranchez toujours LionCode de la voiture avant de connecter un câble USB-C.</p></details>
-        <details class="faq-acc"><summary>Le firmware est-il open source ?</summary><p>Oui, sous licence GNU GPLv3. Consultez <a href='/credits/'>Open Source / Crédits</a> et notre dépôt GitHub.</p></details>
+          <details class="faq-acc"><summary>Qu’en est-il des véhicules récents avec Secure Gateway (SGW) ?</summary><p>Si la passerelle de sécurité (SGW) est active, LionCode peut lire les défauts et données, mais <b>ne peut pas écrire de modifications</b> : CarPlay, caméra, appairage et codage restent bloqués. LionCode ne contourne pas cette protection. Fréquent à partir de 2021 et sur les restylages 2023–2024 : demandez-nous avec votre VIN avant d’acheter.</p></details>
+          <details class="faq-acc"><summary>Puis-je activer CarPlay sur un écran SMEG ou SMEG+ ?</summary><p>Non. LionCode ne prend pas en charge les SMEG/SMEG+. Pour CarPlay et l’appairage d’écran il faut un système NAC, RCC ou IVI.</p></details>
+          <details class="faq-acc"><summary>Puis-je annuler une modification en cas d’erreur ?</summary><p>Oui. Avant chaque écriture LionCode sauvegarde automatiquement la configuration d’origine pour la restaurer quand vous voulez.</p></details>
+          <details class="faq-acc"><summary>Mon véhicule n’apparaît pas dans la liste ?</summary><p>Testez votre VIN à 17 caractères dans le vérificateur ci-dessus ou envoyez-le sur Telegram : nous vous confirmons avant commande.</p></details>
+          <details class="faq-acc"><summary>Faut-il un PC Windows ou installer une application ?</summary><p>Non. LionCode crée son propre réseau Wi-Fi (<code>LionCode-XXXX</code>) et fonctionne dans le navigateur de tout smartphone (iOS/Android), tablette, Mac, Windows ou Linux.</p></details>
+          <details class="faq-acc"><summary>Puis-je brancher le port USB-C pendant qu’il est connecté à la voiture ?</summary><p><b>Jamais.</b> Le port USB-C sert uniquement à programmer sur bureau hors véhicule. Débranchez toujours LionCode de la prise OBD avant de brancher un câble USB-C.</p></details>
+          <details class="faq-acc"><summary>Le firmware est-il open source ?</summary><p>Oui, sous licence GNU GPLv3. Consultez licences, crédits et code source sur <a href="/credits/">Open Source / Crédits</a> et sur GitHub.</p></details>
         </div>
       </section>
     </div>
@@ -555,13 +543,13 @@
         <div class="footer-section">
           <h4>Contact</h4>
           <div class="contact-links">
-            <a href="https://t.me/lioncodepsa" target="_blank" rel="noopener">Telegram: @lioncodepsa</a>
-            <a href="https://www.tiktok.com/@lioncodepsa" target="_blank" rel="noopener">TikTok: @lioncodepsa</a>
-            <a href="mailto:lioncodepsa@proton.me">Email: lioncodepsa@proton.me</a>
+            <a href="https://t.me/lioncodepsa" target="_blank" rel="noopener">Telegram : @lioncodepsa</a>
+            <a href="https://www.tiktok.com/@lioncodepsa" target="_blank" rel="noopener">TikTok : @lioncodepsa</a>
+            <a href="mailto:lioncodepsa@proton.me">Email : lioncodepsa@proton.me</a>
           </div>
         </div>
         <div class="footer-section">
-          <h4>Plus d'infos</h4>
+          <h4>Plus d’infos</h4>
           <div class="contact-links">
             <a href="/credits/">Open Source / Crédits</a>
             <a href="/docs/LionCode_Guia_Cliente.pdf" target="_blank" rel="noopener">Guide de compatibilité (PDF)</a>
@@ -578,9 +566,9 @@
   </footer>
 
   <div class="telegram-sticky">
-    <a href="https://t.me/lioncodepsa?text=Bonjour%2C%20j'ai%20un%20%5Bmod%C3%A8le%5D%20de%20%5Bann%C3%A9e%5D%20et%20je%20veux..." class="telegram-sticky-button" target="_blank" rel="noopener">
-      <span>✈️</span>
-      <span>Commander sur Telegram</span>
+    <a href="#precio" class="telegram-sticky-button">
+      <span>🏷️</span>
+      <span>Voir le prix · <span data-lc-price>XX €</span></span>
     </a>
   </div>
 
