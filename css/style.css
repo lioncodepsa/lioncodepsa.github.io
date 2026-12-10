@@ -770,7 +770,9 @@ table.cmp-table th.hl { color: var(--primary-light); font-size: 13.5px; }
   font-weight: 800;
   padding: 4px 10px;
   border-radius: 999px;
+  background: rgba(8, 13, 23, 0.88);
   backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(2, 5, 12, 0.45);
 }
 .radio-zoom {
   position: absolute;
