@@ -1,6 +1,6 @@
 # Créditos de fotografías de vehículos (Wikimedia Commons)
 
-Las 38 fotografías de vehículos proceden de Wikimedia Commons bajo licencias libres. LionCode las ha **recortado y redimensionado**; no se han hecho otros cambios. Las obras derivadas de fotos CC BY-SA se distribuyen bajo la misma licencia.
+Las 38 fotografías de vehículos proceden de Wikimedia Commons bajo licencias libres. LionCode las ha **recortado y redimensionado**; no se han hecho otros cambios. Las obras derivadas de fotos CC BY-SA se distribuyen bajo la misma licencia. Las fotos de `citroen_c4_i.webp` (Rudolf Stricker) y `ds_3_i.webp` (M 93) se publican bajo la plantilla [Wikimedia Attribution](https://commons.wikimedia.org/wiki/Template:Attribution) (uso libre para cualquier fin citando al autor).
 
 | Archivo | Original en Wikimedia Commons | Autor | Licencia |
 | :--- | :--- | :--- | :--- |
@@ -15,7 +15,7 @@ Las 38 fotografías de vehículos proceden de Wikimedia Commons bajo licencias l
 | `peugeot_508_ii.webp` | [2019 Peugeot 508 GT-Line BlueHDi 1.5 (130 PS) Front (1).jpg](https://commons.wikimedia.org/wiki/File:2019_Peugeot_508_GT-Line_BlueHDi_1.5_%28130_PS%29_Front_%281%29.jpg) | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `peugeot_rifter.webp` | [2018 Peugeot Rifter Allure BlueHDi 1.6 Front.jpg](https://commons.wikimedia.org/wiki/File:2018_Peugeot_Rifter_Allure_BlueHDi_1.6_Front.jpg) | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `peugeot_traveller.webp` | [2019 Peugeot Traveller Business BlueHDi 2.0 Front.jpg](https://commons.wikimedia.org/wiki/File:2019_Peugeot_Traveller_Business_BlueHDi_2.0_Front.jpg) | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| `citroen_c4_i.webp` | [Citroen C4 front 20081201.jpg](https://commons.wikimedia.org/wiki/File:Citroen_C4_front_20081201.jpg) | Rudolf Stricker | Attribution |
+| `citroen_c4_i.webp` | [Citroen C4 front 20081201.jpg](https://commons.wikimedia.org/wiki/File:Citroen_C4_front_20081201.jpg) | Rudolf Stricker | [Wikimedia Attribution](https://commons.wikimedia.org/wiki/Template:Attribution) (uso libre con atribución) |
 | `citroen_c3_iii.webp` | [2018 Citroen C3 Flair PureTech - 1200cc 1.2 (110PS) Petrol - Red - 05-2024, Front.jpg](https://commons.wikimedia.org/wiki/File:2018_Citroen_C3_Flair_PureTech_-_1200cc_1.2_%28110PS%29_Petrol_-_Red_-_05-2024%2C_Front.jpg) | Harvey Bold | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | `citroen_c_elysee.webp` | [2016 Dongfeng-Citroën C-Elysée, front 8.5.18.jpg](https://commons.wikimedia.org/wiki/File:2016_Dongfeng-Citro%C3%ABn_C-Elys%C3%A9e%2C_front_8.5.18.jpg) | Kevauto | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `citroen_c4_ii.webp` | [Citroën-C4 Mk2 Front-view.JPG](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn-C4_Mk2_Front-view.JPG) | Luc106 | Public domain |
@@ -26,7 +26,7 @@ Las 38 fotografías de vehículos proceden de Wikimedia Commons bajo licencias l
 | `citroen_c5_x.webp` | [Citroën C5 X PureTech 130 (2022) (53048823247).jpg](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C5_X_PureTech_130_%282022%29_%2853048823247%29.jpg) | Charles from Port Chester, New York | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | `citroen_berlingo_iii.webp` | [2021 Citroen Berlingo Multispace Feel PureTech - 1200cc 1.2 (130PS) Petrol - Silver - 11-2024, Front.jpg](https://commons.wikimedia.org/wiki/File:2021_Citroen_Berlingo_Multispace_Feel_PureTech_-_1200cc_1.2_%28130PS%29_Petrol_-_Silver_-_11-2024%2C_Front.jpg) | Harvey Bold | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | `citroen_spacetourer.webp` | [2024 Citroen SpaceTourer Business Lounge BlueHDi - 1997cc 2.0 (180PS) Diesel - Perla Nera Black - 02-2024, Front.jpg](https://commons.wikimedia.org/wiki/File:2024_Citroen_SpaceTourer_Business_Lounge_BlueHDi_-_1997cc_2.0_%28180PS%29_Diesel_-_Perla_Nera_Black_-_02-2024%2C_Front.jpg) | Harvey Bold | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
-| `ds_3_i.webp` | [Citroën DS3 front 20100410.jpg](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_DS3_front_20100410.jpg) | M 93 | Attribution |
+| `ds_3_i.webp` | [Citroën DS3 front 20100410.jpg](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_DS3_front_20100410.jpg) | M 93 | [Wikimedia Attribution](https://commons.wikimedia.org/wiki/Template:Attribution) (uso libre con atribución) |
 | `ds_3_crossback.webp` | [DS 3 Crossback E-Tense IMG 9617.jpg](https://commons.wikimedia.org/wiki/File:DS_3_Crossback_E-Tense_IMG_9617.jpg) | Alexander-93 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `ds_5.webp` | [2011 DS 5 (front).jpg](https://commons.wikimedia.org/wiki/File:2011_DS_5_%28front%29.jpg) | User3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `ds_4_ii.webp` | [DS 4 E-Tense 1X7A0155.jpg](https://commons.wikimedia.org/wiki/File:DS_4_E-Tense_1X7A0155.jpg) | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |

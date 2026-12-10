@@ -4,8 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LionCode — Visor 3D despiezable</title>
+<meta name="theme-color" content="#080d17" />
 <style>
-  :root { --bg:#080d17; --panel:#0f1726; --line:rgba(148,163,184,0.17); --text:#f3f6fb; --muted:#8c9db8; --acc:#009fe3; --acc-soft:rgba(0,159,227,0.16); --acc-light:#7dd3fc; }
+  :root {
+    --bg:#080d17; --panel:#0f1726; --line:rgba(148,163,184,0.17); --text:#f3f6fb; --muted:#8c9db8;
+    --acc:#009fe3; --acc-2:#0044a3; --acc-ink:#ffffff; --acc-soft:rgba(0,159,227,0.16); --acc-light:#7dd3fc;
+  }
   * { box-sizing:border-box; }
   html,body { margin:0; height:100%; background:var(--bg); color:var(--text); font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; overflow:hidden; }
   #view { position:fixed; inset:0; }
@@ -78,7 +82,7 @@ const renderer = new THREE.WebGLRenderer({ antialias:true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 container.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x0f1115);
+scene.background = new THREE.Color(0x080d17);
 const camera = new THREE.PerspectiveCamera(38, 1, 1, 2000);
 scene.add(new THREE.HemisphereLight(0xffffff, 0x334055, 0.85));
 const sun = new THREE.DirectionalLight(0xffffff, 0.9); sun.position.set(80, 160, 90); scene.add(sun);

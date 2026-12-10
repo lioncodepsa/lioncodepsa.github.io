@@ -14,7 +14,7 @@ Sitio estático oficial de **LionCode** (`https://lioncodepsa.github.io/`), el d
 | **Alemán** | `/de/` | `de/index.html` |
 | **Visor 3D del hardware v3** | `/3d/` | `3d/index.html` |
 | **Licencia GPLv3 y Créditos** | `/credits/` | `credits/index.html` |
-| **Guía del Cliente (PDF)** | `/docs/LionCode_Guia_Cliente.pdf` | `docs/LionCode_Guia_Cliente.pdf` |
+| **Guía del Cliente (PDF, ES/FR/EN/DE)** | `/docs/LionCode_Guia_Cliente.pdf` | `docs/LionCode_Guia_Cliente.pdf` (+ `_FR`, `_EN`, `_DE`) |
 
 Cada idioma cuenta con textos redactados de forma natural y coherente (sin traducciones literales).
 
@@ -45,8 +45,8 @@ lioncodepsa.github.io/
 ├── css/style.css               # Hoja de estilos principal
 ├── js/site.js                  # Comprobador VIN, filtros, mockup, lightbox y ?ref=
 ├── docs/
-│   ├── LionCode_Folleto_Funciones.pdf   # Folleto comercial A4 (2 págs., Top 15 funciones)
-│   └── LionCode_Guia_Cliente.pdf        # Guía visual completa (23 págs.)
+│   ├── LionCode_Folleto_Funciones.pdf   # Folleto comercial A4 (2 págs., ES + FR/EN/DE)
+│   └── LionCode_Guia_Cliente.pdf        # Guía visual completa (24 págs. ES, 25 FR, 22 EN, 23 DE)
 ├── video/
 │   ├── lioncode_spot.mp4       # Spot comercial oficial 9:16 (H.264 + AAC faststart)
 │   └── lioncode_spot_poster.jpg

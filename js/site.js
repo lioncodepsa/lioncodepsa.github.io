@@ -1,7 +1,7 @@
 /* LionCode — Shared interactive engine for ES / FR / EN / DE */
 (function () {
   /* Precio único global: edita este valor para actualizarlo en ES / FR / EN / DE a la vez */
-  const LIONCODE_PRICE = "XX €";
+  const LIONCODE_PRICE = "149 €";
 
   const LANG = (document.documentElement.lang || "es").slice(0, 2).toLowerCase();
   const BASE = document.body.dataset.base || "";
@@ -26,13 +26,15 @@
     } catch (_) {}
     if (!rawRef) return;
 
-    // Propagate ?ref= across language switcher links
-    document.querySelectorAll(".lang-switcher a").forEach((a) => {
+    // Propagate ?ref= across language switcher and internal navigation links (/, /fr/, /en/, /de/, /credits/, /3d/)
+    document.querySelectorAll('.lang-switcher a, a[href="/"], a[href^="/fr"], a[href^="/en"], a[href^="/de"], a[href^="/credits"], a[href^="/3d"]').forEach((a) => {
       const href = a.getAttribute("href");
-      if (!href) return;
-      const u = new URL(href, window.location.origin);
-      u.searchParams.set("ref", rawRef);
-      a.setAttribute("href", u.pathname + u.search + u.hash);
+      if (!href || href.startsWith("#") || href.startsWith("http") || href.startsWith("mailto:")) return;
+      try {
+        const u = new URL(href, window.location.origin);
+        u.searchParams.set("ref", rawRef);
+        a.setAttribute("href", u.pathname + u.search + u.hash);
+      } catch (_) {}
     });
 
     // Append [ref: source] to all Telegram CTA links so you see the exact origin in Telegram
@@ -59,8 +61,9 @@
       vinFiatOnly: "<b>NO COMPATIBLE:</b> en Fiat solo aplican los modelos sobre plataforma PSA K0/K9 (Scudo III, Ulysse, Doblò III).",
       vinUnknown: (b, v) => `<b>NO RECONOCIDO:</b> ${b} (código ${v}) no coincide con ningún modelo de nuestra lista de compatibles. No lo garantizamos: escríbenos con el VIN y te lo confirmamos antes de comprar.`,
       vinPartial: (b, m) => `<span class="badge b-part">SOPORTE PARCIAL · AEE2004</span> <b>${b} — ${m}</b><br><span class="muted">Pines OBD: 3/8 (automático en LionCode) · KWP2000 (10 ECUs: radio RD4/RD45, pantallas, dirección DAE_BVH2, airbag, audio). Sin BSI2004.</span>`,
-      vinFull: (b, m, y, nea) => `<span class="badge b-full">SOPORTE COMPLETO · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">Pines OBD: <b>${nea === null ? "3/8 o 6/14" : nea ? "6/14" : "3/8"}</b> (selección automática en LionCode) · Diagnóstico DTC, asistentes CarPlay/cámara/mantenimiento y telecodificación.${nea !== false ? " Nota: si el coche tiene la pasarela de seguridad (SGW) activa, solo podrás leer; las escrituras (CarPlay, cámara, codificación) quedan bloqueadas." : ""}</span>`,
+      vinFull: (b, m, y, nea) => `<span class="badge ${nea !== false ? "b-nea" : "b-full"}">${nea !== false ? "COMPLETO (SOLO LECTURA CON SGW)" : "SOPORTE COMPLETO"} · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">Pines OBD: <b>${nea === null ? "3/8 o 6/14" : nea ? "6/14" : "3/8"}</b> (selección automática en LionCode) · Diagnóstico DTC, asistentes CarPlay/cámara/mantenimiento y telecodificación.${nea !== false ? " Nota: si el coche tiene la pasarela de seguridad (SGW) activa, solo podrás leer; las escrituras (CarPlay, cámara, codificación) quedan bloqueadas." : ""}</span>`,
       fullBadge: "Completo",
+      fullSgwBadge: "Completo (solo lectura con SGW)",
       partBadge: "Parcial",
       platLabel: "Plataforma",
       archLabel: "Arq.",
@@ -76,8 +79,9 @@
       vinFiatOnly: "<b>NON COMPATIBLE :</b> chez Fiat, seuls les modèles sur plateforme PSA K0/K9 sont compatibles (Scudo III, Ulysse, Doblò III).",
       vinUnknown: (b, v) => `<b>NON RECONNU :</b> ${b} (code ${v}) ne correspond à aucun modèle de notre liste de compatibilité. Nous ne le garantissons pas : écrivez-nous avec le VIN et nous vous confirmerons avant l’achat.`,
       vinPartial: (b, m) => `<span class="badge b-part">SUPPORT PARTIEL · AEE2004</span> <b>${b} — ${m}</b><br><span class="muted">Broches OBD : 3/8 (automatique sur LionCode) · KWP2000 (10 calculateurs : autoradio RD4/RD45, écrans, direction DAE_BVH2, airbag, audio). Sans BSI2004.</span>`,
-      vinFull: (b, m, y, nea) => `<span class="badge b-full">SUPPORT COMPLET · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">Broches OBD : <b>${nea === null ? "3/8 ou 6/14" : nea ? "6/14" : "3/8"}</b> (sélection automatique LionCode) · Diagnostic DTC, assistants CarPlay/caméra/entretien et télécodage.${nea !== false ? " Note : si la passerelle de sécurité (SGW) est active, lecture seule ; les écritures (CarPlay, caméra, codage) sont bloquées." : ""}</span>`,
+      vinFull: (b, m, y, nea) => `<span class="badge ${nea !== false ? "b-nea" : "b-full"}">${nea !== false ? "COMPLET (LECTURE SEULE AVEC SGW)" : "SUPPORT COMPLET"} · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">Broches OBD : <b>${nea === null ? "3/8 ou 6/14" : nea ? "6/14" : "3/8"}</b> (sélection automatique LionCode) · Diagnostic DTC, assistants CarPlay/caméra/entretien et télécodage.${nea !== false ? " Note : si la passerelle de sécurité (SGW) est active, lecture seule ; les écritures (CarPlay, caméra, codage) sont bloquées." : ""}</span>`,
       fullBadge: "Complet",
+      fullSgwBadge: "Complet (lecture seule avec SGW)",
       partBadge: "Partiel",
       platLabel: "Plateforme",
       archLabel: "Arch.",
@@ -93,8 +97,9 @@
       vinFiatOnly: "<b>NOT COMPATIBLE:</b> for Fiat, only PSA K0/K9 platform vans apply (Scudo III, Ulysse, Doblò III).",
       vinUnknown: (b, v) => `<b>NOT RECOGNISED:</b> ${b} (code ${v}) does not match any model on our compatibility list. We cannot guarantee it: send us the VIN and we will confirm before you buy.`,
       vinPartial: (b, m) => `<span class="badge b-part">PARTIAL SUPPORT · AEE2004</span> <b>${b} — ${m}</b><br><span class="muted">OBD pins: 3/8 (automatic on LionCode) · KWP2000 (10 ECUs: RD4/RD45 radio, displays, DAE_BVH2 steering, airbag, audio). No BSI2004.</span>`,
-      vinFull: (b, m, y, nea) => `<span class="badge b-full">FULL SUPPORT · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">OBD pins: <b>${nea === null ? "3/8 or 6/14" : nea ? "6/14" : "3/8"}</b> (automatic on LionCode) · DTC diagnostics, CarPlay/camera/maintenance wizards & coding.${nea !== false ? " Note: if the car has an active Secure Gateway (SGW), read-only; writes (CarPlay, camera, coding) are blocked." : ""}</span>`,
+      vinFull: (b, m, y, nea) => `<span class="badge ${nea !== false ? "b-nea" : "b-full"}">${nea !== false ? "FULL (READ-ONLY WITH SGW)" : "FULL SUPPORT"} · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">OBD pins: <b>${nea === null ? "3/8 or 6/14" : nea ? "6/14" : "3/8"}</b> (automatic on LionCode) · DTC diagnostics, CarPlay/camera/maintenance wizards & coding.${nea !== false ? " Note: if the car has an active Secure Gateway (SGW), read-only; writes (CarPlay, camera, coding) are blocked." : ""}</span>`,
       fullBadge: "Full",
+      fullSgwBadge: "Full (read-only with SGW)",
       partBadge: "Partial",
       platLabel: "Platform",
       archLabel: "Arch.",
@@ -110,8 +115,9 @@
       vinFiatOnly: "<b>NICHT KOMPATIBEL:</b> bei Fiat werden nur PSA-K0/K9-Modelle unterstützt (Scudo III, Ulysse, Doblò III).",
       vinUnknown: (b, v) => `<b>NICHT ERKANNT:</b> ${b} (Code ${v}) passt zu keinem Modell unserer Kompatibilitätsliste. Keine Garantie: Schreiben Sie uns die FIN, wir bestätigen vor dem Kauf.`,
       vinPartial: (b, m) => `<span class="badge b-part">TEILUNTERSTÜTZUNG · AEE2004</span> <b>${b} — ${m}</b><br><span class="muted">OBD-Pins: 3/8 (automatisch in LionCode) · KWP2000 (10 Steuergeräte: RD4/RD45 Radio, Displays, DAE_BVH2 Lenkung, Airbag, Audio). Ohne BSI2004.</span>`,
-      vinFull: (b, m, y, nea) => `<span class="badge b-full">VOLLE UNTERSTÜTZUNG · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">OBD-Pins: <b>${nea === null ? "3/8 oder 6/14" : nea ? "6/14" : "3/8"}</b> (automatisch in LionCode) · DTC-Diagnose, CarPlay/Kamera/Wartungs-Assistenten & Codierung.${nea !== false ? " Hinweis: Bei aktivem Secure Gateway (SGW) nur Lesezugriff; Schreibvorgänge (CarPlay, Kamera, Codierung) sind gesperrt." : ""}</span>`,
+      vinFull: (b, m, y, nea) => `<span class="badge ${nea !== false ? "b-nea" : "b-full"}">${nea !== false ? "UMFANGREICH (NUR LESEN MIT SGW)" : "VOLLE UNTERSTÜTZUNG"} · ${nea === null ? "AEE2010 / NEA2020" : nea ? "NEA2020" : "AEE2010"}</span> <b>${b} — ${m}${y ? " (" + y + ")" : ""}</b><br><span class="muted">OBD-Pins: <b>${nea === null ? "3/8 oder 6/14" : nea ? "6/14" : "3/8"}</b> (automatisch in LionCode) · DTC-Diagnose, CarPlay/Kamera/Wartungs-Assistenten & Codierung.${nea !== false ? " Hinweis: Bei aktivem Secure Gateway (SGW) nur Lesezugriff; Schreibvorgänge (CarPlay, Kamera, Codierung) sind gesperrt." : ""}</span>`,
       fullBadge: "Voll",
+      fullSgwBadge: "Umfangreich (nur Lesen mit SGW)",
       partBadge: "Teilweise",
       platLabel: "Plattform",
       archLabel: "Arch.",
@@ -441,7 +447,7 @@
 
     grid.innerHTML = list.map((v) => {
       const lvl = v.level === "FULL"
-        ? `<span class="badge b-full">${T.fullBadge}</span>`
+        ? (v.sgw ? `<span class="badge b-nea">${T.fullSgwBadge}</span>` : `<span class="badge b-full">${T.fullBadge}</span>`)
         : `<span class="badge b-part">${T.partBadge}</span>`;
       const extra = [
         v.nea ? `<span class="badge b-nea">NEA2020</span>` : "",

@@ -38,7 +38,7 @@
   #note { color:var(--muted); font-size:11px; margin-top:12px; }
   #toggle { position:fixed; top:12px; left:12px; z-index:6; display:none; }
   @media (max-width:640px){ #panel{ width:calc(100% - 24px); max-height:46%; top:auto; bottom:12px; } }
-/* Header y CTAs - LionCode PTS branding */
+/* Header y CTAs - LionCode */
   #brand-header { position:fixed; top:0; left:0; right:0; height:56px; background:rgba(8,13,23,0.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); z-index:10; display:flex; align-items:center; justify-content:space-between; gap:10px; padding:0 16px; }
   #brand-header::before { content:""; position:absolute; top:0; left:0; right:0; height:3px; background:var(--top-stripe); pointer-events:none; }
   #brand-header .logo-link { display:flex; align-items:center; text-decoration:none; }
@@ -68,7 +68,7 @@
 <body>
 <div id="brand-header">
   <a href="/" class="logo-link">
-    <img src="../images/logo_lockup.png" alt="LionCode" class="logo">
+    <img src="/images/logo_lockup.png" alt="LionCode" class="logo">
   </a>
   <a href="/" class="back-link">← Volver al sitio</a>
 </div>
@@ -124,7 +124,7 @@ const renderer = new THREE.WebGLRenderer({ antialias:true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 container.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x0f1115);
+scene.background = new THREE.Color(0x080d17);
 const camera = new THREE.PerspectiveCamera(38, 1, 1, 2000);
 scene.add(new THREE.HemisphereLight(0xffffff, 0x334055, 0.85));
 const sun = new THREE.DirectionalLight(0xffffff, 0.9); sun.position.set(80, 160, 90); scene.add(sun);
@@ -400,5 +400,6 @@ applyExplode(0);
   placeCam(); renderer.render(scene, camera);
 })();
 </script>
+<script src="/js/site.js"></script>
 </body>
 </html>
