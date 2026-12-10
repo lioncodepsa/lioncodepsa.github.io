@@ -443,7 +443,7 @@ section[id] { scroll-margin-top: 74px; }
 .p-thumb.active { border-color: var(--primary-2); box-shadow: 0 0 0 2px var(--primary-ring); }
 
 /* ==================== KPI STRIP ==================== */
-.kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 18px; }
 .kpi {
   background: linear-gradient(180deg, var(--card-top) 0%, var(--card-bot) 100%);
   border: 1px solid var(--border);
