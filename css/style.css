@@ -839,6 +839,7 @@ table.cmp-table th.hl { color: var(--primary-light); font-size: 13.5px; }
 .b-nea  { background: var(--primary-soft); color: var(--primary-light); border: 1px solid var(--primary-border); }
 .b-ev   { background: rgba(139, 92, 246, 0.22); color: #c4b5fd; border: 1px solid rgba(139, 92, 246, 0.45); }
 .b-no   { background: rgba(225, 29, 42, 0.22); color: #fca5a5; border: 1px solid rgba(225, 29, 42, 0.45); }
+.radio-tag.badge { background: rgba(8, 13, 23, 0.88); }
 
 .stats-bar { display: flex; justify-content: space-between; align-items: center; margin: 14px 0 12px; font-size: 13px; color: var(--gray); flex-wrap: wrap; gap: 8px; }
 .vehicle-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: 14px; }
