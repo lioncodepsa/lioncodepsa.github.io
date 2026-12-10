@@ -402,6 +402,42 @@
         </div>
       </section>
 
+      <!-- ==================== POR DENTRO · FILM DE DESPIECE AL HACER SCROLL (js/despiece.js) ==================== -->
+      <section id="por-dentro" class="film-sec" aria-label="LionCode von innen">
+        <div class="film-pin">
+          <canvas class="film-canvas" aria-hidden="true"></canvas>
+          <div class="film-shade"></div>
+          <div class="film-beats">
+            <div class="film-beat on" data-from="0" data-to="0.13">
+              <div class="sec-kicker">Von innen</div>
+              <h2>Kfz-taugliche Hardware, kein 5-€-Klon</h2>
+              <p>Wir öffnen das Gehäuse Teil für Teil. Einfach weiterscrollen.</p>
+              <span class="film-hint">Scrollen</span>
+            </div>
+            <div class="film-beat" data-from="0.37" data-to="0.54">
+              <div class="sec-kicker"><span class="film-num">01</span> · OBD-II</div>
+              <h3>Integrierter OBD-II-Stecker</h3>
+              <p>Keine Adapter, keine losen Kabel: Die 7 genutzten Pins gehen direkt zum Stecker, in einem mit 4 Schrauben verschlossenen Gehäuse.</p>
+            </div>
+            <div class="film-beat" data-from="0.63" data-to="0.8">
+              <div class="sec-kicker"><span class="film-num">02</span> · PCB</div>
+              <h3>ESP32-C3 + Kfz-CAN</h3>
+              <p>NXP-Transceiver TJA1051, ein Omron-Relais, das selbst zwischen den Bussen 6/14 und 3/8 umschaltet, und eine geschützte 4–60-V-Versorgung.</p>
+            </div>
+            <div class="film-beat" data-from="0.92" data-to="1">
+              <div class="sec-kicker"><span class="film-num">03</span> · Plug &amp; play</div>
+              <h3>Kommt montiert und getestet</h3>
+              <p>In die OBD-Buchse stecken, mit dem Handy ins WLAN des Geräts – fertig.</p>
+              <div class="film-ctas">
+                <a class="btn primary sm" href="#precio">Preis ansehen</a>
+                <a class="btn sm" href="/3d/" target="_blank" rel="noopener">3D-Ansicht öffnen →</a>
+              </div>
+            </div>
+          </div>
+          <div class="film-progress"><span></span></div>
+        </div>
+      </section>
+
       <!-- ==================== 04 · QUALITÄT & VERGLEICH ==================== -->
       <section id="comparativa" class="card-sec">
         <div id="hardware"></div>
@@ -581,5 +617,6 @@
   </div>
 
   <script src="/js/site.js"></script>
+  <script src="/js/despiece.js" defer></script>
 </body>
 </html>
