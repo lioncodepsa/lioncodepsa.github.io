@@ -1634,6 +1634,40 @@ details:not([open]) > summary .drawer-toggle-pill::before { content: "+ "; }
 @media (max-width: 1120px) {
   .nav-links a { font-size: 12px; padding: 5px 6px; }
 }
+.eu-flag {
+  width: 18px;
+  height: 12px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+.eu-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.price-badges-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.eu-badge-sm {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #e2e8f0;
+  background: rgba(0, 51, 153, 0.28);
+  border: 1px solid rgba(255, 204, 0, 0.42);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
 /* ==================== PROBLEMS IT SOLVES ==================== */
 .problems-grid {
   display: grid;
