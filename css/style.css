@@ -16,6 +16,7 @@
   --lc-blue: #0044a3;
   --lc-sky: #009fe3;
   --lc-gold: #f5c400;
+  --lc-lime: #c5ff00;
   --lc-red: #e11d2a;
 
   --blue: #0044a3;
@@ -382,21 +383,22 @@ section[id] { scroll-margin-top: 74px; }
   padding: 9px 14px;
   border-radius: 10px;
   background: rgba(7, 12, 21, 0.78);
-  border: 1px solid rgba(245, 196, 0, 0.42);
+  border: 1px solid rgba(197, 255, 0, 0.48);
   color: var(--white);
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
-  transition: border-color 0.16s, background 0.16s, transform 0.14s;
+  transition: border-color 0.16s, background 0.16s, transform 0.14s, box-shadow 0.16s;
 }
 .hero-price-pill:hover {
-  border-color: var(--lc-gold);
-  background: rgba(245, 196, 0, 0.10);
+  border-color: var(--lc-lime);
+  background: rgba(197, 255, 0, 0.12);
+  box-shadow: 0 0 18px rgba(197, 255, 0, 0.22);
   transform: translateY(-1px);
   text-decoration: none;
 }
 .hero-price-pill strong {
-  color: #fde047;
+  color: var(--lc-lime);
   font-size: 15px;
   font-weight: 900;
   letter-spacing: -0.02em;
@@ -1447,15 +1449,15 @@ details:not([open]) > summary .drawer-toggle-pill::before { content: "+ "; }
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(circle at 18% 18%, rgba(0, 159, 227, 0.22), transparent 46%),
-    radial-gradient(circle at 88% 85%, rgba(245, 196, 0, 0.11), transparent 45%),
-    radial-gradient(circle at 92% 10%, rgba(225, 29, 42, 0.08), transparent 36%),
-    linear-gradient(135deg, #172748 0%, #0f1b33 55%, #091121 100%);
-  border: 1.5px solid rgba(0, 159, 227, 0.48);
+    radial-gradient(circle at 18% 18%, rgba(197, 255, 0, 0.14), transparent 46%),
+    radial-gradient(circle at 86% 84%, rgba(163, 230, 53, 0.10), transparent 46%),
+    radial-gradient(circle at 88% 12%, rgba(0, 159, 227, 0.12), transparent 38%),
+    linear-gradient(135deg, #10202b 0%, #0c1826 55%, #08101c 100%);
+  border: 1.5px solid rgba(197, 255, 0, 0.46);
   border-radius: 22px;
   padding: 30px;
   margin-bottom: 18px;
-  box-shadow: 0 22px 56px rgba(2, 6, 18, 0.65), 0 0 0 1px rgba(245, 196, 0, 0.12);
+  box-shadow: 0 22px 56px rgba(2, 6, 18, 0.65), 0 0 28px rgba(197, 255, 0, 0.10);
   scroll-margin-top: 74px;
 }
 .price-card::before {
@@ -1465,7 +1467,7 @@ details:not([open]) > summary .drawer-toggle-pill::before { content: "+ "; }
   left: 0;
   right: 0;
   height: 3.5px;
-  background: var(--lc-ribbon);
+  background: linear-gradient(90deg, #c5ff00 0%, #a3e635 52%, #009fe3 100%);
   pointer-events: none;
 }
 .price-grid {
@@ -1494,17 +1496,17 @@ details:not([open]) > summary .drawer-toggle-pill::before { content: "+ "; }
   flex-wrap: wrap;
   padding: 16px 22px;
   border-radius: 16px;
-  background: rgba(7, 12, 21, 0.72);
-  border: 1px solid rgba(245, 196, 0, 0.36);
+  background: rgba(7, 12, 21, 0.78);
+  border: 1.5px solid rgba(197, 255, 0, 0.52);
   margin-bottom: 16px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 0 22px rgba(197, 255, 0, 0.12);
 }
 .price-amount {
   font-size: clamp(42px, 5vw, 58px);
   font-weight: 900;
   line-height: 1;
   letter-spacing: -0.03em;
-  background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 62%, #fde047 100%);
+  background: linear-gradient(90deg, #ffffff 0%, #eaff8f 42%, #c5ff00 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -1521,9 +1523,9 @@ details:not([open]) > summary .drawer-toggle-pill::before { content: "+ "; }
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.65px;
-  color: #fde047;
-  background: rgba(245, 196, 0, 0.14);
-  border: 1px solid rgba(245, 196, 0, 0.42);
+  color: var(--lc-lime);
+  background: rgba(197, 255, 0, 0.14);
+  border: 1px solid rgba(197, 255, 0, 0.50);
   padding: 2px 9px;
   border-radius: 999px;
 }
@@ -1534,7 +1536,7 @@ details:not([open]) > summary .drawer-toggle-pill::before { content: "+ "; }
 .price-save {
   margin: 0 0 18px;
   font-size: 13px;
-  color: #a7f3d0;
+  color: #d9f99d;
   font-weight: 600;
 }
 .price-cta-wrap {
@@ -1816,19 +1818,19 @@ details:not([open]) > summary .drawer-toggle-pill::before { content: "+ "; }
   box-shadow: 0 0 10px rgba(0, 159, 227, 0.55);
 }
 .guide-rail-item.is-price .guide-rail-num {
-  border-color: rgba(245, 196, 0, 0.55);
-  color: #fde047;
+  border-color: rgba(197, 255, 0, 0.60);
+  color: var(--lc-lime);
 }
 .guide-rail-item.is-price.is-active {
-  background: rgba(245, 196, 0, 0.18);
-  box-shadow: inset 0 0 0 1px rgba(245, 196, 0, 0.55);
-  color: #fef08a;
+  background: rgba(197, 255, 0, 0.16);
+  box-shadow: inset 0 0 0 1px rgba(197, 255, 0, 0.55);
+  color: #ecfccb;
 }
 .guide-rail-item.is-price.is-active .guide-rail-num {
-  background: var(--lc-gold);
-  border-color: #fef08a;
+  background: var(--lc-lime);
+  border-color: #ecfccb;
   color: #080d17;
-  box-shadow: 0 0 10px rgba(245, 196, 0, 0.5);
+  box-shadow: 0 0 12px rgba(197, 255, 0, 0.55);
 }
 
 /* Sticky horizontal pill guide for screens < 1420px (laptops, tablets, phones) */
@@ -1879,11 +1881,11 @@ details:not([open]) > summary .drawer-toggle-pill::before { content: "+ "; }
   background: rgba(0, 159, 227, 0.22);
   border-color: rgba(0, 159, 227, 0.55);
 }
-.guide-bar-pill.is-price b { color: #fde047; }
+.guide-bar-pill.is-price b { color: var(--lc-lime); }
 .guide-bar-pill.is-price.is-active {
-  background: rgba(245, 196, 0, 0.20);
-  border-color: rgba(245, 196, 0, 0.55);
-  color: #fef08a;
+  background: rgba(197, 255, 0, 0.18);
+  border-color: rgba(197, 255, 0, 0.58);
+  color: #ecfccb;
 }
 
 @media (max-width: 1460px) {
