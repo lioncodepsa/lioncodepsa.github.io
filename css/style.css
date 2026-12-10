@@ -358,22 +358,15 @@ section[id] { scroll-margin-top: 74px; }
   border-radius: 999px;
 }
 .hero-cta {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
   gap: 10px;
-  max-width: 460px;
 }
-.hero-cta > .cta-button {
-  grid-column: 1 / -1;
-  width: 100%;
+.hero-cta > .cta-button,
+.hero-cta > .hero-price-pill {
+  min-height: 46px;
   justify-content: center;
-}
-.hero-cta > .hero-price-pill,
-.hero-cta > .btn {
-  width: 100%;
-  justify-content: center;
-  min-height: 44px;
-  padding: 9px 12px;
   white-space: nowrap;
 }
 .hero-price-pill {
