@@ -548,6 +548,7 @@
 
   /* 9. Permanent on-screen reading guide (desktop side rail + mobile sticky pill bar + progress bar) */
   (function initPageGuide() {
+    if (document.body.dataset.guide === "off") return;
     const GUIDE_LABELS = {
       es: [
         { id: "problemas", num: "01", label: "Problemas" },
