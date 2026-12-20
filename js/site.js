@@ -12,6 +12,26 @@
     });
   }
 
+  /* 0a. Persist manual language choice from ES/FR/EN/DE switchers */
+  (function initLangPreference() {
+    const langFromPath = (pathname) => {
+      if (/^\/en(\/|$)/.test(pathname)) return "en";
+      if (/^\/fr(\/|$)/.test(pathname)) return "fr";
+      if (/^\/de(\/|$)/.test(pathname)) return "de";
+      if (pathname === "/" || pathname === "/index.html") return "es";
+      return "";
+    };
+    document.querySelectorAll('.lang-switcher a, .mobile-drawer a[href="/"], .mobile-drawer a[href^="/en"], .mobile-drawer a[href^="/fr"], .mobile-drawer a[href^="/de"]').forEach((a) => {
+      a.addEventListener("click", () => {
+        try {
+          const u = new URL(a.getAttribute("href") || "", window.location.origin);
+          const lang = langFromPath(u.pathname);
+          if (lang) localStorage.setItem("lc_lang", lang);
+        } catch (_) {}
+      });
+    });
+  })();
+
   /* 0. Referral tracking (?ref=tiktok, ?ref=foro, ?utm_source=...) -> Telegram CTAs & lang switcher */
   (function initRefTracking() {
     const params = new URLSearchParams(window.location.search);

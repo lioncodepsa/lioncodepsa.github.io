@@ -28,6 +28,24 @@
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <script>
+    (function () {
+      var path = location.pathname;
+      if (path !== "/" && path !== "/index.html") return;
+      try { if (localStorage.getItem("lc_lang")) return; } catch (e) {}
+      if (/bot|crawl|spider|slurp|googlebot|bingbot|duckduckbot|yandex|facebookexternalhit|twitterbot|lighthouse/i.test(navigator.userAgent || "")) return;
+      var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+      var map = { en: "/en/", fr: "/fr/", de: "/de/" };
+      for (var i = 0; i < langs.length; i++) {
+        var code = String(langs[i] || "").toLowerCase().slice(0, 2);
+        if (map[code]) {
+          location.replace(map[code] + location.search + location.hash);
+          return;
+        }
+        if (code === "es") return;
+      }
+    })();
+  </script>
 </head>
 <body data-base="" data-guide="off">
   <header>
